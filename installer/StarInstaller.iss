@@ -780,7 +780,7 @@ end;
 procedure EnablePythonSitePackages(const PyDir: string);
 var
   FindRec: TFindRec;
-  PthPath: string;
+  PthPath, S: string;
   Content: AnsiString;
 begin
   if FindFirst(PyDir + '\python*._pth', FindRec) then
@@ -789,8 +789,9 @@ begin
       PthPath := PyDir + '\' + FindRec.Name;
       if LoadStringFromFile(PthPath, Content) then
       begin
-        StringChangeEx(Content, '#import site', 'import site', True);
-        SaveStringToFile(PthPath, Content, False);
+        S := string(Content);
+        StringChangeEx(S, '#import site', 'import site', True);
+        SaveStringToFile(PthPath, AnsiString(S), False);
       end;
     finally
       FindClose(FindRec);
