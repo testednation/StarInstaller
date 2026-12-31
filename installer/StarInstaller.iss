@@ -35,7 +35,6 @@ SolidCompression=yes
 OutputBaseFilename=StarInstaller_XP-11_AIO
 OutputDir=..\Output
 UninstallDisplayIcon={app}\FlashPlayer\flashplayer_32_sa.exe
-WizardStyle=classic
 
 [Languages]
 Name: "default"; MessagesFile: "compiler:Default.isl"
