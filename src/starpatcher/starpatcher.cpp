@@ -690,11 +690,20 @@ static LONG CALLBACK veh_handler(PEXCEPTION_POINTERS ep) {
 static int verify_dll_load(const std::wstring& dll_path) {
     PVOID veh = AddVectoredExceptionHandler(1, veh_handler);
     SetErrorMode(SEM_FAILCRITICALERRORS | SEM_NOOPENFILEERRORBOX);
+
+    // Ensure sibling DLLs (e.g. DSOAL's dsoal-aldrv.dll next to dsound.dll) are discoverable
+    size_t slash = dll_path.find_last_of(L"\\/");
+    if (slash != std::wstring::npos) {
+        std::wstring parent = dll_path.substr(0, slash);
+        SetDllDirectoryW(parent.c_str());
+    }
+
     HMODULE hm = LoadLibraryExW(dll_path.c_str(), nullptr, LOAD_WITH_ALTERED_SEARCH_PATH);
     DWORD err = GetLastError();
     if (hm) {
         FreeLibrary(hm);
     }
+    SetDllDirectoryW(nullptr);
     if (veh) RemoveVectoredExceptionHandler(veh);
 
     if (hm) {

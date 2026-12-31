@@ -177,6 +177,13 @@ def main() -> int:
         encoding="utf-8",
     )
 
+    # 9. Add missing LAVFilters.Dependencies.manifest (fixes Win32 SxS Error 14001 on regsvr32/LoadLibrary!)
+    repo_root = Path(__file__).resolve().parent.parent
+    for arch in ("x86", "x64"):
+        man_src = repo_root / "configs" / "LAVFilters" / arch / "LAVFilters.Dependencies.manifest"
+        if man_src.is_file():
+            copy_file(man_src, payloads / "app" / "LAVFilters" / arch / "LAVFilters.Dependencies.manifest")
+
     print("Successfully staged all v2026.4 overlays!")
     return 0
 

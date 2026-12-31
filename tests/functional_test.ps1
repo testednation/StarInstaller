@@ -63,6 +63,7 @@ $dlls64 = @(
     "$root\FastRedirect\fr_runtime64.dll",
     "$root\XPGameFixes\DXVK\x64\d3d9.dll",
     "$root\XPGameFixes\DirectInput_to_XInput\x64\dinput8.dll",
+    "$root\XPGameFixes\DSOAL_DirectSound3D_x64\dsoal-aldrv.dll",
     "$root\XPGameFixes\DSOAL_DirectSound3D_x64\dsound.dll"
 )
 foreach ($d in $dlls64) {
@@ -86,6 +87,7 @@ $dlls32 = @(
     "$root\XPGameFixes\D3D8to9_DirectX8\d3d8.dll",
     "$root\XPGameFixes\DirectInput_to_XInput\Win32\dinput8.dll",
     "$root\XPGameFixes\GFWL_xliveless\xlive.dll",
+    "$root\XPGameFixes\DSOAL_DirectSound3D_x86\dsoal-aldrv.dll",
     "$root\XPGameFixes\DSOAL_DirectSound3D_x86\dsound.dll"
 )
 foreach ($d in $dlls32) {

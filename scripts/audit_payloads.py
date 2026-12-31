@@ -123,6 +123,8 @@ def main() -> int:
         "app/XPGameFixes/GFWL_xliveless/xlive.dll",
         "app/XPGameFixes/ASI_Loader/x86/dinput8.dll",
         "app/XPGameFixes/SafeDisc/SafeDiscRun.cmd",
+        "app/LAVFilters/x86/LAVFilters.Dependencies.manifest",
+        "app/LAVFilters/x64/LAVFilters.Dependencies.manifest",
     ]
     for req in required:
         if not (root / req).is_file():
