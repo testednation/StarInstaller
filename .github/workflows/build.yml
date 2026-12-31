@@ -146,8 +146,10 @@ jobs:
         shell: pwsh
         run: |
           $tag = if ("${{ inputs.release_tag }}") { "${{ inputs.release_tag }}" } else { "${{ github.ref_name }}" }
-          $exists = $true
-          try { gh release view $tag | Out-Null } catch { $exists = $false }
+          $ErrorActionPreference = "Continue"
+          gh release view $tag 2>$null | Out-Null
+          $exists = ($LASTEXITCODE -eq 0)
+          $ErrorActionPreference = "Stop"
           $files = @(
             "Output\StarInstaller_XP-11_AIO.exe",
             "Output\StarInstaller_Web.exe",
@@ -162,3 +164,4 @@ jobs:
               --title "StarInstaller $tag (Windows XP-11 AIO + Web Stub + StarPatcher)" `
               --notes-file CHANGELOG.md
           }
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
