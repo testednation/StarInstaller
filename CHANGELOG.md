@@ -1,21 +1,38 @@
 # Changelog
 
+## [2026.4] - 2026-12-30
+
+Major reliability, illegal-instruction (`0xC000001D`) mitigation, retro-gaming upgrade, and CI functional testing release.
+
+### Illegal Instruction (`0xC000001D`) Fixes & CPU Compatibility
+- **Integrated FastRedirect v2.3.0** (`cpufix\fastredirect`): Hardware-independent AVX / AVX2 / FMA3 / BMI1 / BMI2 / F16C / SSE4.1 / SSE4.2 / POPCNT / LZCNT / TZCNT / MOVBE → SSE CPU ISA Redirect engine (`--avx-redirect=spoof`) plus legacy Win32 GPU translator, compiled strictly for XP SP3 – Windows 11 with zero AVX requirements.
+- **New Companion Tool: `StarPatcher.exe` & `StarPatcher32.exe`** (`cpufix\starpatcher`): Zero-dependency native Win32 C++ GUI + CLI compiled with strict baseline ISA (`/arch:IA32` on x86, SSE2-only on x64):
+  - PE import & static CPU ISA risk scanner (`--inspect`)
+  - 4GB Large Address Aware patcher with PE checksum recalculation & backup (`--laa` / `--unlaa`)
+  - One-click drop-in deployer & rollback (`--apply` / `--rollback`)
+  - System runtime & CPU ISA health check (`--diag`)
+  - SEH/VEH-guarded `LoadLibraryW` verifier (`--verify-dll`) that explicitly detects `0xC000001D` illegal instructions
+- **Eliminated Unsafe OS DLL Overwrites (`Flags: ignoreversion`)**: OS-owned DLLs (`mfc42`, `mfc42u`, `msvcp60`, `ucrtbase`, `XAudio2_8/9`, `XInput1_4/9_1_0/Uap`, `d3dxof`) are now strictly `onlyifdoesntexist`, and VC++/DirectX/OpenAL/Vulkan/PhysX use version-safe checks so newer system DLLs are never downgraded.
+
+### Critical Bug Fixes
+- **Replaced mispackaged `GFWL_xliveless\xlive.dll`** (previously Ultimate-ASI-Loader) with genuine **XDead** (`xlive.dll`) + **XLivelessAddon**.
+- **Replaced mispackaged `DirectInput_to_XInput\dinput8.dll`** (previously Ultimate-ASI-Loader) with genuine **Xidi v5.0.1** (`Win32` & `x64`: `dinput8.dll`, `dinput.dll`, `winmm.dll`, `Xidi.*.dll`).
+- **Moved Ultimate-ASI-Loader** to its own dedicated `XPGameFixes\ASI_Loader\` directory (`x86` & `x64`).
+- **Fixed DirectX 12 deployment**: XP stubs are now strictly gated to `IsWindowsXP` (never dropped onto Vista/7/8/8.1); Win10/11 Agility SDK stays strictly app-local under `{app}\DirectX12\`.
+- **Fixed SafeDiscShim**: Removed machine-wide `HKLM\...\Environment\__COMPAT_LAYER=RedirectDrvMgt` overwrite; added per-game `XPGameFixes\SafeDisc\SafeDiscRun.cmd` launcher and clean `sdbinst -u` uninstall.
+- **Fixed Indeo 3/4/5**: Guarded wrapper installation with `HasIndeoOriginal()` so clean Win10/11 systems never receive broken forwarded-export stubs (LAV Video Decoder handles fallback).
+- **Fixed VC++ Registry Detection**: Added complete `Major`, `Minor`, `Bld`, `Rbld`, `Version`, and `WOW6432Node` keys.
+- **Fixed Online Add-ons**: Updated Temurin to **21.0.13.1+2 GA** (x64), updated Python Portable to **3.12.8** with automatic `import site` enabling in `python312._pth`, added **.NET 8 LTS** & **.NET 10** Desktop Runtimes, fixed Windows 7 PowerShell 2.0 TLS 1.2 (`[Net.SecurityProtocolType]3072`), and added SHA-256 verification helper.
+- **Fixed 32-bit `regsvr32.exe` & Clean Uninstallation**: Explicit `{syswow64}\regsvr32.exe` on x64, full `[UninstallRun]` for LAV Filters & SafeDiscShim, and automatic `PATH` cleanup on uninstall.
+
+### New Additions
+- **DXVK v3.2.1** (`XPGameFixes\DXVK\x32` & `x64`: `d3d8`, `d3d9`, `d3d10core`, `d3d11`, `dxgi`)
+- **DDrawCompat v0.7.2** (`XPGameFixes\DDrawCompat\ddraw.dll`)
+- **Web Stub Installer** (`StarInstaller_Web.exe`, <1 MB with SHA-256 verification)
+- **Automated Payload Audit (`scripts/audit_payloads.py`)** and **Live Windows Functional Test Suite (`tests/functional_test.ps1`)** verified in GitHub Actions on `windows-latest`.
+
+---
+
 ## [2026.3] - 2026-12-02
 
-Initial archived release mirrored from Google Drive (`StarInstaller_XP-11_AIO.exe`, 121.1 MiB compressed / 697.9 MiB uncompressed across 790 extracted payload entries).
-
-### Included Components
-- **Visual C++ AIO (1998–2022)** + MFC42 + UCRT (`x86` & `x64`)
-- **Microsoft .NET Framework 4.8.1** Core CLR `v4.0.30319` + BCL + Compilers + `mscoree.dll` shim deployment
-- **Microsoft Visual J# .NET 2.0** runtime & compiler (`vjc.exe`, `vjslib.dll`, `vjsc.dll`, `vjswfc.dll`)
-- **MSXML 4.0 SP3** (`msxml4.dll`, `msxml4r.dll`)
-- **Windows Script Host & VBScript** preservation guard (including Windows 11 24H2+ DISM FoD capability)
-- **DirectX Complete Suite**: June 2010 End-User Runtimes (`D3DX9`/`10`/`11`, `XAudio2`, `XACT`, `XInput`, `X3DAudio`), DirectX 12 (Win10/11 Agility SDK + XP/Vista stubs), Managed DirectX 1.1/2.0, Direct3D Retained Mode (`d3drm.dll` + `d3dxof.dll`)
-- **LAV Filters** (`x86` & `x64` DirectShow Splitters, Video & Audio decoders)
-- **Windows XP & Retro Game Compatibility Suite**: DirectPlay DISM enabler, Indeo 3/4/5 codec entries, SafeDiscShim (`SafeDiscShim.sdb` + `drvmgt.dll`), and the 12-tool **XPGameFixes** drop-in toolkit (`dgVoodoo2`, `cnc-ddraw` + GLSL shaders, `d3d8to9`, `DSOAL`, `D3DRM`, `ogg-winmm`, `FrogASPI`, `MS-DOS Player`, `Roland SC-55` SoundFont, `GFWL`, `DirectInput-to-XInput`)
-- **16-bit Legacy & MS-DOS Execution**: WineVDM / OTVDM (`NtVdm64` integration for 64-bit Windows) and native 32-bit NTVDM DISM enabler
-- **WinHlp32** standalone `.hlp` viewer + `.hlp` association
-- **3D & Game Runtimes**: OpenAL (`OpenAL32.dll`), Khronos Vulkan Loader (`vulkan-1.dll`), NVIDIA PhysX (`x86`/`x64`), Microsoft XNA Framework 4.0
-- **Visual Basic 1.0–6.0** complete runtimes (`VBRUN100`–`msvbvm60.dll` + `MSCOMCTL.OCX`)
-- **Legacy Web Media Players**: Ruffle (`x86` & `x64`), Adobe Flash Player 32 Standalone Projector, Shockwave Director Projector (`SPR.exe`) with `.swf`/`.dcr`/`.dir`/`.dxr` file associations
-- **Online Add-ons**: Eclipse Temurin OpenJDK (8u392 on XP/Vista, 17.0.10 on Win7+), Python Portable (3.4.4 MSI on XP, 3.11.9 embeddable on Win7+), Microsoft Edge WebView2 Runtime (Win7 SP1–11)
+Initial archived release mirrored from Google Drive (`StarInstaller_XP-11_AIO.exe`, Inno Setup 5.6.x Unicode).

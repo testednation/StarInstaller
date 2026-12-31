@@ -1,14 +1,36 @@
 # StarInstaller
 
-**All-In-One Windows XP–11 Runtime, Framework, DirectX, Codec & Retro Game Preservation Suite**
+**All-In-One Windows XP–11 Runtime, CPU ISA Illegal-Instruction Fix, DirectX, Codec & Retro Game Preservation Suite**
 
 [![Release](https://img.shields.io/github/v/release/testednation/StarInstaller?label=release)](https://github.com/testednation/StarInstaller/releases)
-[![Platform](https://img.shields.io/badge/Windows-XP%20%E2%80%93%2011%20(x86%20%2F%20x64)-0078D6)](#os-compatibility)
+[![Build & Functional Tests](https://github.com/testednation/StarInstaller/actions/workflows/build.yml/badge.svg)](https://github.com/testednation/StarInstaller/actions/workflows/build.yml)
+[![Platform](https://img.shields.io/badge/Windows-XP%20%E2%80%93%2011%20(x86%20%2F%20x64)-0078D6)](#complete-component-matrix-v20264)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-StarInstaller packs every essential legacy and modern Windows runtime, DirectX library, DirectShow codec, 16-bit execution engine, classic web projector, and retro PC game compatibility wrapper into a single **offline-first Inno Setup installer** (~121 MB compressed / ~698 MB uncompressed) with optional online developer add-ons.
+StarInstaller packs every essential legacy and modern Windows runtime, DirectX library, DirectShow codec, 16-bit execution engine, classic web projector, retro PC game compatibility wrapper, and **CPU ISA illegal-instruction (`0xC000001D`) mitigation toolkit** into a single **offline-first Inno Setup 5.6.1 Unicode installer** (plus a `<1 MB` verified Web Stub installer).
 
-> **Pre-built Installer:** Download **`StarInstaller_XP-11_AIO.exe`** directly from [**GitHub Releases (`v2026.3`)**](https://github.com/testednation/StarInstaller/releases/tag/v2026.3) along with `SHA256SUMS.txt`.
+> **Downloads:** Grab **`StarInstaller_XP-11_AIO.exe`** (offline AIO), **`StarInstaller_Web.exe`** (<1 MB verified web stub), or standalone **`StarPatcher.exe` / `StarPatcher32.exe`** from [**GitHub Releases (`v2026.4`)**](https://github.com/testednation/StarInstaller/releases).
+
+---
+
+## Fixing Illegal Instructions (`0xC000001D`) in Apps & Games
+
+If apps crash with `0xC000001D` (`STATUS_ILLEGAL_INSTRUCTION`) on older CPUs (non-AVX / non-AVX2 / pre-Haswell / older VMs) or after installing mismatched runtimes, StarInstaller `v2026.4` addresses this at three layers:
+
+1. **Zero Unsafe OS DLL Overwrites:** System-owned DLLs (`mfc42`, `msvcp60`, `ucrtbase`, `XAudio2_8/9`, `XInput1_4/9_1_0`) use strict `onlyifdoesntexist`, and VC++/DirectX/Vulkan/OpenAL use version checks so newer system DLLs are never downgraded or mismatched.
+2. **Bundled [FastRedirect v2.3.0](https://github.com/testednation/fastredirect) (`cpufix\fastredirect`):** Runs modern AVX / AVX2 / FMA3 / BMI1 / BMI2 / F16C / SSE4.1 / SSE4.2 / POPCNT / LZCNT / TZCNT / MOVBE binaries on older SSE-only CPUs via an in-process `#UD` Vectored Exception Handler:
+   ```bat
+   fastredirect launch --avx-redirect=spoof "C:\Path\To\ModernApp.exe"
+   fastredirect cpu-test
+   ```
+3. **Bundled `StarPatcher` (`cpufix\starpatcher`):** Native zero-dependency Win32 C++ GUI + CLI compiled with strict baseline ISA (`/arch:IA32` on x86, SSE2-only on x64):
+   ```bat
+   StarPatcher.exe --diag                          :: Check CPU ISA & all installed runtimes
+   StarPatcher.exe --inspect "C:\Game\game.exe"    :: Scan PE imports, 4GB LAA & AVX/SSE4 risk
+   StarPatcher.exe --laa "C:\Game\game.exe"        :: Enable 4GB Large Address Aware (+ .bak)
+   StarPatcher.exe --apply dxvk "C:\Game\game.exe" :: 1-click drop-in deploy (+ rollback)
+   StarPatcher.exe --verify-dll "C:\Path\foo.dll"  :: SEH-guarded LoadLibraryW (catches 0xC000001D)
+   ```
 
 ---
 
@@ -18,65 +40,55 @@ StarInstaller packs every essential legacy and modern Windows runtime, DirectX l
 
 | Profile | Description |
 |---------|-------------|
-| **Full Installation** *(Recommended)* | Complete runtime, codec, retro gaming, 16-bit, media player & developer suite |
-| **Gaming & Retro Suite** | VC++ AIO, DirectX 9–12 & D3DRM, LAV Filters, MSXML 4.0, XP Game Fixes (DirectPlay, Indeo, SafeDiscShim, 12-tool Drop-in Kit), WineVDM/NTVDM, WinHlp32, OpenAL, Vulkan, PhysX, XNA 4.0, VB 1–6, Flash/Ruffle, Shockwave |
-| **Developer Suite** | VC++ AIO, .NET 4.8.1, Visual J# 2.0, MSXML 4.0, WSH/VBScript Guard, DirectX 9–12 & Managed DX, WinHlp32, OpenJDK, Python Portable, WebView2 |
-| **Custom** | Pick any individual component; incompatible OS components are automatically grayed out based on detected Windows version and architecture |
+| **Full Installation** *(Recommended)* | Complete runtime, CPU ISA fix, codec, retro gaming, 16-bit, media player & developer suite |
+| **Gaming & Retro Suite** | VC++ AIO, FastRedirect, StarPatcher, DirectX 9–12 & D3DRM, DXVK 3.2.1, DDrawCompat 0.7.2, dgVoodoo2, cnc-ddraw, DSOAL, Xidi 5.0.1, XDead GFWL, ASI Loader, LAV Filters, MSXML 4.0, DirectPlay, SafeDiscShim, WineVDM/NTVDM, WinHlp32, OpenAL, Vulkan, PhysX, XNA 4.0, VB 1–6, Flash/Ruffle, Shockwave |
+| **Developer Suite** | VC++ AIO, .NET 4.8.1 / 8 LTS / 10, Visual J# 2.0, MSXML 4.0, WSH/VBScript Guard, FastRedirect, StarPatcher, DirectX 9–12 & Managed DX, WinHlp32, OpenJDK, Python 3.12, WebView2 |
+| **Custom** | Pick any individual component; incompatible OS components are automatically disabled |
 
 ---
 
-### Complete Component Matrix (`v2026.3`)
+### Complete Component Matrix (`v2026.4`)
 
 | Component | Key Contents | Arch | Mode | OS Support |
 |-----------|--------------|------|------|------------|
-| **Visual C++ AIO (1998–2022)** | `msvcp60`–`140`, `msvcr71`–`120`, `vcruntime140`, `concrt140`, `vcamp`, `vccorlib`, `vcomp`, `mfc42`/`mfc42u`, `ucrtbase` | x86 + x64 | Offline | XP – 11 |
-| **DirectX June 2010 (`directx\dx9`)** | Full `D3DX9_24`–`43`, `D3DX10_33`–`43`, `D3DX11_42`–`43`, `XAudio2_0`–`9`, `XACT2`/`3`, `X3DAudio`, `XAPOFX`, `XInput` | x86 + x64 | Offline | XP – 11 |
-| **DirectX 12 (`directx\dx12`)** | Win10/11 Agility SDK (`D3D12Core`, `D3D12`, `DXCore`, `D3DCompiler_47`, `d3d12SDKLayers`) + XP/Vista stubs | x86 + x64 | Offline | XP – 11 |
+| **Visual C++ AIO (1998–2026)** | `msvcp60`–`140`, `msvcr71`–`120`, `vcruntime140`, `concrt140`, `vcamp`, `vccorlib`, `vcomp`, `mfc42`/`mfc42u`, `ucrtbase` + full `Major`/`Minor`/`Bld`/`Version` registry keys | x86 + x64 | Offline | XP – 11 |
+| **FastRedirect v2.3.0 (`cpufix\fastredirect`)** | AVX/AVX2/FMA/BMI/SSE4-to-SSE `#UD` CPU ISA Redirect + Legacy Win32 GPU/Dark-Mode Engine | x86 + x64 | Offline | XP SP3 – 11 |
+| **StarPatcher (`cpufix\starpatcher`)** | Native Win32 GUI/CLI: PE/ISA scanner, 4GB LAA patcher, 1-click drop-in deployer/rollback, `--diag`, `--verify-dll` | x86 + x64 | Offline | XP SP3 – 11 |
+| **DirectX June 2010 (`directx\dx9`)** | `D3DX9_24`–`43`, `D3DX10_33`–`43`, `D3DX11_42`–`43`, `XAudio2_0`–`9`, `XACT2`/`3`, `X3DAudio`, `XInput` | x86 + x64 | Offline | XP – 11 |
+| **DirectX 12 (`directx\dx12`)** | App-local Win10/11 Agility SDK (`{app}\DirectX12\`) + XP-only stubs (never touches Win7/8/8.1/10/11 `System32`) | x86 + x64 | Offline | XP – 11 |
 | **Managed DirectX (`directx\managed`)** | `.NET 1.1 / 2.0` `Microsoft.DirectX*.dll` assemblies | x86 | Offline | XP – 11 |
-| **Direct3D Retained Mode (`directx\d3drm`)** | `d3drm.dll` & `d3dxof.dll` (fixes 1990s DirectX 5/6 games) | x86 | Offline | XP – 11 |
-| **.NET Framework 4.8.1 (`dotnet`)** | Core CLR `v4.0.30319` + BCL + `csc`/`vbc`/`MSBuild` + `mscoree.dll` shims | x86 + x64 | Offline | Pre-Win10 |
+| **Direct3D Retained Mode (`directx\d3drm`)** | `d3drm.dll` & `d3dxof.dll` (1990s DirectX 5/6 games) | x86 | Offline | XP – 11 |
+| **.NET Framework 4.8.1 (`dotnet`)** | Core CLR `v4.0.30319` + BCL + Compilers + `mscoree.dll` shims | x86 + x64 | Offline | Pre-Win10 |
+| **.NET 8 LTS & .NET 10 Desktop (`dotnet8`/`dotnet10`)** | Official Microsoft Windows Desktop Runtimes | x86 / x64 | Online | Win7 SP1 – 11 |
 | **Visual J# .NET 2.0 (`vjsharp`)** | `vjc.exe`, `vjsc.dll`, `vjslib.dll`, `vjsnativ.dll`, `vjswfc.dll` | x86 | Offline | XP – 11 |
-| **MSXML 4.0 SP3 (`msxml`)** | `msxml4.dll` + `msxml4r.dll` (COM-registered) | x86 | Offline | XP – 11 |
-| **WSH & VBScript Guard (`vbscript`)** | Re-registers `vbscript.dll`, enables WSH, preserves Windows 11 24H2+ `VBSCRIPT` FoD via DISM | x86 + x64 | Offline | XP – 11 |
-| **LAV Filters (`lavfilters`)** | DirectShow `LAVSplitter.ax`, `LAVVideo.ax`, `LAVAudio.ax` + FFmpeg/QuickSync/libbluray | x86 + x64 | Offline | XP – 11 |
-| **XP & Retro Game Compatibility** | DirectPlay DISM enabler, Indeo 3/4/5 registry entries, **SafeDiscShim** (`SafeDiscShim.sdb` + `drvmgt.dll`), and the [**12-Tool XPGameFixes Drop-in Toolkit**](docs/XP_GAME_FIXES.md) (`dgVoodoo2`, `cnc-ddraw` + GLSL shaders, `d3d8to9`, `DSOAL`, `ogg-winmm`, `FrogASPI`, `D3DRM`, `MS-DOS Player`, `Roland SC-55.sf2`, etc.) | x86 + x64 | Offline | XP – 11 |
-| **16-Bit Legacy & MS-DOS (`dos16bit`)** | **WineVDM / OTVDM** (`NtVdm64` integration for 64-bit Windows) & native 32-bit **NTVDM** DISM enabler | x64 / x86 | Offline | Win7 – 11 |
+| **MSXML 4.0 SP3 (`msxml`)** | `msxml4.dll` + `msxml4r.dll` (explicit 32-bit COM registration) | x86 | Offline | XP – 11 |
+| **WSH & VBScript Guard (`vbscript`)** | Re-registers `vbscript.dll`, enables WSH, preserves Win11 24H2+ `VBSCRIPT` FoD via DISM | x86 + x64 | Offline | XP – 11 |
+| **LAV Filters (`lavfilters`)** | DirectShow `LAVSplitter.ax`, `LAVVideo.ax`, `LAVAudio.ax` + clean unregister on uninstall | x86 + x64 | Offline | XP – 11 |
+| **Retro Game Drop-in Kit (`xpgamecompat\dropin`)** | [**15-Tool Drop-in Toolkit**](docs/XP_GAME_FIXES.md): **DXVK 3.2.1**, **DDrawCompat 0.7.2**, **dgVoodoo2**, **cnc-ddraw** + GLSL shaders, **d3d8to9**, **DSOAL**, **Xidi 5.0.1** (DirectInput→XInput), **XDead + XLivelessAddon** (GFWL), **Ultimate-ASI-Loader**, **ogg-winmm**, **FrogASPI**, **D3DRM**, **MS-DOS Player**, **Roland SC-55.sf2**, **SafeDiscRun.cmd** | x86 + x64 | Offline | XP – 11 |
+| **SafeDiscShim (`xpgamecompat\safedisc`)** | `SafeDiscShim.sdb` + `drvmgt.dll` + per-game `SafeDiscRun.cmd` (zero global `__COMPAT_LAYER` pollution) | x86 | Offline | Win7 – 11 |
+| **16-Bit Legacy & MS-DOS (`dos16bit`)** | **WineVDM / OTVDM** (`NtVdm64` for x64) & native 32-bit **NTVDM** DISM enabler | x64 / x86 | Offline | Win7 – 11 |
 | **WinHlp32 (`winhlp32`)** | Standalone patched `winhlp32.exe` + `.hlp` file association | x86 | Offline | Vista – 11 |
-| **OpenAL (`openal`)** | `OpenAL32.dll` 3D audio runtime | x86 + x64 | Offline | XP – 11 |
-| **Vulkan Loader (`vulkan`)** | Khronos `vulkan-1.dll` runtime loader | x86 + x64 | Offline | Win7 – 11 |
-| **NVIDIA PhysX (`physx`)** | `PhysXDevice`, `PhysXLoader`, `PhysXUpdateLoader`, `cudart*_65` | x86 + x64 | Offline | XP – 11 |
-| **Microsoft XNA 4.0 (`xna`)** | `Microsoft.Xna.Framework*.dll` + `XnaNative.dll` | x86 | Offline | XP – 11 |
+| **OpenAL / Vulkan / PhysX / XNA 4.0** | `OpenAL32.dll`, `vulkan-1.dll`, NVIDIA PhysX (`x86`/`x64`), XNA Framework 4.0 | x86 + x64 | Offline | XP – 11 |
 | **Visual Basic 1.0 – 6.0 (`vb`)** | `msvbvm60.dll`, `MSCOMCTL.OCX`, `MSVBVM50.DLL`, `Vb40032`, `Vb40016`, `Vbrun300`, `VBRUN200`, `VBRUN100` | x86 | Offline | XP – 11 |
-| **Flash & Ruffle (`flash`)** | **Ruffle** desktop emulator (`x86` & `x64`), **Adobe Flash Player 32** Standalone Projector, `.swf` association + *"Play with Ruffle Emulator"* context menu | x86 + x64 | Offline | XP – 11 |
-| **Shockwave Director (`shockwave`)** | Shockwave Projector (`SPR.exe`) + `.dcr` / `.dir` / `.dxr` associations | x86 | Offline | XP – 11 |
-| **Eclipse Temurin OpenJDK (`java`)** | Temurin 8 (XP/Vista) or Temurin 17 (Win7+), sets `JAVA_HOME` & `PATH` | x86 / x64 | Online | XP – 11 |
-| **Python Portable (`python`)** | Python 3.4.4 MSI (XP) or Python 3.11.9 Embeddable (Win7+), adds to `PATH` | x86 / x64 | Online | XP – 11 |
+| **Flash, Ruffle & Shockwave** | **Ruffle** (`x86`/`x64`), **Flash Player 32** Standalone, **Shockwave Projector (`SPR.exe`)** + file associations | x86 + x64 | Offline | XP – 11 |
+| **Eclipse Temurin OpenJDK (`java`)** | Temurin 8 (XP/Vista), Temurin 17 (Win7+ x86), **Temurin 21.0.13 LTS GA** (Win7+ x64) | x86 / x64 | Online | XP – 11 |
+| **Python Portable (`python`)** | Python 3.4.4 MSI (XP) or **Python 3.12.8 Embeddable** with `import site` auto-enabled | x86 / x64 | Online | XP – 11 |
 | **Edge WebView2 (`webview2`)** | Official Evergreen Bootstrapper (`/silent /install`) | x86 / x64 | Online | Win7 SP1 – 11 |
 
 ---
 
 ## Silent & Unattended Installation
 
-StarInstaller supports standard Inno Setup command-line switches for automated OS deployment, MDT, or WinPE post-install scripts:
-
 ```bat
 :: Full silent install (no UI, no reboot)
 StarInstaller_XP-11_AIO.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
 
-:: Install only the Gaming & Retro preset
+:: Gaming & Retro preset (includes FastRedirect, StarPatcher, DXVK, DDrawCompat, Xidi, GFWL)
 StarInstaller_XP-11_AIO.exe /VERYSILENT /TYPE=gaming /NORESTART
 
-:: Install specific components (example: VC++, DirectX 9, LAV Filters, WineVDM)
-StarInstaller_XP-11_AIO.exe /VERYSILENT /COMPONENTS="vcredist,directx\dx9,lavfilters,dos16bit\winevdm" /NORESTART
+:: Custom component subset
+StarInstaller_XP-11_AIO.exe /VERYSILENT /COMPONENTS="vcredist,cpufix,directx\dx9,lavfilters,dos16bit\winevdm" /NORESTART
 ```
-
----
-
-## Star* Ecosystem Integration
-
-StarInstaller installs to `C:\Program Files\StarInstaller\` by default and integrates with companion tools:
-- **[FastRedirect](https://github.com/testednation/fastredirect)** auto-discovers `StarInstaller\WineVDM\otvdmw.exe` (16-bit Win16 delegation) and `StarInstaller\XPGameFixes\dgVoodoo2\`.
-- **`MS-DOS Player`** (`msdos.exe`) and **`WineVDM`** are automatically added to the system `PATH` when selected.
 
 ---
 
@@ -84,68 +96,34 @@ StarInstaller installs to `C:\Program Files\StarInstaller\` by default and integ
 
 ```text
 StarInstaller/
+├── .github/workflows/build.yml   # Windows CI: compile StarPatcher + AIO + Web + functional tests + release
 ├── installer/
-│   └── StarInstaller.iss         # Complete reconstructed Inno Setup build script
-├── configs/                      # Extracted INI/CONF/INF/REG configs, GLSL shaders & READMEs
-│   ├── LAVFilters/
-│   ├── Ruffle/
-│   ├── Shockwave/
-│   ├── WineVDM/
-│   ├── WinHlp32/
-│   └── XPGameFixes/
-├── docs/
-│   ├── XP_GAME_FIXES.md          # Usage guide for the 12-tool retro game drop-in kit
-│   └── IMPROVEMENTS.md           # Technical audit of v2026.3 bugs & v2026.4+ roadmap
-├── manifests/
-│   ├── payloads.json             # Complete SHA-256 + PE architecture manifest (790 files)
-│   └── SHA256SUMS.txt            # Release binary checksum
+│   ├── StarInstaller.iss         # Full AIO Inno Setup 5.6.1 Unicode / 6.x script
+│   └── StarInstaller_Web.iss     # <1 MB SHA-256-verified Web Stub installer
+├── src/starpatcher/
+│   └── starpatcher.cpp           # Zero-dependency Win32 C++ GUI/CLI (LAA, PE/ISA, drop-in, --diag, --verify-dll)
 ├── scripts/
-│   └── extract_payloads.py       # Unpacks & verifies binary payloads from Release EXE
+│   ├── extract_payloads.py       # Unpacks baseline payloads with SHA-256 check
+│   ├── stage_v2026_4_payloads.py # Overlays DXVK, DDrawCompat, Xidi, XDead, FastRedirect, StarPatcher
+│   └── audit_payloads.py         # Automated PE arch, duplicate DLL & required file CI audit
+├── tests/
+│   └── functional_test.ps1       # Live Windows silent install, SEH LoadLibraryW (0xC000001D), FastRedirect cpu-test & uninstall tests
+├── configs/                      # Extracted INI/CONF/INF/REG configs, GLSL shaders & READMEs
+├── docs/
+│   ├── XP_GAME_FIXES.md          # Usage guide for the retro game drop-in toolkit
+│   └── IMPROVEMENTS.md           # Technical audit & roadmap
+├── manifests/
+│   ├── payloads.json             # Baseline payload SHA-256 & PE manifest
+│   └── SHA256SUMS.txt            # Release binary checksums
 ├── CHANGELOG.md
 ├── LICENSE
 └── README.md
 ```
 
-> Large third-party binary payloads (~698 MB uncompressed) are intentionally excluded from Git history and distributed via [**GitHub Releases**](https://github.com/testednation/StarInstaller/releases).
-
 ---
 
-## Building From Source
+## Automated Verification & Functional Testing
 
-1. **Download the baseline payload installer** (`StarInstaller_XP-11_AIO.exe`) from [GitHub Releases](https://github.com/testednation/StarInstaller/releases/tag/v2026.3).
-2. **Stage and verify payloads** (requires Python 3.8+ and [`innoextract`](https://constexpr.org/innoextract/)):
-   ```bash
-   python3 scripts/extract_payloads.py path/to/StarInstaller_XP-11_AIO.exe
-   ```
-   This verifies the SHA-256 of the executable and all 790 extracted files against [`manifests/payloads.json`](manifests/payloads.json) and populates `payloads/`.
-3. **Compile with Inno Setup** (5.6+ Unicode or 6.x):
-   ```bat
-   iscc installer\StarInstaller.iss
-   ```
-   The compiled executable is written to `Output\StarInstaller_XP-11_AIO.exe`.
-
----
-
-## Known Issues & Planned Improvements
-
-During the `v2026.3` repository migration and binary audit, several concrete bugs and upgrade opportunities were identified — see [**`docs/IMPROVEMENTS.md`**](docs/IMPROVEMENTS.md) for the full breakdown. Highlights:
-
-- **Bug Fixes (`v2026.4`)**:
-  - Replace mispackaged `xlive.dll` and `dinput8.dll` (currently both are Ultimate-ASI-Loader) with genuine **xliveless** and **Xidi** (`DirectInput`→`XInput`).
-  - Bundle the missing `ir*_original.dll` targets needed by the Indeo 3/4/5 wrapper DLLs.
-  - Restrict XP `d3d12.dll`/`dxgi.dll` stubs strictly to Windows XP (not Win 7/8/8.1), and keep Win10/11 Agility SDK app-local.
-  - Stop setting `__COMPAT_LAYER=RedirectDrvMgt` globally in machine environment variables.
-  - Add full VC++ registry version keys (`Major`/`Minor`/`Bld`/`Rbld` + `WOW6432Node`) and missing DirectX `XAPOFX1_1`–`1_5.dll`.
-  - Update Temurin/Python URLs, verify download SHA-256 hashes, fix Win7 PowerShell TLS 1.2 & XP HTTPS downloads, and enable `pip` on embeddable Python.
-- **Planned Additions**:
-  - **DXVK** (D3D8/9/10/11 → Vulkan), **DDrawCompat**, **4GB/LAA Patcher**, **.NET 8/10 Desktop Runtime**, **VC++ 2005/2008 SxS manifests**, **VirtualMIDISynth** auto-wired to `Roland_SC55.sf2`, a native Win32 **Game Drop-in Patcher GUI**, and a **Web/Stub installer** variant.
-
----
-
-## Verification (`v2026.3`)
-
-```text
-SHA-256 (StarInstaller_XP-11_AIO.exe):
-d683bb654f446b79b82e1dfe25c902df974a4ee20668b1c8b20de5a6734ad67e
-Size: 126,848,695 bytes (121.0 MiB, Inno Setup 5.6.1 Unicode — Windows XP–11)
-```
+Every build in GitHub Actions (`windows-latest`) runs:
+1. **`scripts/audit_payloads.py`** — blocks builds on any PE architecture mismatch (`x86` vs `x64`), mispackaged duplicate DLL (`xlive.dll == dinput8.dll`), or missing required payload.
+2. **`tests/functional_test.ps1`** — silently installs `StarInstaller_XP-11_AIO.exe`, runs SEH-guarded `LoadLibraryW` across 29 x64 & x86 DLLs (failing immediately on `0xC000001D` Illegal Instruction), executes `fastredirect cpu-test` (x64 & x86 `#UD` AVX/AVX2/BMI/SSE4 emulation), tests `StarPatcher` (`--diag`, `--inspect`, `--laa`, `--apply`, `--rollback`), verifies `ruffle.exe --version`, checks registry integrity, and verifies clean silent uninstallation.

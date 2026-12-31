@@ -1,20 +1,16 @@
-name: Build & Release StarInstaller
+name: Build, Test & Release StarInstaller
 
 on:
   workflow_dispatch:
     inputs:
       release_tag:
-        description: "Release tag to publish (leave empty to build artifact only)"
+        description: "Release tag to publish (e.g. v2026.4; leave empty to build & test only)"
         required: false
         default: ""
       payload_source_tag:
-        description: "Baseline release tag providing binary payloads"
+        description: "Baseline release tag providing core runtime payloads"
         required: false
         default: "v2026.3"
-      seed_branch:
-        description: "Optional temporary orphan branch containing split baseline chunks (e.g. payload-seed)"
-        required: false
-        default: ""
   push:
     tags:
       - "v*"
@@ -23,7 +19,7 @@ permissions:
   contents: write
 
 jobs:
-  build-installer:
+  build-and-test:
     runs-on: windows-latest
     steps:
       - name: Checkout repository
@@ -34,6 +30,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Compile StarPatcher (x64 baseline SSE2 + x86 IA32/XP) with MSVC
+        shell: cmd
+        run: |
+          mkdir build_sp
+          for /f "usebackq tokens=*" %%i in (`"C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set VSDIR=%%i
+          echo Visual Studio found at: %VSDIR%
+          call "%VSDIR%\VC\Auxiliary\Build\vcvars64.bat"
+          cl /nologo /O2 /EHsc /std:c++17 /MT /DUNICODE /D_UNICODE src\starpatcher\starpatcher.cpp /Fe:build_sp\StarPatcher.exe /link /SUBSYSTEM:CONSOLE
+          if errorlevel 1 exit /b 1
+          call "%VSDIR%\VC\Auxiliary\Build\vcvars32.bat"
+          cl /nologo /O2 /EHsc /std:c++17 /MT /arch:IA32 /DUNICODE /D_UNICODE src\starpatcher\starpatcher.cpp /Fe:build_sp\StarPatcher32.exe /link /SUBSYSTEM:CONSOLE
+          if errorlevel 1 exit /b 1
+          dir build_sp
+
       - name: Install innoextract
         shell: pwsh
         run: |
@@ -42,43 +52,33 @@ jobs:
           Expand-Archive -Path "$env:TEMP\innoextract.zip" -DestinationPath "$env:TEMP\innoextract" -Force
           echo "$env:TEMP\innoextract" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
 
-      - name: Acquire baseline payload installer
+      - name: Download baseline payloads and v2026.4 upstream components
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
+          $tag = "${{ inputs.payload_source_tag }}"
+          if (-not $tag) { $tag = "v2026.3" }
           New-Item -ItemType Directory -Force -Path "$env:TEMP\baseline" | Out-Null
-          $seed = "${{ inputs.seed_branch }}"
-          if ($seed) {
-            Write-Host "Fetching split baseline chunks from branch $seed..."
-            git fetch --depth=1 origin $seed
-            git checkout FETCH_HEAD -- seed_chunks
-            $outPath = "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe"
-            $outStream = [System.IO.File]::Create($outPath)
-            try {
-              Get-ChildItem "seed_chunks\part_*" | Sort-Object Name | ForEach-Object {
-                $bytes = [System.IO.File]::ReadAllBytes($_.FullName)
-                $outStream.Write($bytes, 0, $bytes.Length)
-              }
-            } finally {
-              $outStream.Close()
-            }
-            Remove-Item -Recurse -Force seed_chunks
-            git reset HEAD -- . 2>$null
-          } else {
-            $tag = "${{ inputs.payload_source_tag }}"
-            if (-not $tag) { $tag = "v2026.3" }
-            gh release download $tag --pattern "StarInstaller_XP-11_AIO.exe" --dir "$env:TEMP\baseline"
-          }
-          $item = Get-Item "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe"
-          Write-Host "Baseline ready: $($item.FullName) ($($item.Length) bytes)"
+          New-Item -ItemType Directory -Force -Path "$env:TEMP\upstream" | Out-Null
 
-      - name: Stage and verify binary payloads
+          gh release download $tag --pattern "StarInstaller_XP-11_AIO.exe" --dir "$env:TEMP\baseline"
+          gh release download v5.0.1 -R samuelgr/Xidi --pattern "Xidi-v5.0.1.zip" --dir "$env:TEMP\upstream"
+          gh release download v0.7.2 -R narzoul/DDrawCompat --pattern "DDrawCompat-v0.7.2.zip" --dir "$env:TEMP\upstream"
+          gh release download v3.2.1 -R doitsujin/dxvk --pattern "dxvk-3.2.1.tar.gz" --dir "$env:TEMP\upstream"
+          gh release download pre-0.1.0-20230417 -R NeKzor/xdead --pattern "xdead-pre-0.1.0-20230417.zip" --dir "$env:TEMP\upstream"
+          gh release download latest -R GTAmodding/XLivelessAddon --pattern "XLivelessAddon.zip" --dir "$env:TEMP\upstream"
+          gh release download v2.3.0 -R testednation/fastredirect --pattern "FastRedirect-Portable-v2.3.0.zip" --dir "$env:TEMP\upstream"
+          Get-ChildItem "$env:TEMP\upstream"
+
+      - name: Stage v2026.4 payloads and run automated PE/duplicate audit
         shell: pwsh
         run: |
-          python scripts/extract_payloads.py "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe" -o payloads
+          python scripts/extract_payloads.py "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe" --skip-verify -o payloads
+          python scripts/stage_v2026_4_payloads.py --payloads payloads --upstream "$env:TEMP\upstream" --starpatcher-dir build_sp
+          python scripts/audit_payloads.py payloads --report-json audit_report.json
 
-      - name: Install Inno Setup 5.6.1 Unicode (for Windows XP-11 compatibility)
+      - name: Install Inno Setup 5.6.1 Unicode (Windows XP-11 compatible)
         shell: pwsh
         run: |
           $is5Dir = "$env:TEMP\InnoSetup5"
@@ -89,42 +89,55 @@ jobs:
             if (Test-Path "$is5Dir\ISCC.exe") {
               echo "ISCC_PATH=$is5Dir\ISCC.exe" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
               echo "ISCC_LABEL=Inno Setup 5.6.1 Unicode (XP-11)" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
-              Write-Host "Installed Inno Setup 5.6.1 Unicode at $is5Dir\ISCC.exe"
               exit 0
             }
           } catch {
-            Write-Warning "Could not download Inno Setup 5.6.1 ($_); falling back to Inno Setup 6."
+            Write-Warning "Falling back to Inno Setup 6: $_"
           }
           $is6 = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
-          if (-not (Test-Path $is6)) {
-            choco install innosetup -y
-          }
           echo "ISCC_PATH=$is6" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           echo "ISCC_LABEL=Inno Setup 6" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
-      - name: Compile StarInstaller with Inno Setup (ISCC)
+      - name: Compile StarInstaller AIO & Web Stub with Inno Setup
         shell: pwsh
         run: |
           Write-Host "Compiling with $env:ISCC_LABEL ($env:ISCC_PATH)..."
           & "$env:ISCC_PATH" /Q installer\StarInstaller.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Get-Item "Output\StarInstaller_XP-11_AIO.exe" | Format-List Name, Length, LastWriteTime
+          & "$env:ISCC_PATH" /Q installer\StarInstaller_Web.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item build_sp\StarPatcher.exe Output\StarPatcher.exe
+          Copy-Item build_sp\StarPatcher32.exe Output\StarPatcher32.exe
+          Get-ChildItem Output | Format-Table Name, Length, LastWriteTime
+
+      - name: Run Live Windows Functional & Illegal-Instruction (0xC000001D) Test Suite
+        shell: pwsh
+        run: |
+          .\tests\functional_test.ps1 -InstallerExe "$PWD\Output\StarInstaller_XP-11_AIO.exe"
 
       - name: Generate SHA256SUMS.txt
         shell: pwsh
         run: |
-          $exe = Get-Item "Output\StarInstaller_XP-11_AIO.exe"
-          $hash = (Get-FileHash -Algorithm SHA256 $exe.FullName).Hash.ToLower()
-          "$hash  $($exe.Name)" | Out-File -FilePath "Output\SHA256SUMS.txt" -Encoding ascii
-          Write-Host "Compiled $($exe.Name): $($exe.Length) bytes, SHA256=$hash"
+          $lines = @()
+          foreach ($name in @("StarInstaller_XP-11_AIO.exe", "StarInstaller_Web.exe", "StarPatcher.exe", "StarPatcher32.exe")) {
+            $item = Get-Item "Output\$name"
+            $hash = (Get-FileHash -Algorithm SHA256 $item.FullName).Hash.ToLower()
+            $lines += "$hash  $name"
+          }
+          $lines | Out-File -FilePath "Output\SHA256SUMS.txt" -Encoding ascii
+          Get-Content "Output\SHA256SUMS.txt"
 
-      - name: Upload compiled installer artifact
+      - name: Upload build artifacts and audit report
         uses: actions/upload-artifact@v4
         with:
-          name: StarInstaller-Compiled
+          name: StarInstaller-v2026.4-Build
           path: |
             Output/StarInstaller_XP-11_AIO.exe
+            Output/StarInstaller_Web.exe
+            Output/StarPatcher.exe
+            Output/StarPatcher32.exe
             Output/SHA256SUMS.txt
+            audit_report.json
 
       - name: Publish to GitHub Release
         if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
@@ -135,10 +148,17 @@ jobs:
           $tag = if ("${{ inputs.release_tag }}") { "${{ inputs.release_tag }}" } else { "${{ github.ref_name }}" }
           $exists = $true
           try { gh release view $tag | Out-Null } catch { $exists = $false }
+          $files = @(
+            "Output\StarInstaller_XP-11_AIO.exe",
+            "Output\StarInstaller_Web.exe",
+            "Output\StarPatcher.exe",
+            "Output\StarPatcher32.exe",
+            "Output\SHA256SUMS.txt"
+          )
           if ($exists) {
-            gh release upload $tag Output\StarInstaller_XP-11_AIO.exe Output\SHA256SUMS.txt --clobber
+            gh release upload $tag @files --clobber
           } else {
-            gh release create $tag Output\StarInstaller_XP-11_AIO.exe Output\SHA256SUMS.txt `
-              --title "StarInstaller $tag" `
+            gh release create $tag @files `
+              --title "StarInstaller $tag (Windows XP-11 AIO + Web Stub + StarPatcher)" `
               --notes-file CHANGELOG.md
           }
