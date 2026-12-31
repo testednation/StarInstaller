@@ -1,0 +1,97 @@
+name: Build & Release StarInstaller
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag to publish (leave empty to build artifact only)"
+        required: false
+        default: ""
+      payload_source_tag:
+        description: "Baseline release tag providing binary payloads"
+        required: false
+        default: "v2026.3"
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-installer:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install innoextract
+        shell: pwsh
+        run: |
+          $url = "https://github.com/dscharrer/innoextract/releases/download/1.9/innoextract-1.9-windows.zip"
+          Invoke-WebRequest -Uri $url -OutFile "$env:TEMP\innoextract.zip"
+          Expand-Archive -Path "$env:TEMP\innoextract.zip" -DestinationPath "$env:TEMP\innoextract" -Force
+          echo "$env:TEMP\innoextract" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+
+      - name: Download baseline payload installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $tag = "${{ inputs.payload_source_tag }}"
+          if (-not $tag) { $tag = "v2026.3" }
+          New-Item -ItemType Directory -Force -Path "$env:TEMP\baseline" | Out-Null
+          gh release download $tag --pattern "StarInstaller_XP-11_AIO.exe" --dir "$env:TEMP\baseline"
+
+      - name: Stage and verify binary payloads
+        shell: pwsh
+        run: |
+          python scripts/extract_payloads.py "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe" -o payloads
+
+      - name: Compile StarInstaller with Inno Setup (ISCC)
+        shell: pwsh
+        run: |
+          $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            choco install innosetup -y
+          }
+          & $iscc /V9 installer\StarInstaller.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Generate SHA256SUMS.txt
+        shell: pwsh
+        run: |
+          $exe = Get-Item "Output\StarInstaller_XP-11_AIO.exe"
+          $hash = (Get-FileHash -Algorithm SHA256 $exe.FullName).Hash.ToLower()
+          "$hash  $($exe.Name)" | Out-File -FilePath "Output\SHA256SUMS.txt" -Encoding ascii
+          Write-Host "Built $($exe.Name): $($exe.Length) bytes, SHA256=$hash"
+
+      - name: Upload compiled installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: StarInstaller-Compiled
+          path: |
+            Output/StarInstaller_XP-11_AIO.exe
+            Output/SHA256SUMS.txt
+
+      - name: Publish to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $tag = if ("${{ inputs.release_tag }}") { "${{ inputs.release_tag }}" } else { "${{ github.ref_name }}" }
+          $exists = $true
+          try { gh release view $tag | Out-Null } catch { $exists = $false }
+          if ($exists) {
+            gh release upload $tag Output\StarInstaller_XP-11_AIO.exe Output\SHA256SUMS.txt --clobber
+          } else {
+            gh release create $tag Output\StarInstaller_XP-11_AIO.exe Output\SHA256SUMS.txt `
+              --title "StarInstaller $tag" `
+              --notes-file CHANGELOG.md
+          }

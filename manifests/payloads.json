@@ -1,0 +1,4588 @@
+{
+  "name": "StarInstaller",
+  "version": "2026.3",
+  "source_artifact": {
+    "filename": "StarInstaller_XP-11_AIO.exe",
+    "size_bytes": 126957959,
+    "sha256": "446dab4ccb342663e4582ebbea6c750dc4213a48305379a8b8cd3698473f1a67",
+    "inno_setup_data_version": "5.6.0 (unicode)",
+    "app_id": "{9B7E3E56-47D8-4C2E-8E5A-61F7A4D59F01}",
+    "drive_file_id": "1YHksPDKbgFhtIFVDsLSvnxMB0QHxggQr"
+  },
+  "extracted_summary": {
+    "file_count": 790,
+    "total_uncompressed_bytes": 731792932,
+    "configs_tracked_in_repo": 43
+  },
+  "files": [
+    {
+      "path": "app/DirectX12/Win10_x64/D3D12.dll",
+      "size": 158584,
+      "sha256": "dc7ae3acef2cf573a9b658b6fca692169ca0fef0675304312a294f3fdc5fd060",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/Win10_x64/D3D12Core.dll",
+      "size": 3328032,
+      "sha256": "8a23d826b25b4329522ff451cb52b7f2b34d7f2913cfeb878371ce8bd765fe2d",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/Win10_x64/D3DCompiler_47.dll",
+      "size": 4575232,
+      "sha256": "df5b0601f01c52d97d63f08260673449253c07a5993d892b3fc0bb3056a2298b",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/Win10_x64/DXCore.dll",
+      "size": 237064,
+      "sha256": "9a1c899d2f2e717164bd974d6117937abf52f5d5e4e39bcf8bd5d92187e513df",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/Win10_x64/d3d12SDKLayers.dll",
+      "size": 5774368,
+      "sha256": "10a1bb05c914ff8dcea45b50166759edb970677e9458c34a1a99f7e0aee7be87",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/Win10_x86/D3D12.dll",
+      "size": 103992,
+      "sha256": "db7c152fb238cb69ba8e74cc09f2ebe73e968e859bd2d7f74ff01436c9a24814",
+      "arch": "x86"
+    },
+    {
+      "path": "app/DirectX12/Win10_x86/D3D12Core.dll",
+      "size": 2676152,
+      "sha256": "b90dfac2e24806777ec724d0fc13cc76e9f517e5f28cd2773e06ef81c52fefa5",
+      "arch": "x86"
+    },
+    {
+      "path": "app/DirectX12/Win10_x86/D3DCompiler_47.dll",
+      "size": 3819520,
+      "sha256": "d13715467849072456954720dbe911d3bc22b9d8ee22cdedf16e5446124a379b",
+      "arch": "x86"
+    },
+    {
+      "path": "app/DirectX12/Win10_x86/DXCore.dll",
+      "size": 175792,
+      "sha256": "ef2cb6c3a02d7b4967b9c50accbe09a13176c6d997f9ed0f3bf8a2bbb09eb052",
+      "arch": "x86"
+    },
+    {
+      "path": "app/DirectX12/Win10_x86/d3d12SDKLayers.dll",
+      "size": 4854200,
+      "sha256": "73332a8e73fc7f994ac067ecc31f90c66f3750c8a398ef3e993100136b44ee10",
+      "arch": "x86"
+    },
+    {
+      "path": "app/DirectX12/WinXP_x64/d3d12.dll",
+      "size": 9728,
+      "sha256": "74911aea232768c1534b2167596009fca56e4819d2a49d2c8754a51d20d05429",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/WinXP_x64/dxgi.dll",
+      "size": 9216,
+      "sha256": "174d7809ecda09e2dcfc973908f037d94b4913a46fd392c013eb4ca8002227f1",
+      "arch": "x64"
+    },
+    {
+      "path": "app/DirectX12/WinXP_x86/d3d12.dll",
+      "size": 9216,
+      "sha256": "50d7d909feb7bd46302c0a861a7f63cad6947710958f94980184d818033fbe24",
+      "arch": "x86"
+    },
+    {
+      "path": "app/DirectX12/WinXP_x86/dxgi.dll",
+      "size": 8704,
+      "sha256": "5e770195dba064dedc20170d4314f69d777058ae4da8a88a8394a8c39e8c03ba",
+      "arch": "x86"
+    },
+    {
+      "path": "app/FlashPlayer/flashplayer_32_sa.exe",
+      "size": 16811576,
+      "sha256": "9d51df0c26e9ec4717a3da2e184cde831ca139d49e4a7c2f9e26028f8c4dfa52",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x64/IntelQuickSyncDecoder.dll",
+      "size": 524448,
+      "sha256": "4d62c5f2d3fb88136ebdbd60d459e593e395f64a8d18752fc1fdcb60172d78a2",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/LAVAudio.ax",
+      "size": 346272,
+      "sha256": "6c1d1f9660841e682029757b1b103b2f48c5a377042dea8430f08529e1ae75ee",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/LAVSplitter.ax",
+      "size": 689312,
+      "sha256": "d16a1a53eb886c7ec68b5d1c3b88c9d25dd3b1556a5ee270d8ec3ef9751fb40e",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/LAVVideo.ax",
+      "size": 1292960,
+      "sha256": "30dc9e00aebfde9ad85add4866faaf10a8d5bad7574d02b9229ef545c7b40d78",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/avcodec-lav-63.dll",
+      "size": 15536880,
+      "sha256": "ef802e806876290e22825b09f82c17aa30e0e4aea97960e196d207c70cee9648",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/avfilter-lav-12.dll",
+      "size": 268528,
+      "sha256": "45c9d402f3f4d3ce7a5c0aa342bfdf9a2018d61cba3913acf31a7bd74b7ecf65",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/avformat-lav-63.dll",
+      "size": 5831408,
+      "sha256": "e53dbdc11022576a58b2f383cc1aa2c1fedc1398565a107ad6683f328e446b64",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/avutil-lav-61.dll",
+      "size": 1087216,
+      "sha256": "8aea5f91fa28745777f4c1a8f33af0eba63486282c403d8386979aeeea8fb6c7",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/libbluray.dll",
+      "size": 442528,
+      "sha256": "67301d2d3ea7bc6e86cb283f4c807cc6a70f51714d057709f00eeb84866ec6a1",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/swresample-lav-7.dll",
+      "size": 138480,
+      "sha256": "e111fb790deda2f08b3324529b67991870e83e3f6ec9b2fe6aed80b1634cb0b1",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x64/swscale-lav-10.dll",
+      "size": 1184496,
+      "sha256": "c4615d1b7101e2b05fc59bf553905704348e12b89ef9d69ec1967bec56f46a3c",
+      "arch": "x64"
+    },
+    {
+      "path": "app/LAVFilters/x86/IntelQuickSyncDecoder.dll",
+      "size": 424608,
+      "sha256": "7b0689e469b4b46fb746be67fde160817f0fc5b856192976483a9a37a23d15ea",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/LAVAudio.ax",
+      "size": 291488,
+      "sha256": "c7a169a6ea7e73668cebedc1f730650b6b11e6fb158831bed2421b5daf971d11",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/LAVSplitter.ax",
+      "size": 583840,
+      "sha256": "f605e2499d2197966b018f3704fd2b09bc56de82a7f073db8d883f4fca525f72",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/LAVVideo.ax",
+      "size": 1099936,
+      "sha256": "ec9702324f29532b46a050199022f409de3e8c075af7c355544fad6f5d4e6766",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/avcodec-lav-63.dll",
+      "size": 14226160,
+      "sha256": "7edb8267e1726f23db938c72631cc05970b1ccd16e0b5837bb1689881bba7a88",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/avfilter-lav-12.dll",
+      "size": 250608,
+      "sha256": "96bedf4a08a7ccd501e20bec849c7cf57a026ad7366b8ca7743c6fa56092ab74",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/avformat-lav-63.dll",
+      "size": 5819120,
+      "sha256": "3fe2ca6a0883325e787bd29614b3ba71833e2904c3daa0a54be586a0bec57588",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/avutil-lav-61.dll",
+      "size": 986864,
+      "sha256": "dd4dc9aaf330119160bd3a174fe62c0c2610acdf656042c1f6c2ec921cc77be1",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/libbluray.dll",
+      "size": 378528,
+      "sha256": "4edff5175d3cf3e010eeb379278f986b2f05c14a524d57e8056bcc3c2c7864a7",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/swresample-lav-7.dll",
+      "size": 136944,
+      "sha256": "1071f7102a3991e7827c949b8a1026b6eca4f6e4777d24df2b8aea4785892dc0",
+      "arch": "x86"
+    },
+    {
+      "path": "app/LAVFilters/x86/swscale-lav-10.dll",
+      "size": 918768,
+      "sha256": "f3a178a69a403a3e58e16aba16049fe3c709e6083d8f43c087c7c3f48ad6e7b6",
+      "arch": "x86"
+    },
+    {
+      "path": "app/Ruffle/LICENSE.md",
+      "size": 109093,
+      "sha256": "f65e848a28cc2ac87e602b1fdbed13ba37fe968683f91a628a9361745346852a"
+    },
+    {
+      "path": "app/Ruffle/LICENSE.md$0",
+      "size": 109093,
+      "sha256": "f65e848a28cc2ac87e602b1fdbed13ba37fe968683f91a628a9361745346852a"
+    },
+    {
+      "path": "app/Ruffle/README.md",
+      "size": 8281,
+      "sha256": "db5495c9962f9f4ceb4b465e370d51220a1a0a10eafae09846100f806af04c05"
+    },
+    {
+      "path": "app/Ruffle/README.md$0",
+      "size": 8281,
+      "sha256": "db5495c9962f9f4ceb4b465e370d51220a1a0a10eafae09846100f806af04c05"
+    },
+    {
+      "path": "app/Ruffle/ruffle.exe",
+      "size": 24772096,
+      "sha256": "de6268b2c656b068c82d675b6614a81f1e06ba7172ad40e47d5eb9655675d2e5",
+      "arch": "x64"
+    },
+    {
+      "path": "app/Ruffle/ruffle.exe$0",
+      "size": 21830656,
+      "sha256": "71d16ddd2488f4bab3b9de9efbb9621c774dc131aa0186d0f839835c2d5ee1a1",
+      "arch": "x86"
+    },
+    {
+      "path": "app/Shockwave/SPR.dir",
+      "size": 174874,
+      "sha256": "654deacdcf6cbad21e9b91140f96d98e715a39b46b163e22fa8a8ba51b98b3fd"
+    },
+    {
+      "path": "app/Shockwave/SPR.exe",
+      "size": 382219,
+      "sha256": "d7512d593a1f184dcb87cd00941fc90ed45f8c00cc0b50481244fa4671466240",
+      "arch": "x86"
+    },
+    {
+      "path": "app/Shockwave/port.txt",
+      "size": 5,
+      "sha256": "66be31c75ff01570ca07c15e135b0fe33558d1afbf256c9525fe7856045a03e5"
+    },
+    {
+      "path": "app/Shockwave/proxy.txt",
+      "size": 1,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "path": "app/WinHlp32/README_WINHLP32.txt",
+      "size": 374,
+      "sha256": "982700ab4daa00bd76876aeb28673a575dab1fd61d4a31d5af76b7f56672501d"
+    },
+    {
+      "path": "app/WinHlp32/winhlp32.exe",
+      "size": 152064,
+      "sha256": "6c0c3806b3e5c79bc0beb01e76883387be8fc309ac28afa56c46e62525b84931",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/LICENSE",
+      "size": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "app/WineVDM/README.txt",
+      "size": 2604,
+      "sha256": "53b78a743afbc63f7abecb4f43b863b704abc4f0c536d200e3019b0eea1c9b85"
+    },
+    {
+      "path": "app/WineVDM/install (no console).lnk",
+      "size": 1919,
+      "sha256": "8606c703a825642735e358cd7037f80503fa307290dd86b5660c2729da654e1e"
+    },
+    {
+      "path": "app/WineVDM/install.inf",
+      "size": 945,
+      "sha256": "0745f7fd54cdef99bd5ba499318409c4256b72eacbb9f450164095057e5b51a9"
+    },
+    {
+      "path": "app/WineVDM/install.lnk",
+      "size": 1917,
+      "sha256": "5d11e881cf80be8cfcefba0328c4e89d054d0f0378fcadcfc8d5b99af914eb4d"
+    },
+    {
+      "path": "app/WineVDM/installw.inf",
+      "size": 946,
+      "sha256": "b4560c360fc84d83c5257a2704139670897dba2d52f906c312e14258df038a70"
+    },
+    {
+      "path": "app/WineVDM/libwine.dll",
+      "size": 76800,
+      "sha256": "b75a3a68b5644495fc0b11754d19ebbb70a1424cdd4a194fdb29b76fd5b031c3",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/msdos.exe",
+      "size": 1183232,
+      "sha256": "1f6e613229734f18e2a5fc0bcf163aad278b505d7a9828cb322f6f68395a2d6f",
+      "arch": "x64"
+    },
+    {
+      "path": "app/WineVDM/otvdm.exe",
+      "size": 19968,
+      "sha256": "dcd73d3eace703b237aaf33d52bb3be8075b0df7e6393712cf30319c75b3dc38",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/otvdm.ini",
+      "size": 4193,
+      "sha256": "032ed1dcdbeb2ee0bd3296c0636d8900ea4bf5efbfc1ada71bf286f0e0f7d605"
+    },
+    {
+      "path": "app/WineVDM/otvdmw.exe",
+      "size": 21504,
+      "sha256": "b9ad98a37406fa146a32c75dfa0310625bfd521edc2ea3d26c44488683d924b4",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/uninstall.reg",
+      "size": 400,
+      "sha256": "6529161c9d49d38149ddec69a6d06add6f55921d71f5b3330f93e546d3ece182"
+    },
+    {
+      "path": "app/WineVDM/winhlp32.exe",
+      "size": 152064,
+      "sha256": "6c0c3806b3e5c79bc0beb01e76883387be8fc309ac28afa56c46e62525b84931",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/WIN.INI",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/AVIFILE.DLL",
+      "size": 4560,
+      "sha256": "6e15230b0d90be84bd3cef0a357ab4bae9fc832d4713b60a8b46f07c682d1984"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/COMM.DRV",
+      "size": 1984,
+      "sha256": "3cd1123c85f1755aebf7bd4948f37b91e98ea0afc55acbabc13aefe62968d363"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/COMMDLG.DLL",
+      "size": 1952,
+      "sha256": "67cb6651397928a965cf4e91b33d7f1b8faa73f11cb0d3cdd49e477ceaaed1dd"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/COMPOBJ.DLL",
+      "size": 15984,
+      "sha256": "a6fa03a016989311c5058fe3043ff337c382979a4e29aad2d9717c4792cea9c7"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/CTL3D.DLL",
+      "size": 2368,
+      "sha256": "c7079c6037c2c9d4ade314c7faea2c9a9c1dae1aa2e88dd24181ca8be1aac23c"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/CTL3DV2.DLL",
+      "size": 2368,
+      "sha256": "5dc00cf282108a37543e32e643e7c6ac0b484f6a8578015810531fd91bfb6645"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/DDEML.DLL",
+      "size": 2512,
+      "sha256": "9b094bb11b3a1b83f06291d9a52f696f724d348c335cb573faaeeafafe3b226a"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/DISPLAY.DRV",
+      "size": 3904,
+      "sha256": "8f5f1bcf04283cd48b6d50f6405dc8ab34f86872aa0e9ad18b81bc2d17290b43"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/GDI.EXE",
+      "size": 29392,
+      "sha256": "c0c6d240766565570ea0d7aad0fd10d7bc4437d23368b052c520ea653f7501eb"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/KEYBOARD.DRV",
+      "size": 2080,
+      "sha256": "626f1a71d66133908184175f4e53f8fb62fcc969d7777d4f0b4ca687a75031e2"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/KRNL286.EXE",
+      "size": 782,
+      "sha256": "fefb341a18f77e92d40f2425b33ecd52354e7a480ec3247ef82a5b0df8b58211"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/KRNL386.EXE",
+      "size": 30512,
+      "sha256": "1e5164f713a14c4cb996f6c08e3f55199a1d954aa524379655b5a2b059c2dd75"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/LZEXPAND.DLL",
+      "size": 1280,
+      "sha256": "7d643be78d94c9228013f894548b8087a0cd0a6f19e3d30b31712a43be777a0e"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/MIDIMAP.CFG",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/MMSYSTEM.DLL",
+      "size": 11792,
+      "sha256": "4ed16808a5e8b08701202f0ed20dc14ea711535893e1eb8253d260e495bc5d33"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/MOUSE.DRV",
+      "size": 1056,
+      "sha256": "e73e7e67f63308e2d65526a104f41a287ef2a114ef7d9b8aa415abb011771cdf"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/MSACM.DLL",
+      "size": 3344,
+      "sha256": "876a37e096a82684b150bc3971985909ce237761eeff3636530b06354451e5f0"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/MSVIDEO.DLL",
+      "size": 5248,
+      "sha256": "97b64362ae232753a578bd4809cad27643fe27e25d331ff2d632574f724d318b"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/NDDEAPI.DLL",
+      "size": 2208,
+      "sha256": "993bf4504dae24134a925a796521dbf9de46e9b5abf9dfe184fda1c7140af409"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLE2.DLL",
+      "size": 11488,
+      "sha256": "f694f525b4ed4d4da5490e1ec3b3b1face43894b470624e6558bfbe75b2b3620"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLE2CONV.DLL",
+      "size": 1120,
+      "sha256": "fb0840d9eb75267e69f6ce68200150d968527f00524b92ff9343bd960090c3fd"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLE2DISP.DLL",
+      "size": 9344,
+      "sha256": "20b1ed85a03e994d3c480d7d4d255e9e3cd100cec944017ecad44af0289bb142"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLE2NLS.DLL",
+      "size": 1440,
+      "sha256": "2f05577140b9502ce1618161558bcd09dbedfd370feec2b4dc68bd3efc6599db"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLE2PROX.DLL",
+      "size": 752,
+      "sha256": "5fde4d51abd431f36e586f1700c8ce23bad0f9eee7abb1af647de4321918d6f6"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLE2THK.DLL",
+      "size": 1104,
+      "sha256": "524a1281398b66e6ba8afe5cf7a8f329d53bb626aaa50039c085151fb25801d4"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLECLI.DLL",
+      "size": 12256,
+      "sha256": "afbe9104e8cd0c58be1446b438551d09517b45447e441ea604de53dca5f62552"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/OLESVR.DLL",
+      "size": 2176,
+      "sha256": "c6807b27c083fbb871c0cfbd93e14d7699df803106081a2ad308648cd208cb67"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/SHELL.DLL",
+      "size": 2544,
+      "sha256": "96cfba848444c6cf1604d726f0609166a3e450a60dacf06ca55a67f7498aa39e"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/SOUND.DRV",
+      "size": 1856,
+      "sha256": "9d95759e0a69702f7a666d9a5ca21181b058bb373b3fede9cf56a2785ecd071c"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/STORAGE.DLL",
+      "size": 1248,
+      "sha256": "0c8da797c453c344e9b66c0aeaaf5b01b15cea23f0a65adc8df4a844ea2fae5f"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/SYSTEM.DRV",
+      "size": 1440,
+      "sha256": "210570f91a23ba622f518d1be942026296b087d0f6118795fc0142690dbb7d8f"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/TOOLHELP.DLL",
+      "size": 3136,
+      "sha256": "15002d4de7854c4459c1e8e5cbd59cd9679e1061d7407db584d3f60ccafe3612"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/USER.EXE",
+      "size": 37632,
+      "sha256": "8fed4eeab2d07fba1bcb6619d2eaa21c63653131636f045d4208b9f1c240c314"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/VBRUN100.DLL",
+      "size": 271264,
+      "sha256": "3a21ff56823e69714d1e8af5ea21b50543f8b5709f7c8b4a2ab3cad3f4f7ae36"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/VBRUN200.DLL",
+      "size": 356992,
+      "sha256": "39bba9525fed56568e720549b11c27653b4ab53b16d2180f110b807f72b7983a"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/VER.DLL",
+      "size": 1312,
+      "sha256": "20df60c793febf03504a55eaa4037c4587f7ca36498f2bf8b94be709c461ecc6"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/VGA.DRV",
+      "size": 782,
+      "sha256": "fefb341a18f77e92d40f2425b33ecd52354e7a480ec3247ef82a5b0df8b58211"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/VGAOEM.FON",
+      "size": 4656,
+      "sha256": "af453f9c06bd451596091a1100cf45ca9ba41029feb8bcdca0ac03f44ef7f7e7"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/Vb40016.dll",
+      "size": 935632,
+      "sha256": "c4f54f9e6ffd8a1060a00702c4b91cf46daeb683f935b6dcfb7f2c7e2d73b1d0"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/Vbrun300.dll",
+      "size": 398416,
+      "sha256": "eb66f71dd14b01eb3df7409b0ad73e41589046ad5bf16152f06617093f63087e"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WIFEMAN.DLL",
+      "size": 6656,
+      "sha256": "d4cdc0c1399a6857c250ebe97cf69f2a25530c82ab890533622406fe1208a212"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WIN87EM.DLL",
+      "size": 1008,
+      "sha256": "2e30ecf33a8e2f377d91c7e92412c6ed45f7cf499bc531e5638da7994dcd5b95"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WING.DLL",
+      "size": 1392,
+      "sha256": "97048db0352385be1cdc4ef2ce10bdb394c26b8f810b0b0db5f13ccc910db451"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WINNLS.DLL",
+      "size": 2592,
+      "sha256": "d0da80263657fd88c99d56254ed4bf371af3bcdfc73e5d599ef1b62249941ad8"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WINOLDAP.MOD",
+      "size": 800,
+      "sha256": "33dd60fddd169705a30102f3917172326779d45f2b35b73b277c5da888ab505f"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WINSOCK.DLL",
+      "size": 3840,
+      "sha256": "a93bc2ac3564580b35b1c22af2bd37472c333a72601ad3ccf098b9922b17cb44"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM/WINSPOOL.DRV",
+      "size": 2224,
+      "sha256": "202966585a0da475457c838add8485773c5d024112cd4999591f0461d9331f0f"
+    },
+    {
+      "path": "app/WineVDM/WINDOWS/SYSTEM32/WOWEXEC.EXE",
+      "size": 782,
+      "sha256": "fefb341a18f77e92d40f2425b33ecd52354e7a480ec3247ef82a5b0df8b58211"
+    },
+    {
+      "path": "app/WineVDM/dll/avifile.dll16",
+      "size": 20480,
+      "sha256": "0e5806ed5a645d07581c2046989265fa2b361f4fb2ecb2f910253639805a777b",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/comm.drv16",
+      "size": 12800,
+      "sha256": "18bf000f312a05216b544708f19dbe1d42b838d63647c62ce44b55d84547305e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/commctrl.dll16",
+      "size": 23040,
+      "sha256": "97a900349aea3c5814ba0e52948d6a6b9c9b7c63b0cd1127ccbc9845307333e3",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/commdlg.dll16",
+      "size": 94720,
+      "sha256": "73a1e9daebb89ef0ef6de3e7d6ec25e0a039e405d62316d28b48256481b0fe66",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/compobj.dll16",
+      "size": 55296,
+      "sha256": "c1033a8a6e7049be72694d1608e86882189aba1e560104547890506603b7795a",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ctl3d.dll16",
+      "size": 13312,
+      "sha256": "d90afa310101fec03bac4a42a87ccdcb11710577de6c5b7509d7759ca484e462",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ctl3dv2.dll16",
+      "size": 15360,
+      "sha256": "c218d2fb6816f9df9e291c3f867121ed61c5febc4f14c08c94c9a560796bface",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ddeml.dll16",
+      "size": 18432,
+      "sha256": "4b39f363fb46e9928dfd6baca27c6c1397decb30fd95bf3d44d128260d409f7e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/dispdib.dll16",
+      "size": 15360,
+      "sha256": "2d3173b5c84b578da2f5673d473fe8c66022cf936b85991cfe1df1483d2733a6",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/display.drv16",
+      "size": 18944,
+      "sha256": "2e1fbb76a3bec88d3bf08d4021b7dc3452d118fa7135670da0463849784166b4",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/gdi.exe16",
+      "size": 125952,
+      "sha256": "89c9d8d9b5d410737f9144588d04247fed55feffa90a9cc3ed5575d1442018e2",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/gvm.dll",
+      "size": 21504,
+      "sha256": "1e67b5f96f4dbaaf80466642044fa748c248f2298320f216968b71c413c19bcc",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/haxmvm.dll",
+      "size": 28160,
+      "sha256": "622c6c84b4fd59a4ed21d7e56856c604df8dabe8e60b61234d530c3d662456e1",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/keyboard.drv16",
+      "size": 14336,
+      "sha256": "3d830e06f27d1708ce414726595cf104f3a8d61625f87c69a0845da945c4332e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/krnl386.exe16",
+      "size": 466944,
+      "sha256": "4dbb95770285ad7a7f66466981b35bc1ac7098c903af99c6e6f64468360c22b5",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/lzexpand.dll16",
+      "size": 16896,
+      "sha256": "64958b783b923dee524962814339aa13aeab31f9679126833422227fe678bd07",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/mmsystem.dll16",
+      "size": 86528,
+      "sha256": "99363ad59624bece8288e70db8c87286050984eea231192a97d965ed7051f8be",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/mouse.drv16",
+      "size": 11264,
+      "sha256": "fd8d52c2fb0fa7d54660d6e4fa8ff3403e09645f6c08c3051864a66553bc4629",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/msacm.dll16",
+      "size": 19456,
+      "sha256": "cc84c98c60e70ad3bb086441f4ca8fd983b1481055f0f3a0479ac5081d8b5236",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/msvideo.dll16",
+      "size": 31744,
+      "sha256": "dc06394995b5a5cbfb826ab69499affa5b82e12f43f638099e82be78adb4847b",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/nddeapi.dll16",
+      "size": 13824,
+      "sha256": "45c50e1c192bf0d063e54c23da947ae40657145d503f8c356ed48d2720217903",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ole2.dll16",
+      "size": 637440,
+      "sha256": "9578e6e1e59bbc1a81b9fb40af25a1c9fb7455a8bfadffa24d20a281e502adb8",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ole2conv.dll16",
+      "size": 11264,
+      "sha256": "69f6fc3176f820af222b5936b51c304183c04a65aefaa12fd24d92c0ca70ecaa",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ole2disp.dll16",
+      "size": 200704,
+      "sha256": "35d7899c04a3a492d22ca9e9e7069a1adf158ed64f3c668d3c76089dca433d5a",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ole2nls.dll16",
+      "size": 12800,
+      "sha256": "03b67df80e679f79db1219e1947d20315a1d86b0eb52e8b88b0020c93fdb493a",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ole2prox.dll16",
+      "size": 10240,
+      "sha256": "a181e6c46379a7d971598f3afd7f5040c695c19ec69673ebf5d0590a82f24c2f",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ole2thk.dll16",
+      "size": 11264,
+      "sha256": "84c203ac2fb318674a42342265a2cbf1bbf65f7f0f7a5c3b0998dfc17f1af488",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/olecli.dll16",
+      "size": 41984,
+      "sha256": "f6f621ec8abda8c1b787b34213b483cf3cea05b403eef161065b28b10192f37e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/olesvr.dll16",
+      "size": 19456,
+      "sha256": "28b1b6e3d49ab999eb5ab8c763903f4aa660eb12422d557a5dacc492e490c84e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/regedit.exe16",
+      "size": 12288,
+      "sha256": "1739a13bb76bd5e6de5e3738ef148e873f5912e1c4ecc7693efe7feee2d0e337",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/rmpatch.dll16",
+      "size": 16384,
+      "sha256": "bfb21ca33be2a66030bf07ec6cd3a1607e276c8d9bf1e735fd39cabdacf55b33",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/shell.dll16",
+      "size": 22016,
+      "sha256": "1cea195f04bafb78263bb44176e473fe29fd2e653a96826b53307a287533e413",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/sound.drv16",
+      "size": 16896,
+      "sha256": "0e16a1f047fc4c3620eb74c66a0c1ffdc4bd8f1b2f6b7f7b4899cedf4807dafe",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/storage.dll16",
+      "size": 14336,
+      "sha256": "5d9678e3e725159b07cdafc878ca93483437090d98242182db46185b6a2135f5",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/system.drv16",
+      "size": 12800,
+      "sha256": "7cd5835d0bcade4e2d25ca3e756587a7a3b0946b426f4580aba0df265a9809bd",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/timer.drv16",
+      "size": 10240,
+      "sha256": "fcaef4d53b3309e4af9b0e3b94e2bbdc4f497a28634f1f9c9894dd4f9210fe5c",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/toolhelp.dll16",
+      "size": 22016,
+      "sha256": "9a6805ceb4ca86c80f3cb9d97e74990538b58234317595b90fee779f3d06a7bf",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/typelib.dll16",
+      "size": 14848,
+      "sha256": "f2e234ca81afc47dd7d6305dab945d16744df1f9b7d9f81ca4f0351efd3cb074",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/user.exe16",
+      "size": 397824,
+      "sha256": "03429f095acf0093726bce3e35ce4d8fd288c5f32c760044aedf9291351151ce",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/ver.dll16",
+      "size": 18432,
+      "sha256": "d5418d2ebbc648540be0ff1968a467e1bb1d45fd386a9de08064718550500d73",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/vm86.dll",
+      "size": 494080,
+      "sha256": "c4473991213477f6aec026b25f32fc62290a1c7d36241b7170ebde6ea0eac5e7",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/whpxvm.dll",
+      "size": 27136,
+      "sha256": "e5505fd4f83aa2121d6bd9b953ba7127617083e84117cfda9de98dcbd5fe8c88",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/wifeman.dll16",
+      "size": 24064,
+      "sha256": "f92f64a9b670bc0609a2832571cac9611544db95571f7a0cd45214835dcfd01b",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/win87em.dll16",
+      "size": 14848,
+      "sha256": "e74989b24487a52f480af512a7267254f614c206c6f7439bacb5e83197d25b99",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/wing.dll16",
+      "size": 15360,
+      "sha256": "3ad478934efd0d4b89458d38e09ebd84817672e6e3d62cb2203cd4586f9deb26",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/winnls.dll16",
+      "size": 18944,
+      "sha256": "c3050b8ca2695d1dba5c9dab7699414e4d38c5912e69e0c25d4bee8e615710ee",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/winoldap.mod16",
+      "size": 16384,
+      "sha256": "d7b6200835a97eb54cc188646e9e2dd26586c82f50950390971014729d4ca3ef",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/winsock.dll16",
+      "size": 25088,
+      "sha256": "7d1caa8a2c570a1a326e1bb214a7a33f2c11d3052716c239c78b70050717a397",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/winspool.drv16",
+      "size": 15872,
+      "sha256": "c220d3ee64c456121b9abe35fa4866b5b9e49703553a08a817ab879772217b9a",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dll/wow32.dll",
+      "size": 9216,
+      "sha256": "f0281d41bcedcdf6bee89d52de42e73e1f4e556be888a3517fd44b25939996f5",
+      "arch": "x86"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/AVIFILE.DLL",
+      "size": 4560,
+      "sha256": "6e15230b0d90be84bd3cef0a357ab4bae9fc832d4713b60a8b46f07c682d1984"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/COMM.DRV",
+      "size": 1984,
+      "sha256": "3cd1123c85f1755aebf7bd4948f37b91e98ea0afc55acbabc13aefe62968d363"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/COMMDLG.DLL",
+      "size": 1952,
+      "sha256": "67cb6651397928a965cf4e91b33d7f1b8faa73f11cb0d3cdd49e477ceaaed1dd"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/COMPOBJ.DLL",
+      "size": 15984,
+      "sha256": "a6fa03a016989311c5058fe3043ff337c382979a4e29aad2d9717c4792cea9c7"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/CTL3D.DLL",
+      "size": 2368,
+      "sha256": "c7079c6037c2c9d4ade314c7faea2c9a9c1dae1aa2e88dd24181ca8be1aac23c"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/CTL3DV2.DLL",
+      "size": 2368,
+      "sha256": "5dc00cf282108a37543e32e643e7c6ac0b484f6a8578015810531fd91bfb6645"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/DDEML.DLL",
+      "size": 2512,
+      "sha256": "9b094bb11b3a1b83f06291d9a52f696f724d348c335cb573faaeeafafe3b226a"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/DISPLAY.DRV",
+      "size": 3904,
+      "sha256": "8f5f1bcf04283cd48b6d50f6405dc8ab34f86872aa0e9ad18b81bc2d17290b43"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/GDI.EXE",
+      "size": 29392,
+      "sha256": "c0c6d240766565570ea0d7aad0fd10d7bc4437d23368b052c520ea653f7501eb"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/KEYBOARD.DRV",
+      "size": 2080,
+      "sha256": "626f1a71d66133908184175f4e53f8fb62fcc969d7777d4f0b4ca687a75031e2"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/KRNL286.EXE",
+      "size": 782,
+      "sha256": "fefb341a18f77e92d40f2425b33ecd52354e7a480ec3247ef82a5b0df8b58211"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/KRNL386.EXE",
+      "size": 30512,
+      "sha256": "1e5164f713a14c4cb996f6c08e3f55199a1d954aa524379655b5a2b059c2dd75"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/LZEXPAND.DLL",
+      "size": 1280,
+      "sha256": "7d643be78d94c9228013f894548b8087a0cd0a6f19e3d30b31712a43be777a0e"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/MMSYSTEM.DLL",
+      "size": 11792,
+      "sha256": "4ed16808a5e8b08701202f0ed20dc14ea711535893e1eb8253d260e495bc5d33"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/MOUSE.DRV",
+      "size": 1056,
+      "sha256": "e73e7e67f63308e2d65526a104f41a287ef2a114ef7d9b8aa415abb011771cdf"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/MSACM.DLL",
+      "size": 3344,
+      "sha256": "876a37e096a82684b150bc3971985909ce237761eeff3636530b06354451e5f0"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/MSVIDEO.DLL",
+      "size": 5248,
+      "sha256": "97b64362ae232753a578bd4809cad27643fe27e25d331ff2d632574f724d318b"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/NDDEAPI.DLL",
+      "size": 2208,
+      "sha256": "993bf4504dae24134a925a796521dbf9de46e9b5abf9dfe184fda1c7140af409"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLE2.DLL",
+      "size": 11488,
+      "sha256": "f694f525b4ed4d4da5490e1ec3b3b1face43894b470624e6558bfbe75b2b3620"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLE2CONV.DLL",
+      "size": 1120,
+      "sha256": "fb0840d9eb75267e69f6ce68200150d968527f00524b92ff9343bd960090c3fd"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLE2DISP.DLL",
+      "size": 9344,
+      "sha256": "20b1ed85a03e994d3c480d7d4d255e9e3cd100cec944017ecad44af0289bb142"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLE2NLS.DLL",
+      "size": 1440,
+      "sha256": "2f05577140b9502ce1618161558bcd09dbedfd370feec2b4dc68bd3efc6599db"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLE2PROX.DLL",
+      "size": 752,
+      "sha256": "5fde4d51abd431f36e586f1700c8ce23bad0f9eee7abb1af647de4321918d6f6"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLE2THK.DLL",
+      "size": 1104,
+      "sha256": "524a1281398b66e6ba8afe5cf7a8f329d53bb626aaa50039c085151fb25801d4"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLECLI.DLL",
+      "size": 12256,
+      "sha256": "afbe9104e8cd0c58be1446b438551d09517b45447e441ea604de53dca5f62552"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/OLESVR.DLL",
+      "size": 2176,
+      "sha256": "c6807b27c083fbb871c0cfbd93e14d7699df803106081a2ad308648cd208cb67"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/SHELL.DLL",
+      "size": 2544,
+      "sha256": "96cfba848444c6cf1604d726f0609166a3e450a60dacf06ca55a67f7498aa39e"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/SOUND.DRV",
+      "size": 1856,
+      "sha256": "9d95759e0a69702f7a666d9a5ca21181b058bb373b3fede9cf56a2785ecd071c"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/STORAGE.DLL",
+      "size": 1248,
+      "sha256": "0c8da797c453c344e9b66c0aeaaf5b01b15cea23f0a65adc8df4a844ea2fae5f"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/SYSTEM.DRV",
+      "size": 1440,
+      "sha256": "210570f91a23ba622f518d1be942026296b087d0f6118795fc0142690dbb7d8f"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/TOOLHELP.DLL",
+      "size": 3136,
+      "sha256": "15002d4de7854c4459c1e8e5cbd59cd9679e1061d7407db584d3f60ccafe3612"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/USER.EXE",
+      "size": 37632,
+      "sha256": "8fed4eeab2d07fba1bcb6619d2eaa21c63653131636f045d4208b9f1c240c314"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/VER.DLL",
+      "size": 1312,
+      "sha256": "20df60c793febf03504a55eaa4037c4587f7ca36498f2bf8b94be709c461ecc6"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/VGA.DRV",
+      "size": 782,
+      "sha256": "fefb341a18f77e92d40f2425b33ecd52354e7a480ec3247ef82a5b0df8b58211"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/VGAOEM.FON",
+      "size": 4656,
+      "sha256": "af453f9c06bd451596091a1100cf45ca9ba41029feb8bcdca0ac03f44ef7f7e7"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WIFEMAN.DLL",
+      "size": 6656,
+      "sha256": "d4cdc0c1399a6857c250ebe97cf69f2a25530c82ab890533622406fe1208a212"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WIN87EM.DLL",
+      "size": 1008,
+      "sha256": "2e30ecf33a8e2f377d91c7e92412c6ed45f7cf499bc531e5638da7994dcd5b95"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WING.DLL",
+      "size": 1392,
+      "sha256": "97048db0352385be1cdc4ef2ce10bdb394c26b8f810b0b0db5f13ccc910db451"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WINNLS.DLL",
+      "size": 2592,
+      "sha256": "d0da80263657fd88c99d56254ed4bf371af3bcdfc73e5d599ef1b62249941ad8"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WINOLDAP.MOD",
+      "size": 800,
+      "sha256": "33dd60fddd169705a30102f3917172326779d45f2b35b73b277c5da888ab505f"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WINSOCK.DLL",
+      "size": 3840,
+      "sha256": "a93bc2ac3564580b35b1c22af2bd37472c333a72601ad3ccf098b9922b17cb44"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM/WINSPOOL.DRV",
+      "size": 2224,
+      "sha256": "202966585a0da475457c838add8485773c5d024112cd4999591f0461d9331f0f"
+    },
+    {
+      "path": "app/WineVDM/dummydll/SYSTEM32/WOWEXEC.EXE",
+      "size": 782,
+      "sha256": "fefb341a18f77e92d40f2425b33ecd52354e7a480ec3247ef82a5b0df8b58211"
+    },
+    {
+      "path": "app/XPGameFixes/README_SAFEDISC.txt",
+      "size": 304,
+      "sha256": "b313c5143732c03c521e03cd83b41f0732e441599954d284e287069968e3356c"
+    },
+    {
+      "path": "app/XPGameFixes/README_XP_GAME_FIXES.txt",
+      "size": 4208,
+      "sha256": "1795b63b31d2661b00ec6942dda520e2682e6827d61d48e776c7feb5bcb0c34f"
+    },
+    {
+      "path": "app/XPGameFixes/ASPI_CDAudio/README_ASPI.txt",
+      "size": 477,
+      "sha256": "93216f60af65ddb4de4d1a88794903277a1f7a8926fb9f4756fd44e96590081e"
+    },
+    {
+      "path": "app/XPGameFixes/ASPI_CDAudio/scsiserv32.exe",
+      "size": 136704,
+      "sha256": "1e48676d43e97324077657de60657d5b92201d57ecfb3c7ba2fff370e06bfedf",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/ASPI_CDAudio/scsiserv64.exe",
+      "size": 142848,
+      "sha256": "329c05cb382255692fd88ae844a09a0156ae7cdfaed6d7762681282f398e6494",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/ASPI_CDAudio/wnaspi32.dll",
+      "size": 132096,
+      "sha256": "3d530cdd4420a6f1d7e0706e4f46cc76a6fe535dd01e35f83d00ab21f7f487e6",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/CDDA_Audio_winmm/Readme.txt",
+      "size": 979,
+      "sha256": "87533de2180089c65e387a5386c585c22499ba67df7e27b32d54588222e85f66"
+    },
+    {
+      "path": "app/XPGameFixes/CDDA_Audio_winmm/winmm.dll",
+      "size": 344064,
+      "sha256": "9d2bf7f573b195947cef8f83145748f9170ed15289888f6d731de67fb51dcdd5",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/CDDA_Audio_winmm/winmm.ini",
+      "size": 488,
+      "sha256": "cd6be6bb8bd0346cef44430c5daad53e4b1d1d966e5d3d8d98febd5f10122be7"
+    },
+    {
+      "path": "app/XPGameFixes/D3D8to9_DirectX8/d3d8.dll",
+      "size": 123904,
+      "sha256": "1e0096ed7a5c8e19f7840cc8117bc40899300632da077ce66f74ebcd250a5038",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/D3DRM/README_D3DRM.txt",
+      "size": 219,
+      "sha256": "135ac8c058af8ed12e432104ae19a14188d7faff4b507723008d21ca22670a51"
+    },
+    {
+      "path": "app/XPGameFixes/D3DRM/d3drm.dll",
+      "size": 350208,
+      "sha256": "5932f4728c5220ff5e2e5c32573f7033e351005c4fe81a42a20b5025003cba7b",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/D3DRM/d3dxof.dll",
+      "size": 57856,
+      "sha256": "8dbc293e37b0b0d7c90f4bf3c433cdf47664c01df9de23e39a89d014e073481c",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x64/alsoft.ini",
+      "size": 29923,
+      "sha256": "8178efe3b359325a9230496982e64c4add84a8579a0b1b7b2ef989d944db29ae"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x64/dsoal-aldrv.dll",
+      "size": 1977344,
+      "sha256": "84373a45875e47d5324532ab2e827643c8ec07c3196d8100a26d09c17f63b91d",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x64/dsound.dll",
+      "size": 546304,
+      "sha256": "e289bd145b5fefb9b4617dd69e95eb7573261232a03dd6400e840b77a323f5e0",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x64/log.cmd",
+      "size": 5387,
+      "sha256": "a5d902dbc04dce0ffba5550103840fa044b3d55f1c98c8232609d7dfb59e0727"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x86/alsoft.ini",
+      "size": 29923,
+      "sha256": "8178efe3b359325a9230496982e64c4add84a8579a0b1b7b2ef989d944db29ae"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x86/dsoal-aldrv.dll",
+      "size": 1783296,
+      "sha256": "61878e180163bf56d80ff1763d0d0c6157a638c4801f12eba28f154cb25476eb",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x86/dsound.dll",
+      "size": 517120,
+      "sha256": "49f0bef2abd1791a9408d1520185c596f2163687d6c4efc2bd01a04718315cab",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/DSOAL_DirectSound3D_x86/log.cmd",
+      "size": 5387,
+      "sha256": "a5d902dbc04dce0ffba5550103840fa044b3d55f1c98c8232609d7dfb59e0727"
+    },
+    {
+      "path": "app/XPGameFixes/DirectInput_to_XInput/README_DINPUT.txt",
+      "size": 131,
+      "sha256": "4689be6c997a1a91a5847ec669965d9260f291eb8e758d34a222b6d0ea0b387e"
+    },
+    {
+      "path": "app/XPGameFixes/DirectInput_to_XInput/x64/dinput8.dll",
+      "size": 7466136,
+      "sha256": "900fa114af8317bfe22015ca77becc1afa9853831213ff17a5e03e0f45d58937",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/DirectInput_to_XInput/x86/dinput8.dll",
+      "size": 8832544,
+      "sha256": "8ae9f3456a49129d6fb505423eeb51d3758f7b3292b76fdf198ea51fb1eaf808",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/GFWL_xliveless/README_GFWL.txt",
+      "size": 152,
+      "sha256": "7a2c3e17ac76b5e45dd02e33d0c069ee304f04e78a515fffb35fd0e11c0321de"
+    },
+    {
+      "path": "app/XPGameFixes/GFWL_xliveless/xlive.dll",
+      "size": 8832544,
+      "sha256": "8ae9f3456a49129d6fb505423eeb51d3758f7b3292b76fdf198ea51fb1eaf808",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/MSDOS_Player/README_MSDOS_PLAYER.txt",
+      "size": 441,
+      "sha256": "3bc26c19f765971d146d59aa8be688c55b84a25f5ad40b1bafa1cf7b7d8b6233"
+    },
+    {
+      "path": "app/XPGameFixes/MSDOS_Player/x64/msdos.exe",
+      "size": 1183232,
+      "sha256": "1f6e613229734f18e2a5fc0bcf163aad278b505d7a9828cb322f6f68395a2d6f",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/MSDOS_Player/x86/msdos.exe",
+      "size": 984064,
+      "sha256": "3606d2a214d72cdcdf4f3fbceb5aa11c45aabc94de587ff67ee0fc034a134686",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/MSDOS_Player/x86/ntvdm.exe",
+      "size": 16384,
+      "sha256": "8bd11660c65fc40682f804d10a15120e3725a0a38ad40f0296011eb6a28ab61e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/SoundFont_Roland_SC55/README_SOUNDFONT.txt",
+      "size": 167,
+      "sha256": "4a4f0e337550c9a6dad223d9060803844d8c689e268fee9fcd5a470e522cd487"
+    },
+    {
+      "path": "app/XPGameFixes/SoundFont_Roland_SC55/Roland_SC55.sf2",
+      "size": 10403854,
+      "sha256": "36ef83bf87a1e3ce550a7e2b406c52bdb1e7584451f6c560672c1f2ec05683b1"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/cnc-ddraw config.exe",
+      "size": 4915712,
+      "sha256": "e21131cca40be055b9cf728ed822474f2560793635fc323127b63ba9a838d5d6",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/ddraw.dll",
+      "size": 411648,
+      "sha256": "85e0f7d530dfda134793a57cb3e76b0287dcc96892ee57162dd68f47283b03a9",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/ddraw.ini",
+      "size": 30581,
+      "sha256": "2571322a64a767022627ed076f9539179eff322efa336016e8af1f2337cc8fcb"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/nearest-neighbor.glsl",
+      "size": 1654,
+      "sha256": "e741a3f07096c891bf3edfc89c82e0388acf35cbd832fed42edd5c9c3bc85e79"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/readme.txt",
+      "size": 330,
+      "sha256": "067e1cf145b6f1e1c8168e40be56b097599afbab602ffca3f6b83041bddfe794"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/shader-package.zip",
+      "size": 299144,
+      "sha256": "b11fb8e9e57aa4a86f9ca5610cfe264f8bf44c5c017d92631fc80ae9c881871e"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/crt/crt-lottes-fast-no-warp-bilinear.glsl",
+      "size": 26208,
+      "sha256": "b3321c84272230ec9d143b9995687ea8940881202dc74ca352bd05ebc5e39009"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/interpolation/bilinear.glsl",
+      "size": 1654,
+      "sha256": "e741a3f07096c891bf3edfc89c82e0388acf35cbd832fed42edd5c9c3bc85e79"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/interpolation/catmull-rom-bilinear.glsl",
+      "size": 4615,
+      "sha256": "18e89f829f4c82d5b1e0d1fa9b41d6698cf3fbd2d45ef8abb9f6d7a2452c9426"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/interpolation/fsr.glsl",
+      "size": 11177,
+      "sha256": "5e4f814de1f7cb5b1ddae857e325fcfcc1868798a03ea782cf06106503ef2c7e"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/interpolation/fsr.glsl.pass1",
+      "size": 4613,
+      "sha256": "714aefb863d42e21d876dde55b8c2c6748773426ffe6393e36a25b6d6c6e0de8"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/interpolation/jinc2-dedither.glsl",
+      "size": 6569,
+      "sha256": "92f847c8e5c45d9ff0bb9bb0eccd91cb078aa533d5434335e9f927ab4ff22614"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/interpolation/lanczos2-sharp.glsl",
+      "size": 6760,
+      "sha256": "31ce41ff6aea6269a36d0b805f651a95646dceb2462b5212e366d39b2d9a8a3d"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/scanlines/scanline.glsl",
+      "size": 2854,
+      "sha256": "b1712048d3eb05d115ec743f267b3880d4926f8e71601096117ce184518ea020"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/sharpen/rca-sharpen.glsl",
+      "size": 4613,
+      "sha256": "714aefb863d42e21d876dde55b8c2c6748773426ffe6393e36a25b6d6c6e0de8"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/xbr/xbr-lv2-noblend.glsl",
+      "size": 8575,
+      "sha256": "ee799699fa96cf8e517cf563be58ef726f805095c3d5460d59b3f696a8dc09a9"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/xbrz/xbrz-freescale-multipass.glsl",
+      "size": 12553,
+      "sha256": "bb33262daa8cba06026fe09bab2a29d60b4e89b4b966d6241aaabc9f8c5e640a"
+    },
+    {
+      "path": "app/XPGameFixes/cnc-ddraw_DirectDraw/Shaders/xbrz/xbrz-freescale-multipass.glsl.pass1",
+      "size": 8884,
+      "sha256": "8785f14f704a4ce4a644c5e34174eccf75dd58f85023aa9c6efde88956a7f64f"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/QuickGuide.url",
+      "size": 65,
+      "sha256": "eb8b3e0ea127dd8d406782eb5b511553f1b3f144321de9bb7153d3ca51a1d4e4"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/dgVoodoo.conf",
+      "size": 21964,
+      "sha256": "45cc0eb8e6ed4f067aca1b2e4ac1268dfbd164bbbd06d264c53e8a60642c4dbf"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/dgVoodooCpl.exe",
+      "size": 451072,
+      "sha256": "87fb878166dcaef3e75ff170de030527c73f5c9b164c5943da13f8a97b0b75c6",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x64/Glide.dll",
+      "size": 244224,
+      "sha256": "097a8f4dd085eeaebf6a9d91ec186cbcfc516a64ff92886e477f3e390fff9f07",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x64/Glide2x.dll",
+      "size": 243712,
+      "sha256": "9e07c3667185354f95eb5daed2ed0b4347e0cbf0e7819550f1fc2090c1cc426a",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x64/Glide3x.dll",
+      "size": 247808,
+      "sha256": "911938a3a578e1ec98de4110e5717ac28906b908e95b9d61d4dd0ee64d93eb97",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x86/Glide.dll",
+      "size": 211968,
+      "sha256": "028dcaef62ccb9a051df986096031c4d63bdd4c19d997b14ed3389b1b09a368e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x86/Glide2x.dll",
+      "size": 211456,
+      "sha256": "dd61cf60e2cab0ed0d5dd4e26b88a3008592adc9ebe072d90dc086d67f7dfad2",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x86/Glide3x.dll",
+      "size": 217088,
+      "sha256": "d704f1885f17d015750d9f8b125df83fef0d14bae0d18d0ba0209c904ac9cde2",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/3Dfx/x86/Napalm/Glide3x.dll",
+      "size": 225792,
+      "sha256": "6a1cb33c44048cd5f005e99aabb178d832916c7794dc1b63855504ab19240749",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/MS/x64/D3D9.dll",
+      "size": 564736,
+      "sha256": "0b3485614a56fff27cf66c1cee670979defe4103342884203e9726f455a5b091",
+      "arch": "x64"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/MS/x86/D3D8.dll",
+      "size": 414208,
+      "sha256": "d03e2562178db1fcf3493fc0a0b23a465e35c55d73adb3ec095be866cd662704",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/MS/x86/D3D9.dll",
+      "size": 482304,
+      "sha256": "6a0ca214784be04b7c8b547105aa9d79acf4dc26c0b6f8702b437ddca54058b2",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/MS/x86/D3DImm.dll",
+      "size": 208384,
+      "sha256": "93c534f2d17419ea78f15551f7e0aac78b3c503733a840914fa063708a5afe8e",
+      "arch": "x86"
+    },
+    {
+      "path": "app/XPGameFixes/dgVoodoo2/MS/x86/DDraw.dll",
+      "size": 255488,
+      "sha256": "612a24408a090a3c6f3886557fa18034ee742e94ad0a40ebdf854d2816176c2e",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Avatar.dll",
+      "size": 26624,
+      "sha256": "b3c70bbe469000b9e11507cc63b88d54a4e0bc5c27afc826d66e0aee51640871",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Game.dll",
+      "size": 74752,
+      "sha256": "b5dffdd8125abef2a4507ba4e1d2f11062143f0a63d48fe4f298b95ad746a1f0",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.GamerServices.dll",
+      "size": 73728,
+      "sha256": "7c6effed97aa25a95c5e095d9c261f5581e402180cc073271a367b9eef79c8af",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Graphics.dll",
+      "size": 427520,
+      "sha256": "560080fc39021c611ca9d076dcebed312faf6d7d1413c2dc523683ea635e9f55",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Input.Touch.dll",
+      "size": 23040,
+      "sha256": "b0585224c18022c3661057ae79544644c10f33f1dc529678364f3d6b25151c25",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Net.dll",
+      "size": 54272,
+      "sha256": "39739dbf5f6ba02e1d0b02ed404f6fe0692497848bc1a6a25be132d47ed9c151",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Storage.dll",
+      "size": 20992,
+      "sha256": "798f678e9ae3d9afc3bed66c30123bc9634fb923b6d200188344b618e608cbb8",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Video.dll",
+      "size": 17920,
+      "sha256": "17538b1ca9d48a993e2cd88c96b436df08e7abb4aec5d4758eb21feb580d6e06",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.Xact.dll",
+      "size": 75776,
+      "sha256": "a14d5364dca7cf49fb90639e87ba04d52b59a700dc9198efa5707ce8eae28f0a",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/Microsoft.Xna.Framework.dll",
+      "size": 679424,
+      "sha256": "38e7093f52d7474bbc6256906519781a1210d7da50a1c667b52716fcf49ca130",
+      "arch": "x86"
+    },
+    {
+      "path": "cf/Microsoft Shared/XNA/Framework/v4.0/XnaNative.dll",
+      "size": 2265864,
+      "sha256": "2825f9e669d583ea989aa1197c529ccfd0ea7b556af8793e847bed1178ca8946",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3D12.dll",
+      "size": 103992,
+      "sha256": "db7c152fb238cb69ba8e74cc09f2ebe73e968e859bd2d7f74ff01436c9a24814",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3D12.dll$0",
+      "size": 158584,
+      "sha256": "dc7ae3acef2cf573a9b658b6fca692169ca0fef0675304312a294f3fdc5fd060",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3D12Core.dll",
+      "size": 2676152,
+      "sha256": "b90dfac2e24806777ec724d0fc13cc76e9f517e5f28cd2773e06ef81c52fefa5",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3D12Core.dll$0",
+      "size": 3328032,
+      "sha256": "8a23d826b25b4329522ff451cb52b7f2b34d7f2913cfeb878371ce8bd765fe2d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DCompiler_47.dll",
+      "size": 3819520,
+      "sha256": "d13715467849072456954720dbe911d3bc22b9d8ee22cdedf16e5446124a379b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DCompiler_47.dll$0",
+      "size": 4575232,
+      "sha256": "df5b0601f01c52d97d63f08260673449253c07a5993d892b3fc0bb3056a2298b",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_37.dll",
+      "size": 3786760,
+      "sha256": "c2ccb84c672a9d8966e82a28005a4269886ee304972ac3590c0b8a9c1622a3d8",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_37.dll$0",
+      "size": 4910088,
+      "sha256": "8c1d75b01208b59fcabfb389df296e00a58713322f00112fbe80aa7b6221708a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_38.dll",
+      "size": 3850760,
+      "sha256": "743e77a228e7d75442263ad70051e44534f7972c6326fd34b505a9c2c245894b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_38.dll$0",
+      "size": 4991496,
+      "sha256": "b54e832bd8d7e94772c680f49c31b86f9c5db456f8e5cac66720d533896f1cfe",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_39.dll",
+      "size": 3851784,
+      "sha256": "5d29988cad858f754ecc62c3d30de555f82cc21b5b26c448b890295e9b7bee82",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_39.dll$0",
+      "size": 4992520,
+      "sha256": "aecbe2965f7c9aa60257670114c06b21a3de914b03e20ff569c5cb44ec4807fd",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_40.dll",
+      "size": 4379984,
+      "sha256": "16fd909aeb68d0d1aca8529dc7f78880b97d6649d70ce8d03a2c858bc28e216b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_40.dll$0",
+      "size": 5631312,
+      "sha256": "8a9ea8bc06786d342af4e7d171abbe6640cf31d9d01afb86dbf63f26302077db",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_41.dll",
+      "size": 4178264,
+      "sha256": "6ac4df203af419d3f3b7d9a99e14a3490ea3ad307c474bfe36baea642b1421f6",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_41.dll$0",
+      "size": 5425496,
+      "sha256": "33fd649d5b6e90bd7b7f51d1431ef3501772ae985e320442e5fd750e4368669a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_42.dll",
+      "size": 1892184,
+      "sha256": "f8b9cfab7fffbc8f98e41aa439d72921dc180634a1febca2a9d41a0df35d3472",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_42.dll$0",
+      "size": 2475352,
+      "sha256": "1d6f5aa25ac2f1e55d3fd89cd5b33edd4de3709bf0353c75ab8645cebc087fa5",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/D3DX9_43.dll",
+      "size": 1998168,
+      "sha256": "0b28546be22c71834501f7d7185ede5d79742457331c7ee09efc14490dd64f5f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/D3DX9_43.dll$0",
+      "size": 2401112,
+      "sha256": "84b900dbd7fa978d6e0caee26fc54f2f61d92c9c75d10b35f00e3e82cd1d67b4",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/DXCore.dll",
+      "size": 175792,
+      "sha256": "ef2cb6c3a02d7b4967b9c50accbe09a13176c6d997f9ed0f3bf8a2bbb09eb052",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/DXCore.dll$0",
+      "size": 237064,
+      "sha256": "9a1c899d2f2e717164bd974d6117937abf52f5d5e4e39bcf8bd5d92187e513df",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/MSCOMCTL.OCX",
+      "size": 1070152,
+      "sha256": "45b6eef5bbf223cf8ff78f5014b68a72f0bc2cceaed030dece0a1abacf88f1f8",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/MSVBVM50.DLL",
+      "size": 1355776,
+      "sha256": "8611dc1b60ae5c383bba6cb3ffd8a51aeebff23b95844f0ab3d6e5ecd0fadc84",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/OpenAL32.dll",
+      "size": 2478606,
+      "sha256": "8f1ed9d4afd14e831325fdd95f203c4c3278a3c98c6ca86533f8d4a986b5e782",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/OpenAL32.dll$0",
+      "size": 2212352,
+      "sha256": "4e2d830d2a3aa85bf17033aa50745e7c1a8bb11ae350fe14fedd2a1292a6e0e8",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/PhysXDevice.dll",
+      "size": 657960,
+      "sha256": "163a6af59d0235a79b45c6ec9180211f8fa29cf47fc6d53cf9561b9f4f8d5600",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/PhysXDevice64.dll",
+      "size": 712744,
+      "sha256": "5c4343255f24df885cfdb2845f3fee4a4ad5d94031f397997098444897784b54",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/PhysXLoader.dll",
+      "size": 75304,
+      "sha256": "eb7dac7ba3520fc57ad34f9c7da893055e44bdb1753ad824525a0114b0e1c211",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/PhysXLoader64.dll",
+      "size": 85544,
+      "sha256": "e35d19b68e299f4778c8174740692a93edd2e731ad6e74978f51a7019eb966de",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/PhysXUpdateLoader.dll",
+      "size": 100392,
+      "sha256": "c9a902e87dda5c904521a2f423e91cbeff679d30115fb9217977ae51c5f70bd0",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/PhysXUpdateLoader64.dll",
+      "size": 112680,
+      "sha256": "03dc1033fb98f2e889abe549e0761a8f7a60ff1c57f875a4b00926b1f0f2768f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/VBRUN100.DLL",
+      "size": 271264,
+      "sha256": "3a21ff56823e69714d1e8af5ea21b50543f8b5709f7c8b4a2ab3cad3f4f7ae36"
+    },
+    {
+      "path": "sys/VBRUN200.DLL",
+      "size": 356992,
+      "sha256": "39bba9525fed56568e720549b11c27653b4ab53b16d2180f110b807f72b7983a"
+    },
+    {
+      "path": "sys/Vb40016.dll",
+      "size": 935632,
+      "sha256": "c4f54f9e6ffd8a1060a00702c4b91cf46daeb683f935b6dcfb7f2c7e2d73b1d0"
+    },
+    {
+      "path": "sys/Vb40032.dll",
+      "size": 722192,
+      "sha256": "07c89d29d1c88d58ab379799b56127c7da2456c11d751c15de6730ee01ef3b8a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/Vbrun300.dll",
+      "size": 398416,
+      "sha256": "eb66f71dd14b01eb3df7409b0ad73e41589046ad5bf16152f06617093f63087e"
+    },
+    {
+      "path": "sys/X3DAudio1_2.dll",
+      "size": 17928,
+      "sha256": "4c448c7f77e3b4385d2cd35d0c470589cdf0524e532f9cf7ae084a8f88aa949a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/X3DAudio1_2.dll$0",
+      "size": 21000,
+      "sha256": "7a34a7a8af47c6b2cf890ecb56bad2454ba5eb1ef2df6fad9ee53c4770e941cc",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/X3DAudio1_3.dll",
+      "size": 25608,
+      "sha256": "74ec3e6b253af1b68252e62a5c08479453b3341d49c606adcf36913fe9ed9717",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/X3DAudio1_3.dll$0",
+      "size": 28168,
+      "sha256": "96c2a80a7fa7670d323e584b956cc98f69f2a22e5329ce4a93269468b142de44",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/X3DAudio1_4.dll",
+      "size": 25608,
+      "sha256": "799b38139523a3b30d26e21798ee705375c61eed8ae2434fddb52fde51f4bb78",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/X3DAudio1_4.dll$0",
+      "size": 28168,
+      "sha256": "e38b62c0946b9e4e1446e0f8c6335fc7328eb20cc587e310983f3f6d6571ac5d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/X3DAudio1_5.dll",
+      "size": 23376,
+      "sha256": "315944bb2a1959c8a4bd2677ed415363e1611c7351ce55319dc98fd2aac83f87",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/X3DAudio1_5.dll$0",
+      "size": 25936,
+      "sha256": "8dd91637f40136f8f941d0b9e8a096964336759a91beb3265a78627e800da85f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/X3DAudio1_6.dll",
+      "size": 22360,
+      "sha256": "574d14ab9a641c6cbadd78f2cd6c088b64b59c3646057952e63cad7d2778e1c3",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/X3DAudio1_6.dll$0",
+      "size": 24920,
+      "sha256": "0afcf64138aacab2b4a5e110392a7d978694dc545845f89782c07c650f212f3b",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/X3DAudio1_7.dll",
+      "size": 22360,
+      "sha256": "288c701bdedf1d45c63dd0b7d424a752f8819f90feb5088c582f76bc98970ba3",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/X3DAudio1_7.dll$0",
+      "size": 24920,
+      "sha256": "9460709339701ad471a5cabe6365355f4d586dc4fcb86507c1331839dc555446",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_0.dll",
+      "size": 479752,
+      "sha256": "e435b73193bdf651f7ae564eba05266595ac672db45e0e22dce92d0bcb3c6513",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_0.dll$0",
+      "size": 489480,
+      "sha256": "eed9479428df33f7a9be5eca9806c2e3412509274638d13032c6c0ed1a3a9ef1",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_1.dll",
+      "size": 507400,
+      "sha256": "32a7c6a4edef46f025a4a5c64b892e29baaae948e86d9ed49e82014eec1441de",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_1.dll$0",
+      "size": 511496,
+      "sha256": "7c7c67e2255217d12c5c2afe53556c0f131049be7db4043aed9c1379b9ca9aa1",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_2.dll",
+      "size": 509448,
+      "sha256": "9c7897b4ee1bcd190b1c0b7b77e64ee731d234764683a1e2286af70d86b62753",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_2.dll$0",
+      "size": 513544,
+      "sha256": "9ac81279b1625cbd9a8b59716aac63ef68d722dae586291457d24366a5f4e78b",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_3.dll",
+      "size": 514384,
+      "sha256": "04dec9d7c68962e01efec0aac0ef7a3499bc4c16e8a41bd61fe6641da48d7dcc",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_3.dll$0",
+      "size": 518480,
+      "sha256": "d8e9c006edcf959f414ae7e3ff2e11af0885bc84cedc8249fdc1c5e71cdca8ba",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_4.dll",
+      "size": 517448,
+      "sha256": "bcde4317debd0052b1436a6fda60e1dcb1e308979498117fa0cb50061f38101c",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_4.dll$0",
+      "size": 521560,
+      "sha256": "df7ddbea32acecc7fd6743002d211506ab75cb1685b4d2b708ea160c610a6f0d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_5.dll",
+      "size": 515416,
+      "sha256": "c596de2ab8394fb62538fef0b4657317f4ead50a6d798c5d066e25e334576c27",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_5.dll$0",
+      "size": 517960,
+      "sha256": "36c77312026a3bd5fb928f4fe599a077b08264a82f2863875c2d4619ee133b71",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_6.dll",
+      "size": 528216,
+      "sha256": "61b57170f7c6365714396072d22cb98746718c0f44c9f0d5c62fdb1b218639c7",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_6.dll$0",
+      "size": 530776,
+      "sha256": "3240447ef7bab48ec32a19f36e990bbddfdcb0f664fd9f58449f46788b5c32dd",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_7.dll",
+      "size": 527192,
+      "sha256": "d1690b602cb317f7f1e1e13e3fc5819ad8b5b38a92d812078afb1b408ccc4b69",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_7.dll$0",
+      "size": 518488,
+      "sha256": "f8636ccc37bbfc84107992b60e4226eb7237417112267ed64b08f72983ac4314",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_8.dll",
+      "size": 3584,
+      "sha256": "547466a04bc525e8c2b2e40593a5c16a64703c484617c37f95184ab1ce7c82b9",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_8.dll$0",
+      "size": 12288,
+      "sha256": "87eeb0927fe05c264199034612102053390d67fcb1128e0cde1898fad46f08fa",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XAudio2_9.dll",
+      "size": 614912,
+      "sha256": "5f247755491583220bb5b9cc8442c02e7cf7c1cc3ed06cd330377c9e9f6eab1a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XAudio2_9.dll$0",
+      "size": 655360,
+      "sha256": "1f8950edf4d1d139fc1df0ab160f4b060faf4663820559fbe5a729ee9f592cbe",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XInput1_4.dll",
+      "size": 37376,
+      "sha256": "105f8e5bd77abd2aaeb66498ca3cab3554abafe1dbde4f1d6a425f2bf23051a2",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XInput1_4.dll$0",
+      "size": 69632,
+      "sha256": "5da68631ee635e4a0e87d39ce9c3a932a7ab60d1a303d355ecd2390a5bd0d99a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XInput9_1_0.dll",
+      "size": 9216,
+      "sha256": "c91dc2a706e352eb129098b9b4ba95d12b976370b265b9f4d3dcca049ab71f07",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XInput9_1_0.dll$0",
+      "size": 32768,
+      "sha256": "40818f975fa69b53975f00a34a0f33e371da93c1588a1ed78621793a78bba49d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XInputUap.dll",
+      "size": 42496,
+      "sha256": "ce8b2e24dbc7b5839031a6a7ea99d331b44fb49b04bc63a5d252fc31e5ebafd1",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/XInputUap.dll$0",
+      "size": 69632,
+      "sha256": "614b8993550973142cd920b991efabfae719e424d063ad71d2c95daec65aa5ab",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/XnaNative.dll",
+      "size": 2265864,
+      "sha256": "2825f9e669d583ea989aa1197c529ccfd0ea7b556af8793e847bed1178ca8946",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/concrt140.dll",
+      "size": 374200,
+      "sha256": "54716f0738af891f283d213b5c8d11b25896bb8ee3097d301eae718560cf974e",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/concrt140.dll$0",
+      "size": 259688,
+      "sha256": "a2b04c69868b08a600518ebbad1661d38de4dd0e0a8e638c22d4641d410e50b1",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/cudart32_65.dll",
+      "size": 257576,
+      "sha256": "d24f627027c5881b43e43967a96ad2742e22f3a008e58bcde35bd228c4233d8a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/cudart64_65.dll",
+      "size": 314920,
+      "sha256": "45708b3956413b7a1276662a159bacd20d9948621518200557bac95cdd24d4da",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3d12.dll$1",
+      "size": 9216,
+      "sha256": "50d7d909feb7bd46302c0a861a7f63cad6947710958f94980184d818033fbe24",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3d12.dll$2",
+      "size": 9728,
+      "sha256": "74911aea232768c1534b2167596009fca56e4819d2a49d2c8754a51d20d05429",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3d12SDKLayers.dll",
+      "size": 4854200,
+      "sha256": "73332a8e73fc7f994ac067ecc31f90c66f3750c8a398ef3e993100136b44ee10",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3d12SDKLayers.dll$0",
+      "size": 5774368,
+      "sha256": "10a1bb05c914ff8dcea45b50166759edb970677e9458c34a1a99f7e0aee7be87",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3drm.dll",
+      "size": 350208,
+      "sha256": "5932f4728c5220ff5e2e5c32573f7033e351005c4fe81a42a20b5025003cba7b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10.dll",
+      "size": 440080,
+      "sha256": "fd2caa28493ea76021b93641958238b7a933f4f6db1a2070be03cc81d87d8307",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10.dll$0",
+      "size": 469264,
+      "sha256": "03115a37f75fffb7abf07a59ec6ecb5217d3479bc95f92846c7e9b91822a0567",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_33.dll",
+      "size": 443752,
+      "sha256": "b04e2b089656eae01a0071359f9d7fb040dea804c1b9d2379431864174259c2d",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_33.dll$0",
+      "size": 506728,
+      "sha256": "3f0248c3bb9bda2a901b343b3b58172e175a86450d421f0fc4aebbd5a7d11477",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_34.dll",
+      "size": 443752,
+      "sha256": "330e120d745e1132252df81800362a7ae0b61a9060afc800165ba8a1d55d3fb3",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_34.dll$0",
+      "size": 506728,
+      "sha256": "f7f367df5d0fb5e32113515339d928a51d4253b1c0e21854277f67d0b271fce3",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_35.dll",
+      "size": 444776,
+      "sha256": "db775655fd923e29509402556f86002dd9aea062cdcdba7073e1057a67b5ce50",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_35.dll$0",
+      "size": 508264,
+      "sha256": "2030b7d57c88b653a0eb55ea85ad90c6c8630a00f5a56ea5f9b6985acdda5289",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_36.dll",
+      "size": 444776,
+      "sha256": "aee0248f18dfef8194451a22c69adda1cca38c03ae9aa776114da9d8851d4c38",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_36.dll$0",
+      "size": 508264,
+      "sha256": "6b632dcf9ef779d72855eeb1bb4676ab922ffb9204f7d587475477fa2f51be4a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_37.dll",
+      "size": 462864,
+      "sha256": "61aaf973712f848b24c3e769e3252248ece96db63f206de0ca7ff43d9ed87a51",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_37.dll$0",
+      "size": 529424,
+      "sha256": "3bb17715d9de0878f65a3a006b8614532a6133f56e12ef5fa392a63337c0c275",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_38.dll",
+      "size": 467984,
+      "sha256": "bf463b7ee2235f351309b5fd790f514acf2b55a4a1f90222f7479024cc28fc34",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_38.dll$0",
+      "size": 540688,
+      "sha256": "1274a3902a0a8ce9309d2b636eec3d42048ac90a68a0add0e372027b3f000104",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_39.dll",
+      "size": 467984,
+      "sha256": "613afdb8b44bb3bed945279229d9604a3cd553f8c2b9b091235cbab8cd00de61",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_39.dll$0",
+      "size": 540688,
+      "sha256": "1ec45bdb37e9f8bf7b6684deff6799b06d4bc2e2ef72b5f278d6c4b3a7597b13",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_40.dll",
+      "size": 452440,
+      "sha256": "c05787cbf3aa4527baae96a425ceac910090ef48809990a450c33f3cda0e4767",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_40.dll$0",
+      "size": 519000,
+      "sha256": "48af3a1834640969660a37899a4cb17677fd499c26185ac940d284a0b4212fb3",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_41.dll",
+      "size": 453456,
+      "sha256": "9f4c15e1f68795727eded4737acc5a1aa85f896cd9e6924fddc9128b48f1bbd6",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_41.dll$0",
+      "size": 520544,
+      "sha256": "464653c6c52e16d53b87c1f199c693f748fa48228f7690f086350b0f7bec581d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_42.dll",
+      "size": 453456,
+      "sha256": "46429c4affe041b08a7acfda0e9162ba42de966acb2cbcaf09ef976232073b51",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_42.dll$0",
+      "size": 523088,
+      "sha256": "dfb4baaa5f06467183839f14f5d28466e7c6e7eaa90f292c4516ed6926f5da8a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx10_43.dll",
+      "size": 470880,
+      "sha256": "56fcd13650fd1f075743154e8c48465dd68a236ab8960667d75373139d2631bf",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx10_43.dll$0",
+      "size": 511328,
+      "sha256": "9bffa1ea073d79e9954cb398fc91b93ed9dc79ed2205995d4b949f1cc2ad3bd1",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx11_42.dll",
+      "size": 235344,
+      "sha256": "8c8fa8dce19e2f43e82cecd73a268e831a5ce0a16023845f7fa7fcb597772e85",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx11_42.dll$0",
+      "size": 285024,
+      "sha256": "fedb54eef0fb7a61514fd4273f5f13535de1082f55bfb5f7b05a1016f495dcdb",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx11_43.dll",
+      "size": 248672,
+      "sha256": "492e960cb3ccfc8c25fc83f7c464ba77c86a20411347a1a9b3e5d3e8c9180a8d",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx11_43.dll$0",
+      "size": 276832,
+      "sha256": "981e42629df751217406e7150477cddc853b79abd6a8568a1566298ed8f7bd59",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_24.dll",
+      "size": 2222800,
+      "sha256": "94ec67763f67932dd4273ef5cc12889a5cef090ffea3ee78a80c7b530272b1b5",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_24.dll$0",
+      "size": 3544272,
+      "sha256": "1ec422bd6421c741eef57847260967f215913649901e21dd9c46eb1b3bb10906",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_25.dll",
+      "size": 2337488,
+      "sha256": "4c54df27ce84d21b2924e64ff79b13e7876ce85d8e0c9c1d0abd8da73888187a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_25.dll$0",
+      "size": 3823312,
+      "sha256": "10b09474bfe4e2bb395472628646bc5f353fbfbec976575c45eeff49984ebaa6",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_26.dll",
+      "size": 2297552,
+      "sha256": "8ea96fe01c3c86a36fcb3795ae03eb12034003e335ef475571efaeda17c5bc78",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_26.dll$0",
+      "size": 3767504,
+      "sha256": "30b06dbbd202494bae3b87487e7273adcffd17a9d2c29977030fde0570aa841b",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_27.dll",
+      "size": 2319568,
+      "sha256": "a70d571cd675c97c9eeb4a234dba1d667ffb54ec3bb14defb36b3e2f605ae257",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_27.dll$0",
+      "size": 3807440,
+      "sha256": "f9dd288c9895973f8db1856d172779041c6dee173ad1ef53b1727fc85cb6b75f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_28.dll",
+      "size": 2323664,
+      "sha256": "f3e391b5f1c1f9637cabf2b812b6f5d65e4776c89d779f506f6b643cc563176d",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_28.dll$0",
+      "size": 3815120,
+      "sha256": "a2870f86e2f1b11646ff3f404bdbde10520c481c1400b20d25fdf56e66fb0a17",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_29.dll",
+      "size": 2332368,
+      "sha256": "c5e21c18f8c79bc517da59e3192c39ea73bdcaf85867628187f6b3cca07dd21f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_29.dll$0",
+      "size": 3830992,
+      "sha256": "d496c31a6b0f41398ecad7698987c55c2cb88eb6568976ba9b01a197879dd9dc",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_30.dll",
+      "size": 2388176,
+      "sha256": "5edeed79f2359527a55b8189cfa8b9b121cd608d44eead905a0f3436938ad532",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_30.dll$0",
+      "size": 3927248,
+      "sha256": "7d1374e3b921a70b5028472ab164d9e582e3c3525334235d642664189da9b157",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_31.dll",
+      "size": 2414360,
+      "sha256": "e2065619fe6eb0034833b1dc0369deb4a6edc3110e38a1132eeafcf430c578a5",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_31.dll$0",
+      "size": 3977496,
+      "sha256": "84167b7df7e97c63f0cc15c1d272cdc7bba942f6f36a8801aec9840825891d0d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_32.dll",
+      "size": 3426072,
+      "sha256": "e96693794daa05a75a83c11df2e7b42f2de61567c6ad0b69e353b50f6c88119f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_32.dll$0",
+      "size": 4398360,
+      "sha256": "7c723479e3720a52f286d2e9e044f19ed893a34e6819d53e4de6991048febad1",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_33.dll",
+      "size": 3495784,
+      "sha256": "c6b7b2ad7742dde5dd8d1a35fdc1c185e586e551ad9c74d3fb21759cd8ca4da8",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_33.dll$0",
+      "size": 4494184,
+      "sha256": "7338b1d039d0c08e45f24874e4918ffa642ebfe5967c96035f66f509265fa33e",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_34.dll",
+      "size": 3497832,
+      "sha256": "b6f77f06518d35345fb61172b6a13159125ed60c469d28b1a2e07970e9ddf81d",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_34.dll$0",
+      "size": 4496232,
+      "sha256": "715fa6d4931324cca594c4fdfc60274ed29d296bb4592d102b36bc976c8b8ada",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_35.dll",
+      "size": 3727720,
+      "sha256": "2198022938156b790e9cfb0f7997494b66a11a1ad49b395be58251d635b66b26",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_35.dll$0",
+      "size": 5073256,
+      "sha256": "ca195b7ee7aee29e6417acf0e6c1736d9aac76890a622eb62ed137394fc6f2b9",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dx9_36.dll",
+      "size": 3734536,
+      "sha256": "c12f0ab0338eb5031d3d04beaf7208ac848f7e037d21ff963d2af90221cbe935",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/d3dx9_36.dll$0",
+      "size": 5081608,
+      "sha256": "c683e8e543bdd678dfdea0b325a3de04a419eeb053e2f32702d8b472aaf54c6d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/d3dxof.dll",
+      "size": 57856,
+      "sha256": "8dbc293e37b0b0d7c90f4bf3c433cdf47664c01df9de23e39a89d014e073481c",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/drvmgt.dll",
+      "size": 3081216,
+      "sha256": "fda4c9d05d1972d1517a29c2fc20a659268a051070521f9706c5e8db2100ab2c",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/dxgi.dll",
+      "size": 9216,
+      "sha256": "174d7809ecda09e2dcfc973908f037d94b4913a46fd392c013eb4ca8002227f1",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/dxgi.dll$0",
+      "size": 8704,
+      "sha256": "5e770195dba064dedc20170d4314f69d777058ae4da8a88a8394a8c39e8c03ba",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/ir32_32.dll",
+      "size": 9216,
+      "sha256": "f7517e4b3a8c364f32f18dcdbaea71203d9a2ab43db3a6d32ef718a69451fa1f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/ir41_qc.dll",
+      "size": 9216,
+      "sha256": "54b92a027c11a1d178a12873275fba557c5f27e94afda65871eb04b2e3a395a3",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/ir50_32.dll",
+      "size": 9728,
+      "sha256": "191579986c61f036c3291a252595dd36fb0117d0caa1b8ef8b8f35c02b18f376",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/mfc42.dll",
+      "size": 1195008,
+      "sha256": "93ba144338cd5e5df61651f268ab27ff12912260e558c3ae525d4e97b8c63ecb",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/mfc42.dll$0",
+      "size": 1482752,
+      "sha256": "29cd9dd282095c80b0e22b8f9a810bb2aaf4f63c5fee1835f8d608222893079f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/mfc42u.dll",
+      "size": 1182208,
+      "sha256": "65779d3e254b8173b7d6c9317f764aaab8f3d78a05e310a0ca828b8894be9d8b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/mfc42u.dll$0",
+      "size": 1490944,
+      "sha256": "3533b322b0fb15563a5894040a210b10b4eaacc377e2cca7050122b2b8a98765",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/microsoft.directx.audiovideoplayback.dll",
+      "size": 53248,
+      "sha256": "406f473429573e9f0084aae125ef8f19f59291aa4c33cf7d40e7d996995a3238",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.diagnostics.dll",
+      "size": 12800,
+      "sha256": "8c9685959706750091b0094522cec8644de1d1c6309e7a2fe02cef130d3a2b9c",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.direct3d.dll",
+      "size": 473600,
+      "sha256": "f3359d5e41b1d4fec7230579a593e40fe44f6afdfacd1e2bbe52ee06d84686fb",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.direct3dx.dll",
+      "size": 578560,
+      "sha256": "2ee41d4d591a39d648e90db4d47d0fa0557fd68197756ee2ee94fcde4d820cfa",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.directdraw.dll",
+      "size": 145920,
+      "sha256": "ff4c03bbeb292317a77c86c1c81ae9564acb984b352fbef36d66e2d8bcbd79a8",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.directinput.dll",
+      "size": 159232,
+      "sha256": "0ee2a2c371a918cabc85143202864d0c3a4abf1b93a5029081a622e0acf17ab7",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.directplay.dll",
+      "size": 364544,
+      "sha256": "489f65e1e00534835486e9255eec92b83edae4dade6dff867a380859ae53006a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.directsound.dll",
+      "size": 178176,
+      "sha256": "2e28c8fb8b87b5ffd1e0ea27710a2e785ef4741a89e4b3c3af726ec63d15a1fa",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/microsoft.directx.dll",
+      "size": 223232,
+      "sha256": "942e98f142373547493f13b14e1603b2420851aff013d3085bada7b6b2214d9c",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvbvm60.dll",
+      "size": 1436032,
+      "sha256": "898288bd3b21d0e7d5f406df2e0b69a5bbfa4f241baf29a2cdf8a3cf4d4619f2",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp100.dll",
+      "size": 421200,
+      "sha256": "b2ad109c15eaa92079582787b7772ba0a2f034f7d075907ff87028df0eaea671",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp100.dll$0",
+      "size": 608080,
+      "sha256": "5bb420fbe28315f2117376052bb8488ce84a3398dda65005b8ae1f792017e9a8",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp110.dll",
+      "size": 535008,
+      "sha256": "c8d5572ca8d7624871188f0acabc3ae60d4c5a4f6782d952b9038de3bc28b39a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp110.dll$0",
+      "size": 661456,
+      "sha256": "27f394ae01d12f851f1dee3632dee3c5afa1d267f7a96321d35fd43105b035ad",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp120.dll",
+      "size": 659624,
+      "sha256": "3b92e964404e3f94531e7d7c4c7419561d9eca6accd98dc3979c9e3596db444c",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp120.dll$0",
+      "size": 455328,
+      "sha256": "87c42ca155473e4e71857d03497c8cbc28fa8ff7f2c8d72e8a1f39b71078f608",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp140.dll",
+      "size": 643512,
+      "sha256": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp140.dll$0",
+      "size": 447616,
+      "sha256": "97e71a3c697fb1ab3af777db39009e4602525e8c3aff0837ecc7031cba188165",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp140_1.dll",
+      "size": 35768,
+      "sha256": "206c931bf90fdad8816de3b5e2ef80b2bcaa9406c89ecc05fe6fddffe251e982",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp140_1.dll$0",
+      "size": 33896,
+      "sha256": "01a58552686d0c6b9fd67a7ac81169fc0013aedf59a8efdc611f94907489a31c",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp140_2.dll",
+      "size": 274872,
+      "sha256": "d50d7883f20d1dc6191768d3746f52dd9cac89c346ffaed5be1f110c2f34a838",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp140_2.dll$0",
+      "size": 294992,
+      "sha256": "2a5365e03cc6e78b408dfca81537f3734bf3d7cf9cc13ae33204dfbc641dbe43",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp140_atomic_wait.dll",
+      "size": 57792,
+      "sha256": "3d0cbfaa1bf3eecf5a3f4491d2960ee803cb994f30292c6adc4a07c498f60e2b",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp140_atomic_wait.dll$0",
+      "size": 47240,
+      "sha256": "c4a2bae74e008a5bb2445f9078c14df9dcb03267248dfa64e7d04cdc8af5208e",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp140_codecvt_ids.dll",
+      "size": 31160,
+      "sha256": "8a65c7596ef2e6938731f5a1058e7e40145b6d97967cc649231a076b9a608d78",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp140_codecvt_ids.dll$0",
+      "size": 30824,
+      "sha256": "a5cbecfd9b8892ec9a60e30fef7ef2158032c6d91efdfbaca87c082bcd48bfa9",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp60.dll",
+      "size": 460800,
+      "sha256": "9c6a56cef4e9674cf8ec77a89fb628879cd895d70bcc5cdd2213350ae555f77b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp60.dll$0",
+      "size": 638976,
+      "sha256": "9a33e7893631d82f0c5806afbc1e09314c7058c979208538edc767c8acd13b65",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp71.dll",
+      "size": 510592,
+      "sha256": "a6eb4227a3173602ffea84695ba73cfc22c687b8d7dc1dadd789e730e939d35e",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp80.dll",
+      "size": 548864,
+      "sha256": "ba5b61eb652f28cda1a80e2ee6839bd0bb043a098d0748f4817fb006b6887949",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp80.dll$0",
+      "size": 1062400,
+      "sha256": "5312d565d9d705f089652ab4adf802acb727964109e1a3fc16eb4afcb536125c",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcp90.dll",
+      "size": 572816,
+      "sha256": "8ec03abe0a14325804b3d8819f0c3f3400b379105eca7452306f53c93408f238",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcp90.dll$0",
+      "size": 856456,
+      "sha256": "352e0fc7ffd8a1cd7f4ffc6863675a650a398f52239ab978d4f1d4e1f8d940bd",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcr100.dll",
+      "size": 773968,
+      "sha256": "8793353461826fbd48f25ea8b835be204b758ce7510db2af631b28850355bd18",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcr100.dll$0",
+      "size": 829264,
+      "sha256": "1d1a1ae540ba132f998d60d3622f0297b6e86ae399332c3b47462d7c0f560a36",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcr110.dll",
+      "size": 875472,
+      "sha256": "b30160e759115e24425b9bcdf606ef6ebce4657487525ede7f1ac40b90ff7e49",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcr110.dll$0",
+      "size": 849360,
+      "sha256": "ae996edb9b050677c4f82d56092efdc75f0addc97a14e2c46753e2db3f6bd732",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcr120.dll",
+      "size": 963240,
+      "sha256": "753ac30c30aae62415cc225e3d057b8b6254afe280696e0a43f1a7c3132632a6",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcr120.dll$0",
+      "size": 970912,
+      "sha256": "86e39b5995af0e042fcdaa85fe2aefd7c9ddc7ad65e6327bd5e7058bc3ab615f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcr71.dll",
+      "size": 359040,
+      "sha256": "f8f93f22c3dfcef3d795f6ea6b88d39169f70b608efed58d3f391a77331e122a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcr80.dll",
+      "size": 626688,
+      "sha256": "a74e18c475e7853d6158ae668dcc3f6c30c7b9eb7bb2360a8b58d945c1e81fbb",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcr80.dll$0",
+      "size": 796672,
+      "sha256": "e7d797dc4d9cd131e4aec03d3315de181e5dc031e4435acb426dbaf5bd678fe2",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msvcr90.dll",
+      "size": 656272,
+      "sha256": "1e984b8d06618ed54733d00a2a3f44fde4c6cb11d9a2e4635c7c0312cde7b91a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msvcr90.dll$0",
+      "size": 644496,
+      "sha256": "9660860d3513934eab21de84462edbaac8e846e4273d07cdd371ed6e471ee2b8",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/msxml4.dll",
+      "size": 1328968,
+      "sha256": "53a2fccb5a609b4b014af3d320959973b077027f5c05270b9ba1cbd4f40442a2",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/msxml4r.dll",
+      "size": 88904,
+      "sha256": "84d0dc8837b341e7590a0c129097ff71d3993a7d69b8f711c4edc042296447cd",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/ucrtbase.dll",
+      "size": 1128184,
+      "sha256": "50b84449ab7da14752bac22e4b366c4c3f84e71c5ecd99845dfac1b615da5b3f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/ucrtbase.dll$0",
+      "size": 1129608,
+      "sha256": "bf8a40486f48c5644da3467fb73bd4e7c24f63b3bade9998c378c161e3d4e293",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcamp110.dll",
+      "size": 320976,
+      "sha256": "d46f958fe08fcd31f87f34c17a752fc148ffc9a1ec062522cb5712c56a96aa37",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vcamp110.dll$0",
+      "size": 385488,
+      "sha256": "b26ddd1aeaf3f81edcc5a55a1938357a466ea2b0652560c4999faa92960f6190",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcamp120.dll",
+      "size": 481952,
+      "sha256": "096a72b8aced30f604b0dff52be3dd1c7354c0d6a528e3060e9f62696fcd843e",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcamp140.dll",
+      "size": 417728,
+      "sha256": "dc283ffb87e9b82e687ed4e899ae062a209aa338207abfc9a89d61407d678bd4",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcamp140.dll$0",
+      "size": 383616,
+      "sha256": "3df343f3951c63caffa1bd04e93728483efdfc67220d2c03a81ff36563dfbdf2",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vccorlib110.dll",
+      "size": 252400,
+      "sha256": "0f4a9f6976c0b7fb34e362cc5220b70da32d3420771fbfcac70981da3b505d08",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vccorlib110.dll$0",
+      "size": 354264,
+      "sha256": "f5f635c0cf8252b81c8283ae7063e5bdbc7d608ee8798ec6064707b489339d5d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vccorlib120.dll",
+      "size": 356528,
+      "sha256": "5a357a9f10d55b70e50a04b0b6716263e678e877e0934f536cc82aa1c3072c25",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vccorlib120.dll$0",
+      "size": 247984,
+      "sha256": "9c9d4e421c55f7ef4e455e75b58a6639428ccd75c76e5717f448afe4c21c52bc",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vccorlib140.dll",
+      "size": 350648,
+      "sha256": "09f93d5ff96ae09767f3e1af3cdd43a5a58f2598654fc63089429bb6f9f4737f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vccorlib140.dll$0",
+      "size": 287360,
+      "sha256": "89ed5a6877a87ec3ec9fe4a0fb14dc950599f0b67318e746084a0c333a6c865f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vcomp140.dll",
+      "size": 212920,
+      "sha256": "95d4ce4a6802d1e18b5e0e1722cc30ea72ca7e033f83828f05c0b7b993fe7cbf",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcomp140.dll$0",
+      "size": 163488,
+      "sha256": "91cbb2dbb3c4f279e5b660049b0c86ba85de845931a182ad86c45121bb013d6d",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vcruntime140.dll",
+      "size": 178616,
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcruntime140.dll$0",
+      "size": 91216,
+      "sha256": "a9d7732a3c3de09f0601a7fa2555093dcb49f08e2fc62a86091461f0f38393ed",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vcruntime140_1.dll",
+      "size": 50112,
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcruntime140_threads.dll",
+      "size": 38840,
+      "sha256": "40f39e8cee5f5a531b4010e18b807e8fe265b908dc58f959ecb7ebc6ea6cb11a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/vcruntime140_threads.dll$0",
+      "size": 36000,
+      "sha256": "bb2b1d16187562376fc888059e2cbbf26c5404f6a4bb7197d1d01b970f199667",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vjslib.dll",
+      "size": 3796992,
+      "sha256": "b15deadd0c5a0e78455072fcbc2bf2406d7ec332e2b6c91ad5f048461380b4ee",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vulkan-1.dll",
+      "size": 870096,
+      "sha256": "5776069f508d89d0602def8a6422c2838cb112f5d7dd1fbdf3b0ed4e301fe019",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/vulkan-1.dll$0",
+      "size": 1006816,
+      "sha256": "f4b654167bb17a156515db5b67c95b3a570116fb53a984827bfecdfc9b02542a",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/x3daudio1_0.dll",
+      "size": 14032,
+      "sha256": "228dfece2b4555a243a73e7bf461036f1e53951977625651ff5a59deaeaf4b88",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/x3daudio1_0.dll$0",
+      "size": 16592,
+      "sha256": "77cc09cea6de69f12106e6dd9df1c0446a525a54c3953d69d64711b9394cc38f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/x3daudio1_1.dll",
+      "size": 15128,
+      "sha256": "ff15f14174a5543f028fa49cca745582fe4cacf3bbe490749cf43444690ab359",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/x3daudio1_1.dll$0",
+      "size": 17688,
+      "sha256": "fac23787e7c199c1969806850b5a9652f66f6dcac86f48f6f834abc253848a55",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_0.dll",
+      "size": 230096,
+      "sha256": "cfd1c2d34feb7d94f282e97bf762a99bfa7309dc7353d96dfe4aadc187d26c67",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_0.dll$0",
+      "size": 355536,
+      "sha256": "a00ad310f3d7b2d4de2f5a4c081359fa443ce0baecc72ebf39d6b30ccf7babce",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_1.dll",
+      "size": 229584,
+      "sha256": "666cef7d27a38f709063c9c581fd95e6b3fa27167bff4beff484dba2dc922a2b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_1.dll$0",
+      "size": 352464,
+      "sha256": "3ca31f274ea55cb966ec0b49addf72e1e21269406ae5fc44de3d5bbc884a6ce4",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_10.dll",
+      "size": 267272,
+      "sha256": "113640ae8cf78caa7cface2f906f9e6b60809906f5c26e08b2e90fc48430f3b7",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_10.dll$0",
+      "size": 411656,
+      "sha256": "3fcc50623a5da6b23788dbde6eb10418b414865b12c84247ddb3024fda59a8ab",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_2.dll",
+      "size": 230168,
+      "sha256": "4f996edb65022e33ae9c9f7acf7232c8d444f75c50c72894f6d3173b55404ebe",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_2.dll$0",
+      "size": 354072,
+      "sha256": "7b4e5938f1f69e5b8aaa8ecb479245b5773786192a47f9fdf6bd8eccfb109b83",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_3.dll",
+      "size": 236824,
+      "sha256": "ca20cf8e4034719a46bf67c6009486c2c1cfc2da10ffed3a67dcae677b4f6793",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_3.dll$0",
+      "size": 363288,
+      "sha256": "1cf72300e03b4b6fc48e1d9e79d93c42d657ee1f87153035d1578d1af8616ad5",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_4.dll",
+      "size": 237848,
+      "sha256": "1e0e09fc077bdeee3de065c663b83f6717d39d56778833f030955077d490d000",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_4.dll$0",
+      "size": 364824,
+      "sha256": "2bfa6e7b793299a306a554b60a39d001e493937e88dca403d9f0dd1ea0de1aa0",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_5.dll",
+      "size": 251672,
+      "sha256": "ec68b5163cbb5f15e2fbe37fdf5fcb0d01dffbe53a460cb2cf668f31f0127ad5",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_5.dll$0",
+      "size": 390424,
+      "sha256": "a737ea87fd5b44343c26da6d47508901b916b83c5f4a508c0b18c56faf8c0329",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_6.dll",
+      "size": 255848,
+      "sha256": "be45aef0889b03e2243282a912f41580e8566db666a782c26a1d4d7988799d03",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_6.dll$0",
+      "size": 393576,
+      "sha256": "9f4c316be32e4de8c6594c26ff50410d2763b5f3320741b912a81a9ea9b7728e",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_7.dll",
+      "size": 261480,
+      "sha256": "a43c92af3fbe91dfe2a1d415342631fe64e18c7dd3e16e93b6c78947b68e7bd6",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_7.dll$0",
+      "size": 403304,
+      "sha256": "bcf3012a44b448402166bbab661a9fbca7f9e3c11ad17b3f96a54bbbb82bb235",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_8.dll",
+      "size": 266088,
+      "sha256": "15d82e89bea30bf82de6ba0cfbe97eeaf05d1e06bc0133f0d1ee8d0cc41f51f6",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_8.dll$0",
+      "size": 409960,
+      "sha256": "43a29c6dae6468ca4163795a7555003a71384b8dbe052be0b3bf1d7d4d19cf24",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine2_9.dll",
+      "size": 267112,
+      "sha256": "93a0d8fc38e4e9a301d9e721afbeedc5af40becc0b11a6e7e8e38f08f366ff6e",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine2_9.dll$0",
+      "size": 411496,
+      "sha256": "28ee04a1bd08faebf937367e3c3fae4d20980ba08070382497964ec77951b749",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_0.dll",
+      "size": 238088,
+      "sha256": "887329745c479ce8d3023c969adf66780dd7e51ab536f0a08550ba4c77066c20",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_0.dll$0",
+      "size": 177672,
+      "sha256": "1c953325e2f9e2033065c9898420453ed8b812eb739a7adda5021114a6fc9074",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_1.dll",
+      "size": 238088,
+      "sha256": "088999560171c60129c95f9b541852392602561dce43e4c61a453d48065f52ca",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_1.dll$0",
+      "size": 177672,
+      "sha256": "444a0b9836b0116edc50e4226c5b6baedd4f92fc099dab21cfc246aba0c24975",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_2.dll",
+      "size": 238088,
+      "sha256": "e6a34c1f068f89d6515cb460eed3b4dbb53522c5579e6c75741482f0d40d9f99",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_2.dll$0",
+      "size": 177672,
+      "sha256": "7d0d28dfd60a28283846c9b00f26ba8f98af16d95e81ad577ee0e89d56c2ef50",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_3.dll",
+      "size": 235856,
+      "sha256": "ef052bc9b7fde596fff3ea2d9c8fc994f3282953dead1b7f5477e7154af67245",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_3.dll$0",
+      "size": 175440,
+      "sha256": "2382bdad39eb8a94194ec4d169203067710d044b31e8f9b1c0571fd6ce32f23d",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_4.dll",
+      "size": 235352,
+      "sha256": "d3bad7995b998f2c95dbb33020a198ef5a248825321032f051619f353d46182b",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_4.dll$0",
+      "size": 174936,
+      "sha256": "e4296c55d860e9f14f91c58841a7100036152d55bcb4bdcdf659ddc1d8a4c52f",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_5.dll",
+      "size": 238936,
+      "sha256": "1d37ab9b90372eaaafb5055401449dc3184428fed559baaf36fbcccd2479611a",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_5.dll$0",
+      "size": 176968,
+      "sha256": "65e8efebdf388f3075817f451ed96c4765bf83c0408b84f4f4f71a3f4214da8c",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_6.dll",
+      "size": 238936,
+      "sha256": "8a7e7c5ac2e6230f0249d46751522e7ecf85e7490cf7491ab73bf2e7e59e4c0f",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_6.dll$0",
+      "size": 176984,
+      "sha256": "6e656d37eadec5acf8ca99f2df37768eaec1c919e616caf3805c0884b2af7c26",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xactengine3_7.dll",
+      "size": 239960,
+      "sha256": "d7b1cf58898046c430d49cf8f778e4898280f4709340c3938d3139894166fe8d",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xactengine3_7.dll$0",
+      "size": 176984,
+      "sha256": "31b7d87c0b7a5e44ec6fc935f11ec9ba949d8161c667f8396896ac92e9bc6745",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xinput1_1.dll",
+      "size": 62672,
+      "sha256": "69cd725c53e0302e75db20e9a3e4b33f58dceaa2e6ea4938b2733df8bc289a71",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xinput1_1.dll$0",
+      "size": 83664,
+      "sha256": "87c7f921bbf171fa04f7c2adaf8b25d4bf152d12c6b99771da42f3af07f78987",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xinput1_2.dll",
+      "size": 62744,
+      "sha256": "9714d146a785d458f0de8fef387d82c9f8e101c02407a0cbeb06f02a69518eec",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xinput1_2.dll$0",
+      "size": 83736,
+      "sha256": "77055b6a144c4017acd0a8b34520cf9a84be6b9c75db40f7a708b9f4e38aa138",
+      "arch": "x64"
+    },
+    {
+      "path": "sys/xinput1_3.dll",
+      "size": 81768,
+      "sha256": "8d540d484ea41e374fd0107d55d253f87ded4ce780d515d8fd59bbe8c98970a7",
+      "arch": "x86"
+    },
+    {
+      "path": "sys/xinput1_3.dll$0",
+      "size": 107368,
+      "sha256": "756cad002e1553cfa1a91ebe8c1b9380ffabe0b4b1916c4a4db802396ddfbef8",
+      "arch": "x64"
+    },
+    {
+      "path": "syswow64/D3D12.dll",
+      "size": 103992,
+      "sha256": "db7c152fb238cb69ba8e74cc09f2ebe73e968e859bd2d7f74ff01436c9a24814",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3D12Core.dll",
+      "size": 2676152,
+      "sha256": "b90dfac2e24806777ec724d0fc13cc76e9f517e5f28cd2773e06ef81c52fefa5",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DCompiler_47.dll",
+      "size": 3819520,
+      "sha256": "d13715467849072456954720dbe911d3bc22b9d8ee22cdedf16e5446124a379b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_37.dll",
+      "size": 3786760,
+      "sha256": "c2ccb84c672a9d8966e82a28005a4269886ee304972ac3590c0b8a9c1622a3d8",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_38.dll",
+      "size": 3850760,
+      "sha256": "743e77a228e7d75442263ad70051e44534f7972c6326fd34b505a9c2c245894b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_39.dll",
+      "size": 3851784,
+      "sha256": "5d29988cad858f754ecc62c3d30de555f82cc21b5b26c448b890295e9b7bee82",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_40.dll",
+      "size": 4379984,
+      "sha256": "16fd909aeb68d0d1aca8529dc7f78880b97d6649d70ce8d03a2c858bc28e216b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_41.dll",
+      "size": 4178264,
+      "sha256": "6ac4df203af419d3f3b7d9a99e14a3490ea3ad307c474bfe36baea642b1421f6",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_42.dll",
+      "size": 1892184,
+      "sha256": "f8b9cfab7fffbc8f98e41aa439d72921dc180634a1febca2a9d41a0df35d3472",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/D3DX9_43.dll",
+      "size": 1998168,
+      "sha256": "0b28546be22c71834501f7d7185ede5d79742457331c7ee09efc14490dd64f5f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/DXCore.dll",
+      "size": 175792,
+      "sha256": "ef2cb6c3a02d7b4967b9c50accbe09a13176c6d997f9ed0f3bf8a2bbb09eb052",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/MSCOMCTL.OCX",
+      "size": 1070152,
+      "sha256": "45b6eef5bbf223cf8ff78f5014b68a72f0bc2cceaed030dece0a1abacf88f1f8",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/MSVBVM50.DLL",
+      "size": 1355776,
+      "sha256": "8611dc1b60ae5c383bba6cb3ffd8a51aeebff23b95844f0ab3d6e5ecd0fadc84",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/OpenAL32.dll",
+      "size": 2478606,
+      "sha256": "8f1ed9d4afd14e831325fdd95f203c4c3278a3c98c6ca86533f8d4a986b5e782",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/PhysXDevice.dll",
+      "size": 657960,
+      "sha256": "163a6af59d0235a79b45c6ec9180211f8fa29cf47fc6d53cf9561b9f4f8d5600",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/PhysXLoader.dll",
+      "size": 75304,
+      "sha256": "eb7dac7ba3520fc57ad34f9c7da893055e44bdb1753ad824525a0114b0e1c211",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/PhysXUpdateLoader.dll",
+      "size": 100392,
+      "sha256": "c9a902e87dda5c904521a2f423e91cbeff679d30115fb9217977ae51c5f70bd0",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/VBRUN100.DLL",
+      "size": 271264,
+      "sha256": "3a21ff56823e69714d1e8af5ea21b50543f8b5709f7c8b4a2ab3cad3f4f7ae36"
+    },
+    {
+      "path": "syswow64/VBRUN200.DLL",
+      "size": 356992,
+      "sha256": "39bba9525fed56568e720549b11c27653b4ab53b16d2180f110b807f72b7983a"
+    },
+    {
+      "path": "syswow64/Vb40016.dll",
+      "size": 935632,
+      "sha256": "c4f54f9e6ffd8a1060a00702c4b91cf46daeb683f935b6dcfb7f2c7e2d73b1d0"
+    },
+    {
+      "path": "syswow64/Vb40032.dll",
+      "size": 722192,
+      "sha256": "07c89d29d1c88d58ab379799b56127c7da2456c11d751c15de6730ee01ef3b8a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/Vbrun300.dll",
+      "size": 398416,
+      "sha256": "eb66f71dd14b01eb3df7409b0ad73e41589046ad5bf16152f06617093f63087e"
+    },
+    {
+      "path": "syswow64/X3DAudio1_2.dll",
+      "size": 17928,
+      "sha256": "4c448c7f77e3b4385d2cd35d0c470589cdf0524e532f9cf7ae084a8f88aa949a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/X3DAudio1_3.dll",
+      "size": 25608,
+      "sha256": "74ec3e6b253af1b68252e62a5c08479453b3341d49c606adcf36913fe9ed9717",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/X3DAudio1_4.dll",
+      "size": 25608,
+      "sha256": "799b38139523a3b30d26e21798ee705375c61eed8ae2434fddb52fde51f4bb78",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/X3DAudio1_5.dll",
+      "size": 23376,
+      "sha256": "315944bb2a1959c8a4bd2677ed415363e1611c7351ce55319dc98fd2aac83f87",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/X3DAudio1_6.dll",
+      "size": 22360,
+      "sha256": "574d14ab9a641c6cbadd78f2cd6c088b64b59c3646057952e63cad7d2778e1c3",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/X3DAudio1_7.dll",
+      "size": 22360,
+      "sha256": "288c701bdedf1d45c63dd0b7d424a752f8819f90feb5088c582f76bc98970ba3",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_0.dll",
+      "size": 479752,
+      "sha256": "e435b73193bdf651f7ae564eba05266595ac672db45e0e22dce92d0bcb3c6513",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_1.dll",
+      "size": 507400,
+      "sha256": "32a7c6a4edef46f025a4a5c64b892e29baaae948e86d9ed49e82014eec1441de",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_2.dll",
+      "size": 509448,
+      "sha256": "9c7897b4ee1bcd190b1c0b7b77e64ee731d234764683a1e2286af70d86b62753",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_3.dll",
+      "size": 514384,
+      "sha256": "04dec9d7c68962e01efec0aac0ef7a3499bc4c16e8a41bd61fe6641da48d7dcc",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_4.dll",
+      "size": 517448,
+      "sha256": "bcde4317debd0052b1436a6fda60e1dcb1e308979498117fa0cb50061f38101c",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_5.dll",
+      "size": 515416,
+      "sha256": "c596de2ab8394fb62538fef0b4657317f4ead50a6d798c5d066e25e334576c27",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_6.dll",
+      "size": 528216,
+      "sha256": "61b57170f7c6365714396072d22cb98746718c0f44c9f0d5c62fdb1b218639c7",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_7.dll",
+      "size": 527192,
+      "sha256": "d1690b602cb317f7f1e1e13e3fc5819ad8b5b38a92d812078afb1b408ccc4b69",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_8.dll",
+      "size": 3584,
+      "sha256": "547466a04bc525e8c2b2e40593a5c16a64703c484617c37f95184ab1ce7c82b9",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XAudio2_9.dll",
+      "size": 614912,
+      "sha256": "5f247755491583220bb5b9cc8442c02e7cf7c1cc3ed06cd330377c9e9f6eab1a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XInput1_4.dll",
+      "size": 37376,
+      "sha256": "105f8e5bd77abd2aaeb66498ca3cab3554abafe1dbde4f1d6a425f2bf23051a2",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XInput9_1_0.dll",
+      "size": 9216,
+      "sha256": "c91dc2a706e352eb129098b9b4ba95d12b976370b265b9f4d3dcca049ab71f07",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XInputUap.dll",
+      "size": 42496,
+      "sha256": "ce8b2e24dbc7b5839031a6a7ea99d331b44fb49b04bc63a5d252fc31e5ebafd1",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/XnaNative.dll",
+      "size": 2265864,
+      "sha256": "2825f9e669d583ea989aa1197c529ccfd0ea7b556af8793e847bed1178ca8946",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/concrt140.dll",
+      "size": 259688,
+      "sha256": "a2b04c69868b08a600518ebbad1661d38de4dd0e0a8e638c22d4641d410e50b1",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/cudart32_65.dll",
+      "size": 257576,
+      "sha256": "d24f627027c5881b43e43967a96ad2742e22f3a008e58bcde35bd228c4233d8a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3d12.dll$0",
+      "size": 9216,
+      "sha256": "50d7d909feb7bd46302c0a861a7f63cad6947710958f94980184d818033fbe24",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3d12SDKLayers.dll",
+      "size": 4854200,
+      "sha256": "73332a8e73fc7f994ac067ecc31f90c66f3750c8a398ef3e993100136b44ee10",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3drm.dll",
+      "size": 350208,
+      "sha256": "5932f4728c5220ff5e2e5c32573f7033e351005c4fe81a42a20b5025003cba7b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10.dll",
+      "size": 440080,
+      "sha256": "fd2caa28493ea76021b93641958238b7a933f4f6db1a2070be03cc81d87d8307",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_33.dll",
+      "size": 443752,
+      "sha256": "b04e2b089656eae01a0071359f9d7fb040dea804c1b9d2379431864174259c2d",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_34.dll",
+      "size": 443752,
+      "sha256": "330e120d745e1132252df81800362a7ae0b61a9060afc800165ba8a1d55d3fb3",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_35.dll",
+      "size": 444776,
+      "sha256": "db775655fd923e29509402556f86002dd9aea062cdcdba7073e1057a67b5ce50",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_36.dll",
+      "size": 444776,
+      "sha256": "aee0248f18dfef8194451a22c69adda1cca38c03ae9aa776114da9d8851d4c38",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_37.dll",
+      "size": 462864,
+      "sha256": "61aaf973712f848b24c3e769e3252248ece96db63f206de0ca7ff43d9ed87a51",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_38.dll",
+      "size": 467984,
+      "sha256": "bf463b7ee2235f351309b5fd790f514acf2b55a4a1f90222f7479024cc28fc34",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_39.dll",
+      "size": 467984,
+      "sha256": "613afdb8b44bb3bed945279229d9604a3cd553f8c2b9b091235cbab8cd00de61",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_40.dll",
+      "size": 452440,
+      "sha256": "c05787cbf3aa4527baae96a425ceac910090ef48809990a450c33f3cda0e4767",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_41.dll",
+      "size": 453456,
+      "sha256": "9f4c15e1f68795727eded4737acc5a1aa85f896cd9e6924fddc9128b48f1bbd6",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_42.dll",
+      "size": 453456,
+      "sha256": "46429c4affe041b08a7acfda0e9162ba42de966acb2cbcaf09ef976232073b51",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx10_43.dll",
+      "size": 470880,
+      "sha256": "56fcd13650fd1f075743154e8c48465dd68a236ab8960667d75373139d2631bf",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx11_42.dll",
+      "size": 235344,
+      "sha256": "8c8fa8dce19e2f43e82cecd73a268e831a5ce0a16023845f7fa7fcb597772e85",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx11_43.dll",
+      "size": 248672,
+      "sha256": "492e960cb3ccfc8c25fc83f7c464ba77c86a20411347a1a9b3e5d3e8c9180a8d",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_24.dll",
+      "size": 2222800,
+      "sha256": "94ec67763f67932dd4273ef5cc12889a5cef090ffea3ee78a80c7b530272b1b5",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_25.dll",
+      "size": 2337488,
+      "sha256": "4c54df27ce84d21b2924e64ff79b13e7876ce85d8e0c9c1d0abd8da73888187a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_26.dll",
+      "size": 2297552,
+      "sha256": "8ea96fe01c3c86a36fcb3795ae03eb12034003e335ef475571efaeda17c5bc78",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_27.dll",
+      "size": 2319568,
+      "sha256": "a70d571cd675c97c9eeb4a234dba1d667ffb54ec3bb14defb36b3e2f605ae257",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_28.dll",
+      "size": 2323664,
+      "sha256": "f3e391b5f1c1f9637cabf2b812b6f5d65e4776c89d779f506f6b643cc563176d",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_29.dll",
+      "size": 2332368,
+      "sha256": "c5e21c18f8c79bc517da59e3192c39ea73bdcaf85867628187f6b3cca07dd21f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_30.dll",
+      "size": 2388176,
+      "sha256": "5edeed79f2359527a55b8189cfa8b9b121cd608d44eead905a0f3436938ad532",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_31.dll",
+      "size": 2414360,
+      "sha256": "e2065619fe6eb0034833b1dc0369deb4a6edc3110e38a1132eeafcf430c578a5",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_32.dll",
+      "size": 3426072,
+      "sha256": "e96693794daa05a75a83c11df2e7b42f2de61567c6ad0b69e353b50f6c88119f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_33.dll",
+      "size": 3495784,
+      "sha256": "c6b7b2ad7742dde5dd8d1a35fdc1c185e586e551ad9c74d3fb21759cd8ca4da8",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_34.dll",
+      "size": 3497832,
+      "sha256": "b6f77f06518d35345fb61172b6a13159125ed60c469d28b1a2e07970e9ddf81d",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_35.dll",
+      "size": 3727720,
+      "sha256": "2198022938156b790e9cfb0f7997494b66a11a1ad49b395be58251d635b66b26",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dx9_36.dll",
+      "size": 3734536,
+      "sha256": "c12f0ab0338eb5031d3d04beaf7208ac848f7e037d21ff963d2af90221cbe935",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/d3dxof.dll",
+      "size": 57856,
+      "sha256": "8dbc293e37b0b0d7c90f4bf3c433cdf47664c01df9de23e39a89d014e073481c",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/drvmgt.dll",
+      "size": 3081216,
+      "sha256": "fda4c9d05d1972d1517a29c2fc20a659268a051070521f9706c5e8db2100ab2c",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/dxgi.dll",
+      "size": 8704,
+      "sha256": "5e770195dba064dedc20170d4314f69d777058ae4da8a88a8394a8c39e8c03ba",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/ir32_32.dll",
+      "size": 9216,
+      "sha256": "f7517e4b3a8c364f32f18dcdbaea71203d9a2ab43db3a6d32ef718a69451fa1f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/ir41_qc.dll",
+      "size": 9216,
+      "sha256": "54b92a027c11a1d178a12873275fba557c5f27e94afda65871eb04b2e3a395a3",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/ir50_32.dll",
+      "size": 9728,
+      "sha256": "191579986c61f036c3291a252595dd36fb0117d0caa1b8ef8b8f35c02b18f376",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/mfc42.dll",
+      "size": 1195008,
+      "sha256": "93ba144338cd5e5df61651f268ab27ff12912260e558c3ae525d4e97b8c63ecb",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/mfc42u.dll",
+      "size": 1182208,
+      "sha256": "65779d3e254b8173b7d6c9317f764aaab8f3d78a05e310a0ca828b8894be9d8b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.audiovideoplayback.dll",
+      "size": 53248,
+      "sha256": "406f473429573e9f0084aae125ef8f19f59291aa4c33cf7d40e7d996995a3238",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.diagnostics.dll",
+      "size": 12800,
+      "sha256": "8c9685959706750091b0094522cec8644de1d1c6309e7a2fe02cef130d3a2b9c",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.direct3d.dll",
+      "size": 473600,
+      "sha256": "f3359d5e41b1d4fec7230579a593e40fe44f6afdfacd1e2bbe52ee06d84686fb",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.direct3dx.dll",
+      "size": 578560,
+      "sha256": "2ee41d4d591a39d648e90db4d47d0fa0557fd68197756ee2ee94fcde4d820cfa",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.directdraw.dll",
+      "size": 145920,
+      "sha256": "ff4c03bbeb292317a77c86c1c81ae9564acb984b352fbef36d66e2d8bcbd79a8",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.directinput.dll",
+      "size": 159232,
+      "sha256": "0ee2a2c371a918cabc85143202864d0c3a4abf1b93a5029081a622e0acf17ab7",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.directplay.dll",
+      "size": 364544,
+      "sha256": "489f65e1e00534835486e9255eec92b83edae4dade6dff867a380859ae53006a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.directsound.dll",
+      "size": 178176,
+      "sha256": "2e28c8fb8b87b5ffd1e0ea27710a2e785ef4741a89e4b3c3af726ec63d15a1fa",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/microsoft.directx.dll",
+      "size": 223232,
+      "sha256": "942e98f142373547493f13b14e1603b2420851aff013d3085bada7b6b2214d9c",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvbvm60.dll",
+      "size": 1436032,
+      "sha256": "898288bd3b21d0e7d5f406df2e0b69a5bbfa4f241baf29a2cdf8a3cf4d4619f2",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp100.dll",
+      "size": 421200,
+      "sha256": "b2ad109c15eaa92079582787b7772ba0a2f034f7d075907ff87028df0eaea671",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp110.dll",
+      "size": 535008,
+      "sha256": "c8d5572ca8d7624871188f0acabc3ae60d4c5a4f6782d952b9038de3bc28b39a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp120.dll",
+      "size": 455328,
+      "sha256": "87c42ca155473e4e71857d03497c8cbc28fa8ff7f2c8d72e8a1f39b71078f608",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp140.dll",
+      "size": 447616,
+      "sha256": "97e71a3c697fb1ab3af777db39009e4602525e8c3aff0837ecc7031cba188165",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp140_1.dll",
+      "size": 33896,
+      "sha256": "01a58552686d0c6b9fd67a7ac81169fc0013aedf59a8efdc611f94907489a31c",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp140_2.dll",
+      "size": 294992,
+      "sha256": "2a5365e03cc6e78b408dfca81537f3734bf3d7cf9cc13ae33204dfbc641dbe43",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp140_atomic_wait.dll",
+      "size": 47240,
+      "sha256": "c4a2bae74e008a5bb2445f9078c14df9dcb03267248dfa64e7d04cdc8af5208e",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp140_codecvt_ids.dll",
+      "size": 30824,
+      "sha256": "a5cbecfd9b8892ec9a60e30fef7ef2158032c6d91efdfbaca87c082bcd48bfa9",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp60.dll",
+      "size": 460800,
+      "sha256": "9c6a56cef4e9674cf8ec77a89fb628879cd895d70bcc5cdd2213350ae555f77b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp71.dll",
+      "size": 510592,
+      "sha256": "a6eb4227a3173602ffea84695ba73cfc22c687b8d7dc1dadd789e730e939d35e",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp80.dll",
+      "size": 548864,
+      "sha256": "ba5b61eb652f28cda1a80e2ee6839bd0bb043a098d0748f4817fb006b6887949",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcp90.dll",
+      "size": 572816,
+      "sha256": "8ec03abe0a14325804b3d8819f0c3f3400b379105eca7452306f53c93408f238",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcr100.dll",
+      "size": 773968,
+      "sha256": "8793353461826fbd48f25ea8b835be204b758ce7510db2af631b28850355bd18",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcr110.dll",
+      "size": 875472,
+      "sha256": "b30160e759115e24425b9bcdf606ef6ebce4657487525ede7f1ac40b90ff7e49",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcr120.dll",
+      "size": 970912,
+      "sha256": "86e39b5995af0e042fcdaa85fe2aefd7c9ddc7ad65e6327bd5e7058bc3ab615f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcr71.dll",
+      "size": 359040,
+      "sha256": "f8f93f22c3dfcef3d795f6ea6b88d39169f70b608efed58d3f391a77331e122a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcr80.dll",
+      "size": 626688,
+      "sha256": "a74e18c475e7853d6158ae668dcc3f6c30c7b9eb7bb2360a8b58d945c1e81fbb",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msvcr90.dll",
+      "size": 656272,
+      "sha256": "1e984b8d06618ed54733d00a2a3f44fde4c6cb11d9a2e4635c7c0312cde7b91a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msxml4.dll",
+      "size": 1328968,
+      "sha256": "53a2fccb5a609b4b014af3d320959973b077027f5c05270b9ba1cbd4f40442a2",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/msxml4r.dll",
+      "size": 88904,
+      "sha256": "84d0dc8837b341e7590a0c129097ff71d3993a7d69b8f711c4edc042296447cd",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/ucrtbase.dll",
+      "size": 1128184,
+      "sha256": "50b84449ab7da14752bac22e4b366c4c3f84e71c5ecd99845dfac1b615da5b3f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vcamp110.dll",
+      "size": 320976,
+      "sha256": "d46f958fe08fcd31f87f34c17a752fc148ffc9a1ec062522cb5712c56a96aa37",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vcamp140.dll",
+      "size": 383616,
+      "sha256": "3df343f3951c63caffa1bd04e93728483efdfc67220d2c03a81ff36563dfbdf2",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vccorlib110.dll",
+      "size": 252400,
+      "sha256": "0f4a9f6976c0b7fb34e362cc5220b70da32d3420771fbfcac70981da3b505d08",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vccorlib120.dll",
+      "size": 247984,
+      "sha256": "9c9d4e421c55f7ef4e455e75b58a6639428ccd75c76e5717f448afe4c21c52bc",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vccorlib140.dll",
+      "size": 287360,
+      "sha256": "89ed5a6877a87ec3ec9fe4a0fb14dc950599f0b67318e746084a0c333a6c865f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vcomp140.dll",
+      "size": 163488,
+      "sha256": "91cbb2dbb3c4f279e5b660049b0c86ba85de845931a182ad86c45121bb013d6d",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vcruntime140.dll",
+      "size": 91216,
+      "sha256": "a9d7732a3c3de09f0601a7fa2555093dcb49f08e2fc62a86091461f0f38393ed",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vcruntime140_threads.dll",
+      "size": 36000,
+      "sha256": "bb2b1d16187562376fc888059e2cbbf26c5404f6a4bb7197d1d01b970f199667",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vjslib.dll",
+      "size": 3796992,
+      "sha256": "b15deadd0c5a0e78455072fcbc2bf2406d7ec332e2b6c91ad5f048461380b4ee",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/vulkan-1.dll",
+      "size": 870096,
+      "sha256": "5776069f508d89d0602def8a6422c2838cb112f5d7dd1fbdf3b0ed4e301fe019",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/x3daudio1_0.dll",
+      "size": 14032,
+      "sha256": "228dfece2b4555a243a73e7bf461036f1e53951977625651ff5a59deaeaf4b88",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/x3daudio1_1.dll",
+      "size": 15128,
+      "sha256": "ff15f14174a5543f028fa49cca745582fe4cacf3bbe490749cf43444690ab359",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_0.dll",
+      "size": 230096,
+      "sha256": "cfd1c2d34feb7d94f282e97bf762a99bfa7309dc7353d96dfe4aadc187d26c67",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_1.dll",
+      "size": 229584,
+      "sha256": "666cef7d27a38f709063c9c581fd95e6b3fa27167bff4beff484dba2dc922a2b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_10.dll",
+      "size": 267272,
+      "sha256": "113640ae8cf78caa7cface2f906f9e6b60809906f5c26e08b2e90fc48430f3b7",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_2.dll",
+      "size": 230168,
+      "sha256": "4f996edb65022e33ae9c9f7acf7232c8d444f75c50c72894f6d3173b55404ebe",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_3.dll",
+      "size": 236824,
+      "sha256": "ca20cf8e4034719a46bf67c6009486c2c1cfc2da10ffed3a67dcae677b4f6793",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_4.dll",
+      "size": 237848,
+      "sha256": "1e0e09fc077bdeee3de065c663b83f6717d39d56778833f030955077d490d000",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_5.dll",
+      "size": 251672,
+      "sha256": "ec68b5163cbb5f15e2fbe37fdf5fcb0d01dffbe53a460cb2cf668f31f0127ad5",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_6.dll",
+      "size": 255848,
+      "sha256": "be45aef0889b03e2243282a912f41580e8566db666a782c26a1d4d7988799d03",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_7.dll",
+      "size": 261480,
+      "sha256": "a43c92af3fbe91dfe2a1d415342631fe64e18c7dd3e16e93b6c78947b68e7bd6",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_8.dll",
+      "size": 266088,
+      "sha256": "15d82e89bea30bf82de6ba0cfbe97eeaf05d1e06bc0133f0d1ee8d0cc41f51f6",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine2_9.dll",
+      "size": 267112,
+      "sha256": "93a0d8fc38e4e9a301d9e721afbeedc5af40becc0b11a6e7e8e38f08f366ff6e",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_0.dll",
+      "size": 238088,
+      "sha256": "887329745c479ce8d3023c969adf66780dd7e51ab536f0a08550ba4c77066c20",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_1.dll",
+      "size": 238088,
+      "sha256": "088999560171c60129c95f9b541852392602561dce43e4c61a453d48065f52ca",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_2.dll",
+      "size": 238088,
+      "sha256": "e6a34c1f068f89d6515cb460eed3b4dbb53522c5579e6c75741482f0d40d9f99",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_3.dll",
+      "size": 235856,
+      "sha256": "ef052bc9b7fde596fff3ea2d9c8fc994f3282953dead1b7f5477e7154af67245",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_4.dll",
+      "size": 235352,
+      "sha256": "d3bad7995b998f2c95dbb33020a198ef5a248825321032f051619f353d46182b",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_5.dll",
+      "size": 238936,
+      "sha256": "1d37ab9b90372eaaafb5055401449dc3184428fed559baaf36fbcccd2479611a",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_6.dll",
+      "size": 238936,
+      "sha256": "8a7e7c5ac2e6230f0249d46751522e7ecf85e7490cf7491ab73bf2e7e59e4c0f",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xactengine3_7.dll",
+      "size": 239960,
+      "sha256": "d7b1cf58898046c430d49cf8f778e4898280f4709340c3938d3139894166fe8d",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xinput1_1.dll",
+      "size": 62672,
+      "sha256": "69cd725c53e0302e75db20e9a3e4b33f58dceaa2e6ea4938b2733df8bc289a71",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xinput1_2.dll",
+      "size": 62744,
+      "sha256": "9714d146a785d458f0de8fef387d82c9f8e101c02407a0cbeb06f02a69518eec",
+      "arch": "x86"
+    },
+    {
+      "path": "syswow64/xinput1_3.dll",
+      "size": 81768,
+      "sha256": "8d540d484ea41e374fd0107d55d253f87ded4ce780d515d8fd59bbe8c98970a7",
+      "arch": "x86"
+    },
+    {
+      "path": "tmp/SafeDiscShim.sdb",
+      "size": 2738,
+      "sha256": "9d234ceca604260b67e7159e14d7be92fe850d8f72e8477e46c606f248da0702"
+    },
+    {
+      "path": "tmp/mscoree_x64.dll",
+      "size": 405504,
+      "sha256": "9d8834af8f090b5f3199176a289b9a219f0ae51d72b79dd23e4ba5bc0e3c9d2b",
+      "arch": "x64"
+    },
+    {
+      "path": "tmp/mscoree_x86.dll",
+      "size": 323072,
+      "sha256": "96a85b053dc846120fab5fe88fb97b062b621eaaae8a4df22ffbe55d01006219",
+      "arch": "x86"
+    },
+    {
+      "path": "tmp/7z/7z.dll",
+      "size": 1372672,
+      "sha256": "3eb8fd3bcca71fe2309a178afbb13f55a6e1c488e154d4d2dd11ebc1f44e7526",
+      "arch": "x86"
+    },
+    {
+      "path": "tmp/7z/7z.exe",
+      "size": 355840,
+      "sha256": "20367d3e6506ab67d152ece3d30e03732c7b73889f95538124d2a40c023f00b7",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.audiovideoplayback.dll",
+      "size": 53248,
+      "sha256": "406f473429573e9f0084aae125ef8f19f59291aa4c33cf7d40e7d996995a3238",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.diagnostics.dll",
+      "size": 12800,
+      "sha256": "8c9685959706750091b0094522cec8644de1d1c6309e7a2fe02cef130d3a2b9c",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.direct3d.dll",
+      "size": 473600,
+      "sha256": "f3359d5e41b1d4fec7230579a593e40fe44f6afdfacd1e2bbe52ee06d84686fb",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.direct3dx.dll",
+      "size": 578560,
+      "sha256": "2ee41d4d591a39d648e90db4d47d0fa0557fd68197756ee2ee94fcde4d820cfa",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.directdraw.dll",
+      "size": 145920,
+      "sha256": "ff4c03bbeb292317a77c86c1c81ae9564acb984b352fbef36d66e2d8bcbd79a8",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.directinput.dll",
+      "size": 159232,
+      "sha256": "0ee2a2c371a918cabc85143202864d0c3a4abf1b93a5029081a622e0acf17ab7",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.directplay.dll",
+      "size": 364544,
+      "sha256": "489f65e1e00534835486e9255eec92b83edae4dade6dff867a380859ae53006a",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.directsound.dll",
+      "size": 178176,
+      "sha256": "2e28c8fb8b87b5ffd1e0ea27710a2e785ef4741a89e4b3c3af726ec63d15a1fa",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/DirectX for Managed Code/1.0.2902.0/microsoft.directx.dll",
+      "size": 223232,
+      "sha256": "942e98f142373547493f13b14e1603b2420851aff013d3085bada7b6b2214d9c",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v2.0.50727/vjc.exe",
+      "size": 18944,
+      "sha256": "09f77e633501fc760256945c6ea01a6b7f5d3975c8e327c76de4571455436c36",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v2.0.50727/vjsc.dll",
+      "size": 2121728,
+      "sha256": "aa5beb9a2f8267384114c5005439741be9016bc4e3a33e7f08dfb10c4add07a6",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v2.0.50727/vjslib.dll",
+      "size": 3796992,
+      "sha256": "b15deadd0c5a0e78455072fcbc2bf2406d7ec332e2b6c91ad5f048461380b4ee",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v2.0.50727/vjsnativ.dll",
+      "size": 270336,
+      "sha256": "6dc68f44a916e0b52b8289920b5ba678de519b8eea49d419dd7fac26fb23ff2e",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v2.0.50727/vjswfc.dll",
+      "size": 3461120,
+      "sha256": "b40e5b4b65898743668c513b34f1bad9a83d381550cc7cce357db6e44e7b2f4e",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v2.0.50727/vjswfchtml.dll",
+      "size": 1196032,
+      "sha256": "3b9f5c8e70849ab9219d5e283109883adb06f31bfe9e163a8d8c69f75c7fcce2",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/InstallUtil.exe",
+      "size": 42072,
+      "sha256": "56763f94d6998304d137f5c202fb2147da5f14a39f318c68a810fc351701486f",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/InstallUtil.exe.config",
+      "size": 182,
+      "sha256": "2d4610ade011e530d817dd3ba4fc787e5dc0c2297cc520c30a643b8fb13f9093"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/MSBuild.exe",
+      "size": 262432,
+      "sha256": "0da56bd07a486818b7735761001cc1d3ca5af645f369a3c206bcb6719fefff06",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/MSBuild.exe.config",
+      "size": 1734,
+      "sha256": "d67848d81235095daf264bd202dd75e1eea45a48101ce5b87ed0cb6882e7364f"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/Microsoft.CSharp.dll",
+      "size": 487056,
+      "sha256": "b927c5f340a29b9cff742e6ffb9eff54ec0162a9f931b3303c19534b0f5a056d",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/Microsoft.VisualBasic.dll",
+      "size": 640136,
+      "sha256": "55a66f851e4f7f2d2ce15ac79f255058ece2e39d7ef2ce2fdf1db8d68b4d4e73",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/RegAsm.exe",
+      "size": 65448,
+      "sha256": "53195987d396986ebcb20425ac130e78ad308fdbd918f33f3fd92b99abda314b",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/RegAsm.exe.config",
+      "size": 281,
+      "sha256": "f3e74bb1fa170c71933b3e329457f2db137f9cd32b08c29b63401c17e4a1ae52"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/RegSvcs.exe",
+      "size": 46232,
+      "sha256": "808aec47f908410c01f820683f1c33198e05525d159863925690fdeb319eac1a",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/RegSvcs.exe.config",
+      "size": 223,
+      "sha256": "d1e116f59c6cf832090da36f95725827a7f5edb3173cbce13ffedc4fb6b61d2e"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Configuration.dll",
+      "size": 413984,
+      "sha256": "3f4e77a7655c8e1d21cf6e6d29c980c1e6c6037af06119236f180504f5a3b1a1",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Core.dll",
+      "size": 1551312,
+      "sha256": "c09ea54bcd5155160967fa81eb2a2a794943cc31e782ce3c548b632f12331756",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Data.dll",
+      "size": 3480608,
+      "sha256": "4ede7357665b04d015bcb5edcdc44abfdeba32adc25010b0e722d593306a91f4",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Drawing.dll",
+      "size": 595712,
+      "sha256": "ed92bceb3ebf90eae1af2a84279842562ed589e3616f4d5702361336cdf5ed2e",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Numerics.dll",
+      "size": 139840,
+      "sha256": "6ffec8ba5d0394c3e9daf088845a2a43ef6dc39e960b092bf766ecda80d8ad3a",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Runtime.Serialization.dll",
+      "size": 1050520,
+      "sha256": "9b3d6fd7b97721978d87871a6b3aa09caeda98ccba46300f40dc974f7e04d943",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.ServiceModel.dll",
+      "size": 6389144,
+      "sha256": "45a05721b7f38c039fe9d60191b30c9e79627033527f8a4efa11982ffe43b135",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Web.dll",
+      "size": 5414440,
+      "sha256": "4a736a71939e47d980ce3917b9ac943ed3c55c6a5ef76041606b1963f18c71db",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Windows.Forms.dll",
+      "size": 5935080,
+      "sha256": "b84e555c7b38ab8b549db7de5a63f19059e23d033181266942a2f66e95ecd1db",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.Xml.dll",
+      "size": 2648120,
+      "sha256": "0e30418ec3dc371e1ec0eb7785a02fe06d510b120caab8df80d6638d58440b0d",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/System.dll",
+      "size": 3569560,
+      "sha256": "ff63143c311624233b57824abd38c825fcbfc820d9e7f8f43b1cb384e127cebe",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/clr.dll",
+      "size": 8661576,
+      "sha256": "7335b23e59f4734e0b27b94c39f4ac77bb0b4665485fc18353885fdfacc514d8",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/clrjit.dll",
+      "size": 556088,
+      "sha256": "45e2b93e6b62a65e7903a0465a9aaf76157650103dcb8ccbdb0284a1ff310d8a",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/csc.exe",
+      "size": 2141560,
+      "sha256": "4458132afc157ed1943f0fee08fb8dce30b46eca73ac07c45026378b47d8be64",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/csc.exe.config",
+      "size": 182,
+      "sha256": "2d4610ade011e530d817dd3ba4fc787e5dc0c2297cc520c30a643b8fb13f9093"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/csc.rsp",
+      "size": 1329,
+      "sha256": "e2021640c1f8ad500549fc89cd53bc4c2f0fa13fee9034714142d93c5d554042"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/cvtres.exe",
+      "size": 46832,
+      "sha256": "e4dbdbf7888ea96f3f8aa5c4c7f2bcf6e57d724dd8194fe5f35b673c6ef724ea",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/mscordacwks.dll",
+      "size": 1308688,
+      "sha256": "2638b782d2cee556b3d1f88084d74056d52d52005d728530522f789a4939b8ee",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/mscordbi.dll",
+      "size": 1189392,
+      "sha256": "e6dedc259d785463fc857d24e8047f330a7f37f9868298a786126bc818f515a2",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/mscoreei.dll",
+      "size": 574344,
+      "sha256": "853986ec7766eda8702d2ef34d200eb751d959e214c85a95e97f5fa3db74b777",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/mscorlib.dll",
+      "size": 5731384,
+      "sha256": "81beb6b20ebe1cb53e9fdf863a21d7b35dbfcf3840daf61d68c582486142b7ef",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/mscorlib.tlb",
+      "size": 519680,
+      "sha256": "f7f2d3ee99c1000b11965fcbe07b001fde0e6cec719acb3612dba92d936831e7",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/ngen.exe",
+      "size": 144360,
+      "sha256": "70fa1b30d2dbc9130d205620e5a57c3dea82ae403099d745a5dc685ed4aec567",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/vbc.exe",
+      "size": 2619472,
+      "sha256": "2d6fcc645718dff34b425740ed9fb7c50d61277837666927b7e2434bf9f089f9",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/vbc.exe.config",
+      "size": 182,
+      "sha256": "2d4610ade011e530d817dd3ba4fc787e5dc0c2297cc520c30a643b8fb13f9093"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/vbc.rsp",
+      "size": 1467,
+      "sha256": "dc7c34b38a984e7ae86dcec16afdca2103acf89a7d5c31cb4bf3f4b55f029210"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/Config/machine.config",
+      "size": 35982,
+      "sha256": "68e0dc6fef3ff0df4284c47b935accf4315dfc8228fba809cb181258c78cb5e1"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework/v4.0.30319/Config/machine.config.default",
+      "size": 35982,
+      "sha256": "68e0dc6fef3ff0df4284c47b935accf4315dfc8228fba809cb181258c78cb5e1"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/InstallUtil.exe",
+      "size": 41352,
+      "sha256": "774adcef9cebc4b12c2c10d0a05ed3d4f59f739db38700e4a763085b8146137e",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/InstallUtil.exe.config",
+      "size": 182,
+      "sha256": "2d4610ade011e530d817dd3ba4fc787e5dc0c2297cc520c30a643b8fb13f9093"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/MSBuild.exe",
+      "size": 258344,
+      "sha256": "b25346ac48099606de4bd7f72a4e76876587aadf5734eaa83b81b9e79437acab",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/MSBuild.exe.config",
+      "size": 1734,
+      "sha256": "d67848d81235095daf264bd202dd75e1eea45a48101ce5b87ed0cb6882e7364f"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/Microsoft.CSharp.dll",
+      "size": 487056,
+      "sha256": "b927c5f340a29b9cff742e6ffb9eff54ec0162a9f931b3303c19534b0f5a056d",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/Microsoft.VisualBasic.dll",
+      "size": 640136,
+      "sha256": "55a66f851e4f7f2d2ce15ac79f255058ece2e39d7ef2ce2fdf1db8d68b4d4e73",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/RegAsm.exe",
+      "size": 64944,
+      "sha256": "1136010a4706295f80343fe364d90d5789288dead5ab0ed0e0981d29ad669bbc",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/RegAsm.exe.config",
+      "size": 281,
+      "sha256": "f3e74bb1fa170c71933b3e329457f2db137f9cd32b08c29b63401c17e4a1ae52"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/RegSvcs.exe",
+      "size": 45480,
+      "sha256": "cc2688fba4d9d023d485cabc2900bb8d4bb7c585ace5c878500ffbe5dad3c016",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/RegSvcs.exe.config",
+      "size": 223,
+      "sha256": "d1e116f59c6cf832090da36f95725827a7f5edb3173cbce13ffedc4fb6b61d2e"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Configuration.dll",
+      "size": 413984,
+      "sha256": "3f4e77a7655c8e1d21cf6e6d29c980c1e6c6037af06119236f180504f5a3b1a1",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Core.dll",
+      "size": 1551312,
+      "sha256": "c09ea54bcd5155160967fa81eb2a2a794943cc31e782ce3c548b632f12331756",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Data.dll",
+      "size": 3547168,
+      "sha256": "3048e13f50ae57310c1b5c67eceae2d7ade126ca526668d9a81bb4a19b222af1",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Drawing.dll",
+      "size": 595712,
+      "sha256": "ed92bceb3ebf90eae1af2a84279842562ed589e3616f4d5702361336cdf5ed2e",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Numerics.dll",
+      "size": 139840,
+      "sha256": "6ffec8ba5d0394c3e9daf088845a2a43ef6dc39e960b092bf766ecda80d8ad3a",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Runtime.Serialization.dll",
+      "size": 1050520,
+      "sha256": "9b3d6fd7b97721978d87871a6b3aa09caeda98ccba46300f40dc974f7e04d943",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.ServiceModel.dll",
+      "size": 6389144,
+      "sha256": "45a05721b7f38c039fe9d60191b30c9e79627033527f8a4efa11982ffe43b135",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Web.dll",
+      "size": 5402664,
+      "sha256": "9132aff83ec8aeeba910466a7238fe06f3f9a4be50744a2b8ccca4d824de7076",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Windows.Forms.dll",
+      "size": 5935080,
+      "sha256": "b84e555c7b38ab8b549db7de5a63f19059e23d033181266942a2f66e95ecd1db",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.Xml.dll",
+      "size": 2648120,
+      "sha256": "0e30418ec3dc371e1ec0eb7785a02fe06d510b120caab8df80d6638d58440b0d",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/System.dll",
+      "size": 3569560,
+      "sha256": "ff63143c311624233b57824abd38c825fcbfc820d9e7f8f43b1cb384e127cebe",
+      "arch": "x86"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/clr.dll",
+      "size": 11712568,
+      "sha256": "7c2aa62de41045661a3b2a5df548e51ace7c639d8679b2c2456fdd09b5a81958",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/clrjit.dll",
+      "size": 1359392,
+      "sha256": "7b45d761a0fa102e26630114cf5a452958b34057c9b26d0373f737b6c2f4a160",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/csc.exe",
+      "size": 2759024,
+      "sha256": "adeda78a951529462f9411e016c1a1b87ddfd94c55912cbd2957817f39929af1",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/csc.exe.config",
+      "size": 182,
+      "sha256": "2d4610ade011e530d817dd3ba4fc787e5dc0c2297cc520c30a643b8fb13f9093"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/csc.rsp",
+      "size": 1329,
+      "sha256": "e2021640c1f8ad500549fc89cd53bc4c2f0fa13fee9034714142d93c5d554042"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/cvtres.exe",
+      "size": 52744,
+      "sha256": "1fe531eac592b480aa4bd16052b909c3431434f17e7ae163d248355558ce43a6",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/mscordacwks.dll",
+      "size": 1803792,
+      "sha256": "c12fb537759842c8b7e3be40e614aa200b53d712d9a0bafd6d912aa11846cd23",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/mscordbi.dll",
+      "size": 1655832,
+      "sha256": "8dbbadb1f10c65470e8c2eb8f0e95995e76726518a334c042c633bc5067c6a43",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/mscoreei.dll",
+      "size": 682384,
+      "sha256": "4dcfce4fdce10e39366d12067175614843eb348b277897b0b455560797826766",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/mscorlib.dll",
+      "size": 5493816,
+      "sha256": "95c53c3b0b8060d7471e13916d1bc46a51d60db5e613f3658a5cd4616a278394",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/mscorlib.tlb",
+      "size": 517664,
+      "sha256": "38e72fc35d175e5a560f587c7b1e47b4e7ed0d1f912cebce125aaf1a2649ffab"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/ngen.exe",
+      "size": 174568,
+      "sha256": "f47f1f9c877d887873c1069f3091357f38c5f5a4bee45b0588d41379c7679d94",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/vbc.exe",
+      "size": 3228640,
+      "sha256": "314420369ef69b26be8f0f68b7ff1bc23817cd9b637a55c4f548bdd9851572c6",
+      "arch": "x64"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/vbc.exe.config",
+      "size": 182,
+      "sha256": "2d4610ade011e530d817dd3ba4fc787e5dc0c2297cc520c30a643b8fb13f9093"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/vbc.rsp",
+      "size": 1467,
+      "sha256": "dc7c34b38a984e7ae86dcec16afdca2103acf89a7d5c31cb4bf3f4b55f029210"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/Config/machine.config",
+      "size": 35982,
+      "sha256": "68e0dc6fef3ff0df4284c47b935accf4315dfc8228fba809cb181258c78cb5e1"
+    },
+    {
+      "path": "win/Microsoft.NET/Framework64/v4.0.30319/Config/machine.config.default",
+      "size": 35982,
+      "sha256": "68e0dc6fef3ff0df4284c47b935accf4315dfc8228fba809cb181258c78cb5e1"
+    }
+  ]
+}

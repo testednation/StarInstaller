@@ -1,0 +1,23 @@
+# Binary payloads & build outputs (staged via scripts/extract_payloads.py)
+payloads/
+Output/
+dist/
+build/
+*.exe
+*.dll
+*.ocx
+*.ax
+*.sf2
+*.sdb
+*.zip
+*.7z
+*.msi
+*.lnk
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
