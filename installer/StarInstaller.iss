@@ -392,17 +392,17 @@ Filename: "dism.exe"; Parameters: "/online /enable-feature /featurename:NTVDM /a
 
 [Code]
 const
-  HWND_BROADCAST = $FFFF;
-  WM_SETTINGCHANGE = $001A;
-  SMTO_ABORTIFHUNG = $0002;
+  STAR_HWND_BROADCAST = $FFFF;
+  STAR_WM_SETTINGCHANGE = $001A;
+  STAR_SMTO_ABORTIFHUNG = $0002;
 
-function SendMessageTimeoutW(hWnd: LongWord; Msg: LongWord; wParam: LongWord;
-  lParam: string; fuFlags: LongWord; uTimeout: LongWord;
-  var lpdwResult: LongWord): LongWord;
+function SendMessageTimeoutW(hWnd: Cardinal; Msg: Cardinal; wParam: Cardinal;
+  lParam: string; fuFlags: Cardinal; uTimeout: Cardinal;
+  var lpdwResult: Cardinal): Cardinal;
   external 'SendMessageTimeoutW@user32.dll stdcall';
 
-function URLDownloadToFileW(pCaller: LongWord; szURL: string; szFileName: string;
-  dwReserved: LongWord; lpfnCB: LongWord): LongInt;
+function URLDownloadToFileW(pCaller: Cardinal; szURL: string; szFileName: string;
+  dwReserved: Cardinal; lpfnCB: Cardinal): LongInt;
   external 'URLDownloadToFileW@urlmon.dll stdcall';
 
 function IsWindowsXP: Boolean;
@@ -470,10 +470,10 @@ end;
 
 procedure BroadcastEnvironmentChange;
 var
-  Res: LongWord;
+  Res: Cardinal;
 begin
-  SendMessageTimeoutW(HWND_BROADCAST, WM_SETTINGCHANGE, 0, 'Environment',
-    SMTO_ABORTIFHUNG, 5000, Res);
+  SendMessageTimeoutW(STAR_HWND_BROADCAST, STAR_WM_SETTINGCHANGE, 0, 'Environment',
+    STAR_SMTO_ABORTIFHUNG, 5000, Res);
 end;
 
 procedure AddPathToSystemEnv(const NewDir: string);
