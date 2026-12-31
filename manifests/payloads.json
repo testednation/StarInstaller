@@ -3,9 +3,10 @@
   "version": "2026.3",
   "source_artifact": {
     "filename": "StarInstaller_XP-11_AIO.exe",
-    "size_bytes": 126957959,
-    "sha256": "446dab4ccb342663e4582ebbea6c750dc4213a48305379a8b8cd3698473f1a67",
-    "inno_setup_data_version": "5.6.0 (unicode)",
+    "size_bytes": 126848695,
+    "sha256": "d683bb654f446b79b82e1dfe25c902df974a4ee20668b1c8b20de5a6734ad67e",
+    "original_drive_sha256": "446dab4ccb342663e4582ebbea6c750dc4213a48305379a8b8cd3698473f1a67",
+    "inno_setup_data_version": "5.6.1 (unicode)",
     "app_id": "{9B7E3E56-47D8-4C2E-8E5A-61F7A4D59F01}",
     "drive_file_id": "1YHksPDKbgFhtIFVDsLSvnxMB0QHxggQr"
   },

@@ -146,6 +146,6 @@ During the `v2026.3` repository migration and binary audit, several concrete bug
 
 ```text
 SHA-256 (StarInstaller_XP-11_AIO.exe):
-446dab4ccb342663e4582ebbea6c750dc4213a48305379a8b8cd3698473f1a67
-Size: 126,957,959 bytes (121.1 MiB)
+d683bb654f446b79b82e1dfe25c902df974a4ee20668b1c8b20de5a6734ad67e
+Size: 126,848,695 bytes (121.0 MiB, Inno Setup 5.6.1 Unicode — Windows XP–11)
 ```
