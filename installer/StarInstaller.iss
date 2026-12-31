@@ -99,8 +99,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 
 [Files]
 ; --- Temp 7-Zip extractor for Online Add-ons ---
-Source: "{#PayloadDir}\tmp\7z\7z.dll"; DestDir: "{tmp}\7z"; Flags: dontcopy ignoreversion
-Source: "{#PayloadDir}\tmp\7z\7z.exe"; DestDir: "{tmp}\7z"; Flags: dontcopy ignoreversion
+Source: "{#PayloadDir}\tmp\7z\7z.dll"; Flags: dontcopy
+Source: "{#PayloadDir}\tmp\7z\7z.exe"; Flags: dontcopy
 
 ; --- Visual C++ Runtimes (1998-2022 + MFC42 + UCRT) ---
 Source: "{#PayloadDir}\sys_x86\concrt140.dll";              DestDir: "{sys}";      Components: vcredist; Check: not IsWin64; Flags: ignoreversion uninsneveruninstall

@@ -11,6 +11,10 @@ on:
         description: "Baseline release tag providing binary payloads"
         required: false
         default: "v2026.3"
+      seed_branch:
+        description: "Optional temporary orphan branch containing split baseline chunks (e.g. payload-seed)"
+        required: false
+        default: ""
   push:
     tags:
       - "v*"
@@ -38,30 +42,73 @@ jobs:
           Expand-Archive -Path "$env:TEMP\innoextract.zip" -DestinationPath "$env:TEMP\innoextract" -Force
           echo "$env:TEMP\innoextract" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
 
-      - name: Download baseline payload installer
+      - name: Acquire baseline payload installer
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
-          $tag = "${{ inputs.payload_source_tag }}"
-          if (-not $tag) { $tag = "v2026.3" }
           New-Item -ItemType Directory -Force -Path "$env:TEMP\baseline" | Out-Null
-          gh release download $tag --pattern "StarInstaller_XP-11_AIO.exe" --dir "$env:TEMP\baseline"
+          $seed = "${{ inputs.seed_branch }}"
+          if ($seed) {
+            Write-Host "Fetching split baseline chunks from branch $seed..."
+            git fetch --depth=1 origin $seed
+            git checkout FETCH_HEAD -- seed_chunks
+            $outPath = "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe"
+            $outStream = [System.IO.File]::Create($outPath)
+            try {
+              Get-ChildItem "seed_chunks\part_*" | Sort-Object Name | ForEach-Object {
+                $bytes = [System.IO.File]::ReadAllBytes($_.FullName)
+                $outStream.Write($bytes, 0, $bytes.Length)
+              }
+            } finally {
+              $outStream.Close()
+            }
+            Remove-Item -Recurse -Force seed_chunks
+            git reset HEAD -- . 2>$null
+          } else {
+            $tag = "${{ inputs.payload_source_tag }}"
+            if (-not $tag) { $tag = "v2026.3" }
+            gh release download $tag --pattern "StarInstaller_XP-11_AIO.exe" --dir "$env:TEMP\baseline"
+          }
+          $item = Get-Item "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe"
+          Write-Host "Baseline ready: $($item.FullName) ($($item.Length) bytes)"
 
       - name: Stage and verify binary payloads
         shell: pwsh
         run: |
           python scripts/extract_payloads.py "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe" -o payloads
 
+      - name: Install Inno Setup 5.6.1 Unicode (for Windows XP-11 compatibility)
+        shell: pwsh
+        run: |
+          $is5Dir = "$env:TEMP\InnoSetup5"
+          $is5Url = "https://files.jrsoftware.org/is/5/innosetup-5.6.1-unicode.exe"
+          try {
+            Invoke-WebRequest -Uri $is5Url -OutFile "$env:TEMP\is5.exe" -TimeoutSec 30
+            Start-Process -FilePath "$env:TEMP\is5.exe" -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES","/NORESTART","/DIR=$is5Dir" -Wait
+            if (Test-Path "$is5Dir\ISCC.exe") {
+              echo "ISCC_PATH=$is5Dir\ISCC.exe" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+              echo "ISCC_LABEL=Inno Setup 5.6.1 Unicode (XP-11)" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+              Write-Host "Installed Inno Setup 5.6.1 Unicode at $is5Dir\ISCC.exe"
+              exit 0
+            }
+          } catch {
+            Write-Warning "Could not download Inno Setup 5.6.1 ($_); falling back to Inno Setup 6."
+          }
+          $is6 = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $is6)) {
+            choco install innosetup -y
+          }
+          echo "ISCC_PATH=$is6" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          echo "ISCC_LABEL=Inno Setup 6" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Compile StarInstaller with Inno Setup (ISCC)
         shell: pwsh
         run: |
-          $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
-          if (-not (Test-Path $iscc)) {
-            choco install innosetup -y
-          }
-          & $iscc /V9 installer\StarInstaller.iss
+          Write-Host "Compiling with $env:ISCC_LABEL ($env:ISCC_PATH)..."
+          & "$env:ISCC_PATH" /Q installer\StarInstaller.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Get-Item "Output\StarInstaller_XP-11_AIO.exe" | Format-List Name, Length, LastWriteTime
 
       - name: Generate SHA256SUMS.txt
         shell: pwsh
@@ -69,7 +116,7 @@ jobs:
           $exe = Get-Item "Output\StarInstaller_XP-11_AIO.exe"
           $hash = (Get-FileHash -Algorithm SHA256 $exe.FullName).Hash.ToLower()
           "$hash  $($exe.Name)" | Out-File -FilePath "Output\SHA256SUMS.txt" -Encoding ascii
-          Write-Host "Built $($exe.Name): $($exe.Length) bytes, SHA256=$hash"
+          Write-Host "Compiled $($exe.Name): $($exe.Length) bytes, SHA256=$hash"
 
       - name: Upload compiled installer artifact
         uses: actions/upload-artifact@v4
