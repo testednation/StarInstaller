@@ -18,6 +18,9 @@ on:
 permissions:
   contents: write
 
+env:
+  APP_VERSION: "2026.4"
+
 jobs:
   build-and-test:
     runs-on: windows-latest
@@ -30,17 +33,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Compile StarPatcher (x64 baseline SSE2 + x86 IA32/XP) with MSVC
+      - name: Compile StarPatcher (x64 baseline SSE2 + x86 IA32/XP) with Icon & Version Resource
         shell: cmd
         run: |
           mkdir build_sp
           for /f "usebackq tokens=*" %%i in (`"C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set VSDIR=%%i
           echo Visual Studio found at: %VSDIR%
           call "%VSDIR%\VC\Auxiliary\Build\vcvars64.bat"
-          cl /nologo /O2 /EHsc /std:c++17 /MT /DUNICODE /D_UNICODE src\starpatcher\starpatcher.cpp /Fe:build_sp\StarPatcher.exe /link /SUBSYSTEM:CONSOLE
+          rc /nologo /fo build_sp\starpatcher64.res src\starpatcher\starpatcher.rc
+          if errorlevel 1 exit /b 1
+          cl /nologo /O2 /EHsc /std:c++17 /MT /DUNICODE /D_UNICODE src\starpatcher\starpatcher.cpp build_sp\starpatcher64.res /Fe:build_sp\StarPatcher.exe /link /SUBSYSTEM:CONSOLE
           if errorlevel 1 exit /b 1
           call "%VSDIR%\VC\Auxiliary\Build\vcvars32.bat"
-          cl /nologo /O2 /EHsc /std:c++17 /MT /arch:IA32 /DUNICODE /D_UNICODE src\starpatcher\starpatcher.cpp /Fe:build_sp\StarPatcher32.exe /link /SUBSYSTEM:CONSOLE
+          rc /nologo /fo build_sp\starpatcher32.res src\starpatcher\starpatcher.rc
+          if errorlevel 1 exit /b 1
+          cl /nologo /O2 /EHsc /std:c++17 /MT /arch:IA32 /DUNICODE /D_UNICODE src\starpatcher\starpatcher.cpp build_sp\starpatcher32.res /Fe:build_sp\StarPatcher32.exe /link /SUBSYSTEM:CONSOLE
           if errorlevel 1 exit /b 1
           dir build_sp
 
@@ -62,7 +69,12 @@ jobs:
           New-Item -ItemType Directory -Force -Path "$env:TEMP\baseline" | Out-Null
           New-Item -ItemType Directory -Force -Path "$env:TEMP\upstream" | Out-Null
 
-          gh release download $tag --pattern "StarInstaller_XP-11_AIO.exe" --dir "$env:TEMP\baseline"
+          gh release download $tag --pattern "StarInstaller*AIO.exe" --dir "$env:TEMP\baseline"
+          $baseExe = Get-ChildItem "$env:TEMP\baseline\StarInstaller*AIO.exe" | Select-Object -First 1
+          if ($baseExe.Name -ne "StarInstaller_XP-11_AIO.exe") {
+            Copy-Item $baseExe.FullName "$env:TEMP\baseline\StarInstaller_XP-11_AIO.exe" -Force
+          }
+
           gh release download v5.0.1 -R samuelgr/Xidi --pattern "Xidi-v5.0.1.zip" --dir "$env:TEMP\upstream"
           gh release download v0.7.2 -R narzoul/DDrawCompat --pattern "DDrawCompat-v0.7.2.zip" --dir "$env:TEMP\upstream"
           gh release download v3.2.1 -R doitsujin/dxvk --pattern "dxvk-3.2.1.tar.gz" --dir "$env:TEMP\upstream"
@@ -98,28 +110,37 @@ jobs:
           echo "ISCC_PATH=$is6" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           echo "ISCC_LABEL=Inno Setup 6" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
-      - name: Compile StarInstaller AIO & Web Stub with Inno Setup
+      - name: Compile Versioned StarInstaller AIO & Web Stub with Inno Setup
         shell: pwsh
         run: |
-          Write-Host "Compiling with $env:ISCC_LABEL ($env:ISCC_PATH)..."
+          $ver = $env:APP_VERSION
+          Write-Host "Compiling v$ver with $env:ISCC_LABEL ($env:ISCC_PATH)..."
           & "$env:ISCC_PATH" /Q installer\StarInstaller.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           & "$env:ISCC_PATH" /Q installer\StarInstaller_Web.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Copy-Item build_sp\StarPatcher.exe Output\StarPatcher.exe
-          Copy-Item build_sp\StarPatcher32.exe Output\StarPatcher32.exe
+          Copy-Item build_sp\StarPatcher.exe "Output\StarPatcher_v${ver}_x64.exe"
+          Copy-Item build_sp\StarPatcher32.exe "Output\StarPatcher_v${ver}_x86.exe"
           Get-ChildItem Output | Format-Table Name, Length, LastWriteTime
 
       - name: Run Live Windows Functional & Illegal-Instruction (0xC000001D) Test Suite
         shell: pwsh
         run: |
-          .\tests\functional_test.ps1 -InstallerExe "$PWD\Output\StarInstaller_XP-11_AIO.exe"
+          $ver = $env:APP_VERSION
+          .\tests\functional_test.ps1 -InstallerExe "$PWD\Output\StarInstaller_v${ver}_XP-11_AIO.exe"
 
       - name: Generate SHA256SUMS.txt
         shell: pwsh
         run: |
+          $ver = $env:APP_VERSION
+          $names = @(
+            "StarInstaller_v${ver}_XP-11_AIO.exe",
+            "StarInstaller_v${ver}_Web.exe",
+            "StarPatcher_v${ver}_x64.exe",
+            "StarPatcher_v${ver}_x86.exe"
+          )
           $lines = @()
-          foreach ($name in @("StarInstaller_XP-11_AIO.exe", "StarInstaller_Web.exe", "StarPatcher.exe", "StarPatcher32.exe")) {
+          foreach ($name in $names) {
             $item = Get-Item "Output\$name"
             $hash = (Get-FileHash -Algorithm SHA256 $item.FullName).Hash.ToLower()
             $lines += "$hash  $name"
@@ -132,10 +153,8 @@ jobs:
         with:
           name: StarInstaller-v2026.4-Build
           path: |
-            Output/StarInstaller_XP-11_AIO.exe
-            Output/StarInstaller_Web.exe
-            Output/StarPatcher.exe
-            Output/StarPatcher32.exe
+            Output/StarInstaller_v*.exe
+            Output/StarPatcher_v*.exe
             Output/SHA256SUMS.txt
             audit_report.json
 
@@ -145,19 +164,27 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
+          $ver = $env:APP_VERSION
           $tag = if ("${{ inputs.release_tag }}") { "${{ inputs.release_tag }}" } else { "${{ github.ref_name }}" }
           $ErrorActionPreference = "Continue"
           gh release view $tag 2>$null | Out-Null
           $exists = ($LASTEXITCODE -eq 0)
           $ErrorActionPreference = "Stop"
+
           $files = @(
-            "Output\StarInstaller_XP-11_AIO.exe",
-            "Output\StarInstaller_Web.exe",
-            "Output\StarPatcher.exe",
-            "Output\StarPatcher32.exe",
+            "Output\StarInstaller_v${ver}_XP-11_AIO.exe",
+            "Output\StarInstaller_v${ver}_Web.exe",
+            "Output\StarPatcher_v${ver}_x64.exe",
+            "Output\StarPatcher_v${ver}_x86.exe",
             "Output\SHA256SUMS.txt"
           )
           if ($exists) {
+            # Remove legacy unversioned asset names if present so release stays clean
+            $ErrorActionPreference = "Continue"
+            foreach ($old in @("StarInstaller_XP-11_AIO.exe", "StarInstaller_Web.exe", "StarPatcher.exe", "StarPatcher32.exe")) {
+              gh release delete-asset $tag $old -y 2>$null | Out-Null
+            }
+            $ErrorActionPreference = "Stop"
             gh release upload $tag @files --clobber
           } else {
             gh release create $tag @files `

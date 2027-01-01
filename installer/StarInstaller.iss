@@ -28,7 +28,8 @@ PrivilegesRequired=admin
 ArchitecturesInstallIn64BitMode=x64
 Compression=lzma2/ultra64
 SolidCompression=yes
-OutputBaseFilename=StarInstaller_XP-11_AIO
+SetupIconFile=..\assets\starinstaller.ico
+OutputBaseFilename=StarInstaller_v{#MyAppVersion}_XP-11_AIO
 OutputDir=..\Output
 UninstallDisplayIcon={app}\StarPatcher\StarPatcher.exe
 

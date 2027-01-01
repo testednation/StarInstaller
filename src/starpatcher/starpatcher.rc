@@ -1,0 +1,32 @@
+#include <winver.h>
+
+1 ICON "..\\..\\assets\\starinstaller.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2026,4,0,0
+ PRODUCTVERSION 2026,4,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "StarInstaller Project"
+            VALUE "FileDescription",  "StarPatcher - Game Compatibility, 4GB LAA, CPU ISA & Diagnostics Tool"
+            VALUE "FileVersion",      "2026.4.0.0"
+            VALUE "InternalName",     "StarPatcher"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 StarInstaller Project (MIT)"
+            VALUE "OriginalFilename", "StarPatcher.exe"
+            VALUE "ProductName",      "StarInstaller"
+            VALUE "ProductVersion",   "2026.4"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

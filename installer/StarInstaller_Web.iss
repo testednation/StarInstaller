@@ -22,7 +22,8 @@ Uninstallable=no
 PrivilegesRequired=admin
 Compression=lzma2/max
 SolidCompression=yes
-OutputBaseFilename=StarInstaller_Web
+SetupIconFile=..\assets\starinstaller.ico
+OutputBaseFilename=StarInstaller_v{#MyAppVersion}_Web
 OutputDir=..\Output
 
 [Languages]
@@ -106,17 +107,17 @@ var
 begin
   if CurStep = ssPostInstall then
   begin
-    ExePath := ExpandConstant('{tmp}\StarInstaller_XP-11_AIO.exe');
+    ExePath := ExpandConstant('{tmp}\StarInstaller_v{#MyAppVersion}_XP-11_AIO.exe');
     SumsPath := ExpandConstant('{tmp}\SHA256SUMS.txt');
 
     WizardForm.StatusLabel.Caption := 'Downloading StarInstaller v{#MyAppVersion} checksums...';
     DownloadTo('{#ReleaseBaseURL}/SHA256SUMS.txt', SumsPath);
 
-    WizardForm.StatusLabel.Caption := 'Downloading StarInstaller_XP-11_AIO.exe...';
+    WizardForm.StatusLabel.Caption := 'Downloading StarInstaller_v{#MyAppVersion}_XP-11_AIO.exe...';
     WizardForm.ProgressGauge.Style := npbstMarquee;
-    if not DownloadTo('{#ReleaseBaseURL}/StarInstaller_XP-11_AIO.exe', ExePath) then
+    if not DownloadTo('{#ReleaseBaseURL}/StarInstaller_v{#MyAppVersion}_XP-11_AIO.exe', ExePath) then
     begin
-      MsgBox('Failed to download StarInstaller_XP-11_AIO.exe from GitHub Releases.', mbError, MB_OK);
+      MsgBox('Failed to download StarInstaller_v{#MyAppVersion}_XP-11_AIO.exe from GitHub Releases.', mbError, MB_OK);
       Exit;
     end;
 
